@@ -1,12 +1,26 @@
 {
-  "updated_at": "2026-11-29T10:29:35.445714+00:00",
+  "updated_at": "2026-11-29T13:43:26.186269+00:00",
   "videos": [
+    {
+      "id": "bEi9iWRu_-I",
+      "title": "NAYEON “SHiVER” TRACK VIDEO #TWICE #트와이스 #NAYEON #나연 #NA_sty #SHiVER",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=bEi9iWRu_-I",
+      "published": "2026-11-29T13:00:22+00:00"
+    },
+    {
+      "id": "FoJ-CYXPuZ0",
+      "title": "NAYEON \"SHiVER\" TRACK VIDEO",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=FoJ-CYXPuZ0",
+      "published": "2026-11-29T13:00:01+00:00"
+    },
     {
       "id": "k27ik5vDhKA",
       "title": "[SUB] EP.81-2. Baby DONT Cry | 베돈크와 나 베돈크와 나 돌박과 베돈크는 어떤 사이일까 [Baby DONT Cry 'Replay']🔄 2탄 [4K]",
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=k27ik5vDhKA",
-      "published": "2026-11-28T15:17:11+00:00"
+      "published": "2026-11-29T11:00:08+00:00"
     },
     {
       "id": "SlVAsvL2cqQ",
@@ -1246,20 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=1eVACCCWbVI",
       "published": "2026-11-25T06:00:11+00:00"
-    },
-    {
-      "id": "25EoqikuUPg",
-      "title": "[#2026MAMA] ONLY@MAMA『WONDER STAGE 』",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=25EoqikuUPg",
-      "published": "2026-11-25T05:05:03+00:00"
-    },
-    {
-      "id": "Vr09S7znYoU",
-      "title": "[#2026MAMA] ONLY@MAMA『MEGA STAGE 』",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=Vr09S7znYoU",
-      "published": "2026-11-25T05:04:33+00:00"
     }
   ]
 }
