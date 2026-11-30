@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-11-30T13:56:59.623729+00:00",
+  "updated_at": "2026-11-30T16:34:49.688980+00:00",
   "videos": [
+    {
+      "id": "IS0M8Qv8WQ4",
+      "title": "10CM X TJ Monterde - Fine Thank You and You? [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=IS0M8Qv8WQ4",
+      "published": "2026-11-30T16:07:27+00:00"
+    },
+    {
+      "id": "AlYB_voQZY4",
+      "title": "10CM - 폰서트 [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=AlYB_voQZY4",
+      "published": "2026-11-30T16:02:57+00:00"
+    },
+    {
+      "id": "p6UE6vOx_kM",
+      "title": "TJ Monterde - Palagi (Always) [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=p6UE6vOx_kM",
+      "published": "2026-11-30T15:57:04+00:00"
+    },
+    {
+      "id": "gapop0MEXOc",
+      "title": "HAEL HUSAINI - 바람기억 (Memory Of The Wind) [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=gapop0MEXOc",
+      "published": "2026-11-30T15:54:19+00:00"
+    },
+    {
+      "id": "kG8jBc3CNuo",
+      "title": "HAEL HUSAINI - Alangkah (Wouldnt It Be Wonderful) [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=kG8jBc3CNuo",
+      "published": "2026-11-30T15:51:50+00:00"
+    },
+    {
+      "id": "kAa5cB_EH5A",
+      "title": "LA CIMA - SOSSIDE [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=kAa5cB_EH5A",
+      "published": "2026-11-30T15:47:46+00:00"
+    },
+    {
+      "id": "Oz28jczuZFM",
+      "title": "이영지 - SMTM WINNER CYPER + 프락치 + DAN (Remix)  외 3곡 [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=Oz28jczuZFM",
+      "published": "2026-11-30T15:44:29+00:00"
+    },
+    {
+      "id": "lOBiRPr2u6k",
+      "title": "Eastern Indonesian Collective - TABOLA BALE (Head Over Heels) [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=lOBiRPr2u6k",
+      "published": "2026-11-30T15:27:40+00:00"
+    },
+    {
+      "id": "rXf5YN9Xy5Y",
+      "title": "GEN NEO - Losing Game [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=rXf5YN9Xy5Y",
+      "published": "2026-11-30T15:21:06+00:00"
+    },
+    {
+      "id": "vSWbLKwnFmI",
+      "title": "BIGPOM - L A O [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=vSWbLKwnFmI",
+      "published": "2026-11-30T15:16:08+00:00"
+    },
+    {
+      "id": "onB-rWEjwFc",
+      "title": "이승윤 - 게인 주의 [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=onB-rWEjwFc",
+      "published": "2026-11-30T15:10:00+00:00"
+    },
+    {
+      "id": "jnclsUKbHJY",
+      "title": "marzuz - out of the blue [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=jnclsUKbHJY",
+      "published": "2026-11-30T15:05:40+00:00"
+    },
+    {
+      "id": "CY0iInRyLrQ",
+      "title": "Fakhrul Razi - Keris Sakti (Magic dagger) [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=CY0iInRyLrQ",
+      "published": "2026-11-30T15:00:50+00:00"
+    },
+    {
+      "id": "qAmB-i_k5hc",
+      "title": "Velocity - Metamorphosis [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=qAmB-i_k5hc",
+      "published": "2026-11-30T14:58:18+00:00"
+    },
+    {
+      "id": "S6nWKjNewAg",
+      "title": "로이킴 - 봄봄봄 [2026 한·아세안 뮤직페스티벌] | KBS 261130 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=S6nWKjNewAg",
+      "published": "2026-11-30T14:55:01+00:00"
+    },
     {
       "id": "DhDpg69QA8E",
       "title": "[#2026MAMA] AMBASSADOR PARK BO GUM",
@@ -1155,111 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=x_w_NxgIg9I",
       "published": "2026-11-26T10:45:31+00:00"
-    },
-    {
-      "id": "cL14nwSo8Ns",
-      "title": "할머니와 아기쩡이 #방반말",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=cL14nwSo8Ns",
-      "published": "2026-11-26T10:45:21+00:00"
-    },
-    {
-      "id": "QTmM9THV6f4",
-      "title": "[sub] 순둥~순둥 후아~후아한 SBN들의 불꽃 애교 대결🔥 feat. 키 재기 한판 승부😎 | 방금 만났는데 반말부터 하라고요❓🏠 EP.11 | #ENHYPEN",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=QTmM9THV6f4",
-      "published": "2026-11-26T10:00:09+00:00"
-    },
-    {
-      "id": "iu-P5gaI4Gg",
-      "title": "[#2026MAMA] KO1KEYZ | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=iu-P5gaI4Gg",
-      "published": "2026-11-26T09:05:20+00:00"
-    },
-    {
-      "id": "HoCV0KBIa0c",
-      "title": "[#2026MAMA] izna | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=HoCV0KBIa0c",
-      "published": "2026-11-26T09:04:14+00:00"
-    },
-    {
-      "id": "VtG-MGw6BXI",
-      "title": "[#2026MAMA] I.O.I | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=VtG-MGw6BXI",
-      "published": "2026-11-26T09:03:32+00:00"
-    },
-    {
-      "id": "L9pjloXNRpg",
-      "title": "[#2026MAMA] KiiiKiii | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=L9pjloXNRpg",
-      "published": "2026-11-26T09:02:27+00:00"
-    },
-    {
-      "id": "9-b4O6g4eM4",
-      "title": "[#2026MAMA] IVE | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=9-b4O6g4eM4",
-      "published": "2026-11-26T09:01:20+00:00"
-    },
-    {
-      "id": "ElHlvLYFRAw",
-      "title": "[#2026MAMA] LE SSERAFIM | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=ElHlvLYFRAw",
-      "published": "2026-11-26T09:00:22+00:00"
-    },
-    {
-      "id": "u33Nma8tW5A",
-      "title": "[Playlist] 힙합은 기세다. YG HIPHOP ARCHIVE | 1997-2026",
-      "channel": "YG ENTERTAINMENT",
-      "url": "https://www.youtube.com/watch?v=u33Nma8tW5A",
-      "published": "2026-11-26T09:00:05+00:00"
-    },
-    {
-      "id": "aG7rpY6lm_0",
-      "title": "POV: ootd 찍고  싶은데 내가 너무 내향형일 때 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=aG7rpY6lm_0",
-      "published": "2026-11-26T02:04:56+00:00"
-    },
-    {
-      "id": "BF0wXPiALKk",
-      "title": "[#2026MAMA] PERFORMANCE HIGHLIGHT 🌟 izna",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=BF0wXPiALKk",
-      "published": "2026-11-26T01:02:24+00:00"
-    },
-    {
-      "id": "cZ2R-UVqKo4",
-      "title": "[#2026MAMA] PERFORMANCE HIGHLIGHT 🌟 KO1KEYZ (Korean ver.)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=cZ2R-UVqKo4",
-      "published": "2026-11-26T01:01:14+00:00"
-    },
-    {
-      "id": "swmhSkcKxwM",
-      "title": "[#2026MAMA] PERFORMANCE HIGHLIGHT 🌟 ENHYPEN",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=swmhSkcKxwM",
-      "published": "2026-11-26T01:00:06+00:00"
-    },
-    {
-      "id": "Y66dF8xW-Lg",
-      "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN🎉 라인업 무대 모음 2탄 | MUSIC BANK GLOBAL FESTIVAL Stage Compilation",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Y66dF8xW-Lg",
-      "published": "2026-11-25T13:00:11+00:00"
-    },
-    {
-      "id": "9qj35QmU0xI",
-      "title": "[#IDOLSTABLE/EP.08] 오늘도 평화로운 현실 남매 케미",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=9qj35QmU0xI",
-      "published": "2026-11-25T12:16:05+00:00"
     }
   ]
 }
