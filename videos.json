@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-11-30T04:48:14.586951+00:00",
+  "updated_at": "2026-11-30T08:17:04.454272+00:00",
   "videos": [
+    {
+      "id": "ZKwwBUDtGIg",
+      "title": "[#2026MAMA] Supporting Girls’ Bright Dreams | 유인나 (YOO INNA) | Mnet 261120 방송",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=ZKwwBUDtGIg",
+      "published": "2026-11-30T05:59:28+00:00"
+    },
     {
       "id": "e5CWgZVzsvQ",
       "title": "PLAVE X RIIZE 'Lowkey' MV",
@@ -1253,13 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=HpZcB95tb3A",
       "published": "2026-11-25T12:08:12+00:00"
-    },
-    {
-      "id": "Fx4DMaun9DM",
-      "title": "[#IDOLSTABLE/EP.08] 아돌테 식구들 합이 왜 이리 좋아",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=Fx4DMaun9DM",
-      "published": "2026-11-25T12:07:17+00:00"
     }
   ]
 }
