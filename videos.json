@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T02:42:54.461696+00:00",
+  "updated_at": "2026-12-01T05:46:05.956614+00:00",
   "videos": [
     {
       "id": "IS0M8Qv8WQ4",
@@ -161,6 +161,13 @@
       "channel": "SMTOWN",
       "url": "https://www.youtube.com/watch?v=facbcD1b2B4",
       "published": "2026-11-30T09:00:35+00:00"
+    },
+    {
+      "id": "S2Imr6n7YSk",
+      "title": "[리무진서비스] EP.245 오마이걸 효정 | OH MY GIRL HYOJUNG | 미완성일지도, Flashback, 다시 난, 여기, 그대네요",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=S2Imr6n7YSk",
+      "published": "2026-11-30T07:37:31+00:00"
     },
     {
       "id": "ZKwwBUDtGIg",
@@ -1252,13 +1259,6 @@
       "title": "🧛두 얼굴의(?) 미소천사🪽 #방반말",
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=5148OKYYxZk",
-      "published": "2026-11-26T10:45:31+00:00"
-    },
-    {
-      "id": "x_w_NxgIg9I",
-      "title": "도토리 키 재기 #방반말",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=x_w_NxgIg9I",
       "published": "2026-11-26T10:45:31+00:00"
     }
   ]
