@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-01T14:43:36.322305+00:00",
+  "updated_at": "2026-12-01T17:24:18.544686+00:00",
   "videos": [
+    {
+      "id": "AE8HrVUTqaU",
+      "title": "NiziU(니쥬) \"Jolly Jolly\" M/V",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=AE8HrVUTqaU",
+      "published": "2026-12-01T15:00:12+00:00"
+    },
     {
       "id": "ym3E4ezKGEU",
       "title": "미완성일지도 | 오마이걸 효정 [리무진서비스 EP245]",
@@ -1253,13 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=xHu4cqizc1M",
       "published": "2026-11-26T12:10:20+00:00"
-    },
-    {
-      "id": "mRIIst3Gjsw",
-      "title": "[#2026MAMA] Stars in Motion: #LEEJUNHO (이준호)💫",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=mRIIst3Gjsw",
-      "published": "2026-11-26T11:24:31+00:00"
     }
   ]
 }
