@@ -130,7 +130,7 @@
   </style>
 </head>
 <body>
-  <header><div class="brand">77 MAGAZINE STUDIO <small>Feed & Reels & Logo thumbnail maker</small></div><nav class="studio-nav" aria-label="페이지 메뉴"><a href="./index.html" aria-current="page">사진 편집기</a><a href="./news.html">연예 뉴스</a><a href="./ai.html">글쓰기</a><a href="./video.html">영상 편집기</a></nav><div class="tag">브라우저 편집 · 자동 저장</div></header>
+  <header><div class="brand">77 MAGAZINE STUDIO <small>Feed & Reels & Logo thumbnail maker</small></div><nav class="studio-nav" aria-label="페이지 메뉴"><a href="./index.html" aria-current="page">사진 편집기</a><a href="./news.html">연예 뉴스</a><a href="./ai.html">글쓰기</a><a href="./video.html">영상 편집기</a></nav><div class="tag">브라우저 편집 · 자동 저장 <span title="사진 출력 품질 개선" style="font-size:10px;color:#9299a8;margin-left:6px">v1.9.3</span></div></header>
   <dialog id="resetConfirmDialog" class="reset-dialog" aria-labelledby="resetDialogTitle">
     <h2 id="resetDialogTitle">현재 템플릿을 초기화할까요?</h2>
     <p>현재 템플릿의 사진(콜라주 포함), 제목, 스티커와 설정이 모두 삭제됩니다.<br>다른 템플릿은 그대로 유지됩니다.</p>
@@ -342,6 +342,8 @@
   'use strict';
   const $ = id => document.getElementById(id);
   const canvas=$('canvas'), ctx=canvas.getContext('2d');
+  // Preserve edge detail during image downscaling in preview and export.
+  function useHighQualityResampling(){ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';}
   const defaults=()=>({
     title:'',titleSize:88,titleColor:'#ffffff',zoom:100,offsetX:0,offsetY:0,
     feedSubtitle:'',feedSubtitleSize:46,feedSubtitleColor:'#ffffff',
@@ -822,7 +824,7 @@
     drawLogo(540,1815,68);
     if(s.feedArrowEnabled!==false){ctx.strokeStyle='#fff';ctx.lineWidth=4.5;ctx.lineCap='square';ctx.lineJoin='miter';ctx.beginPath();ctx.moveTo(895,1810);ctx.lineTo(1011,1810);ctx.moveTo(994,1793);ctx.lineTo(1011,1810);ctx.lineTo(994,1827);ctx.stroke()}
   }
-  function paint(showSelection=true){ctx.clearRect(0,0,canvas.width,canvas.height);drawPhoto();if(mode==='logo'){drawLogo(540,1288,65);return}if(mode==='fit45'){if(current().fitLogoEnabled)drawLogo(540,1288,65);return}drawOverlay();if(mode==='feed')drawFeed();else if(mode==='reels'&&editorial())drawEditorial();else drawReels();drawStickers(showSelection)}
+  function paint(showSelection=true){useHighQualityResampling();ctx.clearRect(0,0,canvas.width,canvas.height);drawPhoto();if(mode==='logo'){drawLogo(540,1288,65);return}if(mode==='fit45'){if(current().fitLogoEnabled)drawLogo(540,1288,65);return}drawOverlay();if(mode==='feed')drawFeed();else if(mode==='reels'&&editorial())drawEditorial();else drawReels();drawStickers(showSelection)}
   fields.forEach(id=>{const el=$(id);const event=el.type==='checkbox'||el.type==='color'?'change':'input';const update=()=>{if(id==='zoom'){current()[photoProps().zoom]=getField(el)}else{current()[id]=getField(el)};if(id==='zoom'){clampPhotoOffset();updateCollageUI()}if(id.endsWith('Size'))$(id+'Value').textContent=current()[id]+'px';if(['titleColor','feedSubtitleColor','reelsSubtitleColor'].includes(id))$(id+'Value').textContent=current()[id].toUpperCase();if(id==='labelEnabled'){$('labelControls').style.opacity=el.checked?'1':'.45';$('labelControls').style.pointerEvents=el.checked?'auto':'none'}persist();paint()};el.addEventListener(event,update);if(event==='change'&&el.type==='color')el.addEventListener('input',update)});
   $('textGradient').addEventListener('input',e=>{current().textGradient=Number(e.target.value);$('textGradientValue').textContent=e.target.value+'%';persist();paint()});
   $('feedArrowEnabled').addEventListener('change',e=>{current().feedArrowEnabled=e.target.checked;persist();paint()});
@@ -1021,12 +1023,20 @@
   $('save').onclick=async()=>{
     if(activeSlots().some(side=>!photoFor(side))){setStatus('사용할 사진을 모두 업로드해주세요.');return}
     const f=$('format').value;
-    const mime=f==='png'?'image/png':'image/jpeg',quality=f==='high'?.94:.67;
+    const mime=f==='png'?'image/png':'image/jpeg',quality=f==='high'?.98:.85;
     const filename=`77_${mode}_${new Date().toISOString().slice(0,10)}.${f==='png'?'png':'jpg'}`;
     $('save').disabled=true;setStatus('이미지를 만드는 중입니다…');
     try{
       if(document.fonts)await document.fonts.ready;
-      paint();
+      const lowSources=activeSlots().filter(side=>{
+        const im=photoFor(side),r=slotRect(side),p=photoProps(side);
+        if(!im||!r||!p)return false;
+        const zoom=(Number(current()[p.zoom])||100)/100;
+        const scale=Math.max(r.w/im.width,r.h/im.height)*zoom;
+        return scale>1.8;
+      });
+      if(lowSources.length)setStatus('원본 사진을 크게 확대했어. 저장 후 일부 흐릿할 수 있어.');
+      paint(false); // Selection UI should not be baked into the output
       let blob=null;
       if(typeof canvas.toBlob==='function'){
         try{blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error('이미지 생성 결과가 비어 있습니다.')),mime,quality))}catch(err){console.warn('toBlob 실패, 데이터 URL로 재시도:',err)}
@@ -1039,7 +1049,7 @@
       if(url)setTimeout(()=>URL.revokeObjectURL(url),15000);
       setStatus(`이미지 저장 요청 완료 · ${canvas.width} × ${canvas.height} px`);
     }catch(e){console.error('이미지 내보내기 오류:',e);setStatus(`다운로드 오류: ${e && e.message?e.message:'알 수 없는 문제'} · 온라인 주소에서 다시 시도해 주세요.`)}
-    finally{$('save').disabled=false}
+    finally{$('save').disabled=false;paint()}
   };
   $('addEmoji').onclick=()=>{addEmojiSticker($('emojiInput').value);$('emojiInput').value=''};
   $('emojiInput').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();$('addEmoji').click()}});
