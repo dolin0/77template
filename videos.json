@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-03T09:16:43.214898+00:00",
+  "updated_at": "2026-12-03T11:57:03.861026+00:00",
   "videos": [
+    {
+      "id": "LgNUutCqdKM",
+      "title": "[미리보기] 유세윤 - 가시 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=LgNUutCqdKM",
+      "published": "2026-12-03T10:08:31+00:00"
+    },
+    {
+      "id": "eZGNceWRXhw",
+      "title": "[미리보기] 효린X성시경 - 친구라도 될 걸 그랬어 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=eZGNceWRXhw",
+      "published": "2026-12-03T10:08:12+00:00"
+    },
+    {
+      "id": "7Vne0U2CCiU",
+      "title": "[미리보기] 먼데이 키즈X곽범 - 이런 남자 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=7Vne0U2CCiU",
+      "published": "2026-12-03T10:05:24+00:00"
+    },
+    {
+      "id": "gehJzikChYs",
+      "title": "[미리보기] 자우림 - 스물다섯, 스물하나 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=gehJzikChYs",
+      "published": "2026-12-03T10:05:03+00:00"
+    },
+    {
+      "id": "VZvnixAgZSI",
+      "title": "[sub] 방지민의 방금 만났는데 방어부터🐟 먹으라고요? 이즈나 2주년 돼지파티🐷 | 방금 만났는데 반말부터 하라고요❓🏠 EP.12 | #izna",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=VZvnixAgZSI",
+      "published": "2026-12-03T10:00:11+00:00"
+    },
     {
       "id": "W8DjIp_IZ-E",
       "title": "[#IDOLSTABLE/하이라이트] 오늘 밥친구로 이거 어때? 군침 도는 글로벌 음식 탐방",
@@ -105,13 +140,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=8Q9mB-zMlHQ",
       "published": "2026-12-03T04:00:42+00:00"
-    },
-    {
-      "id": "VZvnixAgZSI",
-      "title": "[sub] 방지민의 방금 만났는데 방어부터🐟 먹으라고요? 이즈나 2주년 돼지파티🐷 | 방금 만났는데 반말부터 하라고요❓🏠 EP.12 | #izna",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=VZvnixAgZSI",
-      "published": "2026-12-03T02:00:53+00:00"
     },
     {
       "id": "s12Jn4MBD4M",
@@ -1232,34 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=nnPIAb3wlTc",
       "published": "2026-11-27T13:17:34+00:00"
-    },
-    {
-      "id": "k8IkAQLmrFI",
-      "title": "“다음 노래하고 빨리 가시죠” 행복한 유부남 신용재에 배 아픈 성시경(?) [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=k8IkAQLmrFI",
-      "published": "2026-11-27T13:15:27+00:00"
-    },
-    {
-      "id": "Lgempu34gYQ",
-      "title": "신용재 (2F) - 이유 (드라마 ＜시크릿가든＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Lgempu34gYQ",
-      "published": "2026-11-27T13:08:40+00:00"
-    },
-    {
-      "id": "Qqao-bWOnhU",
-      "title": "성시경 - 내 슬픔만큼 그대가 행복하길 [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Qqao-bWOnhU",
-      "published": "2026-11-27T13:00:49+00:00"
-    },
-    {
-      "id": "Ynbr-9Gy_Ds",
-      "title": "천사 등장, 입덕 완료 😇 [BABY ANGEL] 챌린지",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Ynbr-9Gy_Ds",
-      "published": "2026-11-27T12:55:19+00:00"
     }
   ]
 }
