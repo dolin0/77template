@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-03T23:18:45.168700+00:00",
+  "updated_at": "2026-12-04T02:52:36.040115+00:00",
   "videos": [
+    {
+      "id": "4Gm-YgxEFy8",
+      "title": "[#IDOLSTABLE/EP.10 예고] 눈물 나게 맛있는 장하오 요리",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=4Gm-YgxEFy8",
+      "published": "2026-12-04T02:06:35+00:00"
+    },
+    {
+      "id": "y73HilliywM",
+      "title": "[#IDOLSTABLE/EP.10 예고] 첫눈 왔을 때 떠오르는 것?!",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=y73HilliywM",
+      "published": "2026-12-04T02:05:39+00:00"
+    },
+    {
+      "id": "_YaekWszQBk",
+      "title": "[EN/JP/ID/TH/ZH] [#IDOLSTABLE/EP.10 예고] '가게가 어디예요?' 추위도 잊게 할 겨울의 맛",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=_YaekWszQBk",
+      "published": "2026-12-04T02:00:11+00:00"
+    },
     {
       "id": "CiYS01OLO20",
       "title": "[#2026MAMA] ONLY@MAMA FAN COMMENTS COMPILATION",
@@ -1239,27 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=QBMsmfTIaII",
       "published": "2026-11-27T13:45:40+00:00"
-    },
-    {
-      "id": "g8sxLMaPhBE",
-      "title": "웬디 (WENDY) - 서울의 달 [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=g8sxLMaPhBE",
-      "published": "2026-11-27T13:41:58+00:00"
-    },
-    {
-      "id": "dS5zJ8qPXtc",
-      "title": "SM 오디션에서 붐붐파우 박수 친  웬디ㅋㅋ [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=dS5zJ8qPXtc",
-      "published": "2026-11-27T13:38:54+00:00"
-    },
-    {
-      "id": "A-eVEJGrr98",
-      "title": "웬디 (WENDY) - Daydream (드라마 ＜이 사랑 통역 되나요?＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=A-eVEJGrr98",
-      "published": "2026-11-27T13:34:22+00:00"
     }
   ]
 }
