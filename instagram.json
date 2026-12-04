@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:20:40.400025+00:00",
+  "updated_at": "2026-12-04T02:43:23.750272+00:00",
   "mode": "not_configured",
   "accounts": [
     "eyesmag",
@@ -30,13 +30,6 @@
     },
     {
       "account": "eyesmag",
-      "title": "엔하이픈 전 멤버 희승, 에반으로 새 출발 예고 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmhrSDJSUURJZ29RQU4zOXNxNXYxc21TbU5ISDF3SGhWTW1RbnZyY0luTEphVjlsRnlRTEEzVk5zelFkWEswNzZLY2ItTnpNRkpLb2tYTXBHRTVVcUkzSEtLcVhGWlZTSDJBaVZBV25SeXFCc3U2dW5qWnFpSHZUOUZsMWE?oc=5",
-      "published": "2026-04-08T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
       "title": "인스타그램, 스토리 몰래보기 가능해진다? - 아이즈매거진 | eyesmag",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50MDFZRmw2N2pLd1RFS1QzT2EtMWZOb3k4QmVoOGZFczJvZTNDRC1CN2Y1YnJ1Y3Y5dlFKYXJzTUV3azNCMXFxTUVaN2JqQkdielM0Ri1rdFB4MExodS1sYmRTbmVYMUls?oc=5",
       "published": "2026-03-30T07:00:00+00:00",
@@ -61,6 +54,13 @@
       "title": "종이 잡지 저물고 '손 안의 디지털 페이지' 부상 - 시빅뉴스",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qaGVyR1F0akp6Z1Y5NzBrU0V5V0RlMUFpTGwwZ2xlNlRmUThDbG5XV1pOYllNb2hhM09mS0l4SFBmWVM4SFhBSk55MHcwNzJsOUxMSV9Pc3ZVYnAtUzZDaE1ZRmI3d1lhT0sw?oc=5",
       "published": "2025-05-12T07:00:00+00:00",
+      "source": "indexed_news"
+    },
+    {
+      "account": "eyesmag",
+      "title": "인스타그램, 영상 편집 앱 ‘에디츠’ 출시 - 아이즈매거진 | eyesmag",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXMUJjYVMxUVY5bXZKc0hRTEY0azNYbUtTQ2dmZEtXZFNGdl9fV25icnNhcVFzVDI0elh1Z3pRLV9fY1J0dlhHZEgtcG9WTUJab2h2VE9JLTFWQVVjQjF2T0ln?oc=5",
+      "published": "2025-04-22T07:00:00+00:00",
       "source": "indexed_news"
     },
     {
