@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-04T04:51:42.354769+00:00",
+  "updated_at": "2026-12-04T08:01:57.908702+00:00",
   "videos": [
+    {
+      "id": "fCdz1ffgzWw",
+      "title": "LE SSERAFIM (르세라핌) 'Made My Night (Holiday Remix)' Official Visualizer",
+      "channel": "HYBE LABELS",
+      "url": "https://www.youtube.com/watch?v=fCdz1ffgzWw",
+      "published": "2026-12-04T05:00:01+00:00"
+    },
     {
       "id": "wfKd2eSDmRs",
       "title": "[리무진서비스] 로맨틱한 겨울맞이 필승곡 제출합니다🎄✨ | EP.246 선공개 영상 #shorts #리무진서비스 #마크리",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=uzYjJGM0XQY",
       "published": "2026-11-27T14:54:54+00:00"
-    },
-    {
-      "id": "YQI3-vBPw4I",
-      "title": "[세로] 웬디 (WENDY) - 서울의 달 [더 시즌즈-성시경의 고막남친] | KBS 261127 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=YQI3-vBPw4I",
-      "published": "2026-11-27T14:54:22+00:00"
     }
   ]
 }
