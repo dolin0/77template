@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-06T07:51:08.310914+00:00",
+  "updated_at": "2026-12-06T10:30:00.987632+00:00",
   "videos": [
+    {
+      "id": "YhGmRA2X_SI",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TAEYANG🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=YhGmRA2X_SI",
+      "published": "2026-12-06T09:57:45+00:00"
+    },
+    {
+      "id": "joPVSxDcrus",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TAEYANG🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=joPVSxDcrus",
+      "published": "2026-12-06T09:55:00+00:00"
+    },
+    {
+      "id": "vhO7qO5mveQ",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #IVE🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=vhO7qO5mveQ",
+      "published": "2026-12-06T09:54:06+00:00"
+    },
+    {
+      "id": "zYyTTGUcBNM",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #IVE🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=zYyTTGUcBNM",
+      "published": "2026-12-06T09:54:03+00:00"
+    },
+    {
+      "id": "sxx5nwqub8s",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #LE_SSERAFIM🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=sxx5nwqub8s",
+      "published": "2026-12-06T09:50:14+00:00"
+    },
+    {
+      "id": "FA5x_G6GXno",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #LE_SSERAFIM🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=FA5x_G6GXno",
+      "published": "2026-12-06T09:50:01+00:00"
+    },
+    {
+      "id": "2byNa390VIA",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #ZEROBASEONE🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=2byNa390VIA",
+      "published": "2026-12-06T09:39:50+00:00"
+    },
+    {
+      "id": "nl0pWGtkskE",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #ZEROBASEONE🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=nl0pWGtkskE",
+      "published": "2026-12-06T09:36:20+00:00"
+    },
+    {
+      "id": "Ct4yO_xDj58",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #CORTIS🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=Ct4yO_xDj58",
+      "published": "2026-12-06T09:33:50+00:00"
+    },
+    {
+      "id": "AKPQJ1UjIEY",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #CORTIS🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=AKPQJ1UjIEY",
+      "published": "2026-12-06T09:33:47+00:00"
+    },
+    {
+      "id": "NLQwh68t0_c",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #andTEAM🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=NLQwh68t0_c",
+      "published": "2026-12-06T09:33:45+00:00"
+    },
+    {
+      "id": "_0M99OsK9VE",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #IOI (NA YOUNG, YOOJUNG, JEON SOMI) X #izna X #KiiiKiii🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=_0M99OsK9VE",
+      "published": "2026-12-06T09:33:43+00:00"
+    },
+    {
+      "id": "_Nql8Ij3BJg",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #izna🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=_Nql8Ij3BJg",
+      "published": "2026-12-06T09:33:40+00:00"
+    },
+    {
+      "id": "HyTjwlX4wZU",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #KiiiKiii🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=HyTjwlX4wZU",
+      "published": "2026-12-06T09:33:35+00:00"
+    },
+    {
+      "id": "NUgWXqIGkJI",
+      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TREASURE🎬",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=NUgWXqIGkJI",
+      "published": "2026-12-06T09:33:33+00:00"
+    },
     {
       "id": "p-f-I6CSbME",
       "title": "[#2026MAMA] From REHEARSAL to STAGE: #BIGBANG🎬",
@@ -1155,111 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=7gcnXaiObL0",
       "published": "2026-12-02T09:05:58+00:00"
-    },
-    {
-      "id": "1klQh8jNP3s",
-      "title": "[#2026MAMA] REACTION CAM ♬ BIGBANG (빅뱅) - TIMECOSMOSMEDLEY + 기립 (GiiiRIP) ④",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=1klQh8jNP3s",
-      "published": "2026-12-02T09:05:49+00:00"
-    },
-    {
-      "id": "FMA3KsEAbrE",
-      "title": "[#2026MAMA] REACTION CAM ♬ BIGBANG (빅뱅) - TIMECOSMOSMEDLEY + 기립 (GiiiRIP) ③",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=FMA3KsEAbrE",
-      "published": "2026-12-02T09:05:38+00:00"
-    },
-    {
-      "id": "ThjMojTGdEk",
-      "title": "[#2026MAMA] REACTION CAM ♬ 태양 - BAD + LIVE FAST DIE SLOW ①",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=ThjMojTGdEk",
-      "published": "2026-12-02T09:05:36+00:00"
-    },
-    {
-      "id": "YZupJys6wb8",
-      "title": "[#2026MAMA] REACTION CAM ♬ 태양 - BAD + LIVE FAST DIE SLOW  ②",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=YZupJys6wb8",
-      "published": "2026-12-02T09:05:35+00:00"
-    },
-    {
-      "id": "gHf6k4s-D8w",
-      "title": "[#2026MAMA] REACTION CAM ♬ BIGBANG (빅뱅) - TIMECOSMOSMEDLEY + 기립 (GiiiRIP) ①",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=gHf6k4s-D8w",
-      "published": "2026-12-02T09:05:35+00:00"
-    },
-    {
-      "id": "gIFPGjaIjzA",
-      "title": "[#2026MAMA] REACTION CAM ♬ BIGBANG (빅뱅) - TIMECOSMOSMEDLEY + 기립 (GiiiRIP) ⑥",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=gIFPGjaIjzA",
-      "published": "2026-12-02T09:05:23+00:00"
-    },
-    {
-      "id": "Aq5PzxgeN4A",
-      "title": "[#2026MAMA] REACTION CAM ♬ 태양 - BAD + LIVE FAST DIE SLOW ③",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=Aq5PzxgeN4A",
-      "published": "2026-12-02T09:05:07+00:00"
-    },
-    {
-      "id": "lA-CCbstcbw",
-      "title": "[#2026MAMA] REACTION CAM ♬ 아이오아이 (NAYOUNG, YOOJUNG, JEONSOMI) X izna X KiiiKiii -  갑자기",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=lA-CCbstcbw",
-      "published": "2026-12-02T09:02:14+00:00"
-    },
-    {
-      "id": "JywQdGRgn5U",
-      "title": "[#2026MAMA] REACTION CAM ♬ CL - SAY IT TO MY FACE + ICONIC (MAMA ver.)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=JywQdGRgn5U",
-      "published": "2026-12-02T09:01:27+00:00"
-    },
-    {
-      "id": "PmX6hReh7ks",
-      "title": "[#2026MAMA] REACTION CAM ♬ BIGBANG (빅뱅) - TIMECOSMOSMEDLEY + 기립 (GiiiRIP)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=PmX6hReh7ks",
-      "published": "2026-12-02T09:00:39+00:00"
-    },
-    {
-      "id": "Zsxo-9dW_2Y",
-      "title": "THE SQUAD | IVE - Renegade MV",
-      "channel": "STARSHIP",
-      "url": "https://www.youtube.com/watch?v=Zsxo-9dW_2Y",
-      "published": "2026-12-02T09:00:25+00:00"
-    },
-    {
-      "id": "6315w29fl0s",
-      "title": "[#2026MAMA] REACTION CAM ♬  태양 - BAD + LIVE FAST DIE SLOW",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=6315w29fl0s",
-      "published": "2026-12-02T08:59:04+00:00"
-    },
-    {
-      "id": "ug0Nzg_CMcE",
-      "title": "[#2026MAMA] REACTION CAM ♬ CL - Fire + 내가 제일 잘 나가 (MAMA ver.) ③",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=ug0Nzg_CMcE",
-      "published": "2026-12-02T08:55:22+00:00"
-    },
-    {
-      "id": "5mXSaf0t4JI",
-      "title": "아니 누가 고막남친을 그렇게 읽어요 ㅡㅡ... [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=5mXSaf0t4JI",
-      "published": "2026-12-02T06:31:53+00:00"
-    },
-    {
-      "id": "UI3vb9w5JiY",
-      "title": "잠깐 잊었는데  다시 홍이삭 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=UI3vb9w5JiY",
-      "published": "2026-12-02T06:30:45+00:00"
     }
   ]
 }
