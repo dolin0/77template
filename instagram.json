@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:43:15.265956+00:00",
+  "updated_at": "2026-12-07T08:00:01.799316+00:00",
   "mode": "not_configured",
   "accounts": [
     "eyesmag",
@@ -57,6 +57,13 @@
       "source": "indexed_news"
     },
     {
+      "account": "eyesmag",
+      "title": "공식 인스타그램 게시물을 모두 삭제한 구찌, 오늘 공개될 쇼는? - 아이즈매거진 | eyesmag",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZndOLU9SQUFjZEtxQ0pZbk95WDY4Y1ZUUjVsUVZGdTdkODh5dnB1eEl2SnVrRjhhUkw2TnhNMmtISU5aWWdMVmdHMlNGWXVuTGNGLU9yUllad1M3Q0FpS0NB?oc=5",
+      "published": "2025-09-23T07:00:00+00:00",
+      "source": "indexed_news"
+    },
+    {
       "account": "fastpapermag",
       "title": "종이 잡지 저물고 '손 안의 디지털 페이지' 부상 - civicnews.com",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qaGVyR1F0akp6Z1Y5NzBrU0V5V0RlMUFpTGwwZ2xlNlRmUThDbG5XV1pOYllNb2hhM09mS0l4SFBmWVM4SFhBSk55MHcwNzJsOUxMSV9Pc3ZVYnAtUzZDaE1ZRmI3d1lhT0sw?oc=5",
@@ -89,13 +96,6 @@
       "title": "인스타그램으로 돌아본 2023년 트렌드 - 아이즈매거진 | eyesmag",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZ2RaUXJBMXNLbVpoZGlEOXNaaVhfQWJ1V2cxNGpNYU90ZjNPZWxCaVVUN01TZDkydHNhWmRXMXFzUzUtbVFLdE16eld4RmtLWXRxRTRZN1kwN21nazE0a3BSOUVHQ3BGYXc?oc=5",
       "published": "2023-12-04T08:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "메타, 페이스북・인스타그램에 구독 서비스 도입한다 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjVWRFdsQlFidzRfMHdtSnE1cEk0YTBDRlRWSzgzdU5Kdy1tMzVjY2w2QjF5cHpiVlRCTDZfSF9lMEQ3X2ZjdW9OT0RIcHZMTG1GTERLamIzMnM2Z2lDZ2ZzV0MyNUNTYkNHRVYtb2NlV3luN3VUVUdfcVBzdHN2QnRKbXJ3Sk40TjJadmNuNA?oc=5",
-      "published": "2023-10-30T07:00:00+00:00",
       "source": "indexed_news"
     },
     {
