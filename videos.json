@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-08T04:39:16.174518+00:00",
+  "updated_at": "2026-12-08T07:59:17.095986+00:00",
   "videos": [
+    {
+      "id": "GtkCe-Gpqk4",
+      "title": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=GtkCe-Gpqk4",
+      "published": "2026-12-08T05:00:06+00:00"
+    },
     {
       "id": "rmkdTZPaTJk",
       "title": "[#2026MAMA] 빅뱅의 1억 살 콜라보 상대 #BIGBANG with Google Gemini",
@@ -189,6 +196,13 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=CQ98bKCUEl4",
       "published": "2026-12-07T08:00:20+00:00"
+    },
+    {
+      "id": "c6tTX9qr7sw",
+      "title": "[리무진서비스] EP.246 마크리 | Mark Lee | “What’s your dream?”, “Don’t have one”, 옛사랑, DINOSAUR, Ohio",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=c6tTX9qr7sw",
+      "published": "2026-12-07T07:11:33+00:00"
     },
     {
       "id": "YhGmRA2X_SI",
@@ -1246,20 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=oN7GlFaoKmk",
       "published": "2026-12-03T09:04:10+00:00"
-    },
-    {
-      "id": "VuNXebWSk4c",
-      "title": "[#2026MAMA] REACTION CAM ♬ BABYMONSTER - 춤(CHOOM) (MAMA ver.)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=VuNXebWSk4c",
-      "published": "2026-12-03T09:03:29+00:00"
-    },
-    {
-      "id": "2X123NRrAP8",
-      "title": "[#2026MAMA] REACTION CAM ♬ ALPHA DRIVE ONE - BORN DIRE",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=2X123NRrAP8",
-      "published": "2026-12-03T09:03:23+00:00"
     }
   ]
 }
