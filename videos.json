@@ -1,6 +1,125 @@
 {
-  "updated_at": "2026-12-08T07:59:17.095986+00:00",
+  "updated_at": "2026-12-08T10:35:48.136311+00:00",
   "videos": [
+    {
+      "id": "49rWlm0ml9c",
+      "title": "DINOSAUR | 마크리 [리무진서비스 EP246]",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=49rWlm0ml9c",
+      "published": "2026-12-08T09:30:26+00:00"
+    },
+    {
+      "id": "rbk4l6kkDg0",
+      "title": "Ohio | 이무진 & 마크리 [리무진서비스 EP246]",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=rbk4l6kkDg0",
+      "published": "2026-12-08T09:30:03+00:00"
+    },
+    {
+      "id": "c6tTX9qr7sw",
+      "title": "[리무진서비스] EP.246 마크리 | Mark Lee | “What’s your dream?”, “Don’t have one”, 옛사랑, DINOSAUR, Ohio",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=c6tTX9qr7sw",
+      "published": "2026-12-08T09:00:10+00:00"
+    },
+    {
+      "id": "AsjPwNnqi4I",
+      "title": "[#2026MAMA] WOODZ | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=AsjPwNnqi4I",
+      "published": "2026-12-08T08:22:02+00:00"
+    },
+    {
+      "id": "UZ2ekTB9BCg",
+      "title": "[#2026MAMA] ZEROBASEONE (제로베이스원) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=UZ2ekTB9BCg",
+      "published": "2026-12-08T08:20:35+00:00"
+    },
+    {
+      "id": "DMaQkVGizqw",
+      "title": "[#2026MAMA] Street World Fighter : Directors' War (스트릿 월드 파이터 : 디렉터스 워) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=DMaQkVGizqw",
+      "published": "2026-12-08T08:13:38+00:00"
+    },
+    {
+      "id": "Aeyaaj0XV7A",
+      "title": "[#2026MAMA] TUIDE | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=Aeyaaj0XV7A",
+      "published": "2026-12-08T08:10:25+00:00"
+    },
+    {
+      "id": "ixu96J7PNg0",
+      "title": "[#2026MAMA] TREASURE (트레저) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=ixu96J7PNg0",
+      "published": "2026-12-08T08:09:32+00:00"
+    },
+    {
+      "id": "qVK5m0rSOqA",
+      "title": "[#2026MAMA] Panic (패닉) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=qVK5m0rSOqA",
+      "published": "2026-12-08T08:08:04+00:00"
+    },
+    {
+      "id": "aUK7dh5ITYs",
+      "title": "[#2026MAMA] MODYSSEY (모디세이) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=aUK7dh5ITYs",
+      "published": "2026-12-08T08:07:13+00:00"
+    },
+    {
+      "id": "biFqFHsuFEo",
+      "title": "[#2026MAMA] RESCENE (리센느) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=biFqFHsuFEo",
+      "published": "2026-12-08T08:06:16+00:00"
+    },
+    {
+      "id": "bI3iwAffRE0",
+      "title": "[#2026MAMA] NCT WISH | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=bI3iwAffRE0",
+      "published": "2026-12-08T08:05:35+00:00"
+    },
+    {
+      "id": "fIbSx-htVQA",
+      "title": "[#2026MAMA] LNGSHOT | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=fIbSx-htVQA",
+      "published": "2026-12-08T08:04:30+00:00"
+    },
+    {
+      "id": "adpnAn0IbM4",
+      "title": "[#2026MAMA] NAYEON (TWICE) (나연) | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=adpnAn0IbM4",
+      "published": "2026-12-08T08:03:11+00:00"
+    },
+    {
+      "id": "wJXTqNp0XaA",
+      "title": "[#2026MAMA] KO1KEYZ | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=wJXTqNp0XaA",
+      "published": "2026-12-08T08:02:33+00:00"
+    },
+    {
+      "id": "bhRDxPE28Zc",
+      "title": "[#2026MAMA] izna | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=bhRDxPE28Zc",
+      "published": "2026-12-08T08:01:37+00:00"
+    },
+    {
+      "id": "9KgPEi4u9Bo",
+      "title": "[#2026MAMA] I.O.I | ALL MOMENTS",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=9KgPEi4u9Bo",
+      "published": "2026-12-08T08:00:37+00:00"
+    },
     {
       "id": "GtkCe-Gpqk4",
       "title": "JYP 접근성 개선 프로젝트 [NEXZ 1ST ASIA TOUR  SAUCIN' THE WORLD]",
@@ -196,13 +315,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=CQ98bKCUEl4",
       "published": "2026-12-07T08:00:20+00:00"
-    },
-    {
-      "id": "c6tTX9qr7sw",
-      "title": "[리무진서비스] EP.246 마크리 | Mark Lee | “What’s your dream?”, “Don’t have one”, 옛사랑, DINOSAUR, Ohio",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=c6tTX9qr7sw",
-      "published": "2026-12-07T07:11:33+00:00"
     },
     {
       "id": "YhGmRA2X_SI",
@@ -1148,118 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=BCVXIJQtsTw",
       "published": "2026-12-04T03:05:30+00:00"
-    },
-    {
-      "id": "tcL_3nxVyWg",
-      "title": "💫이즈나의 버킷리스트 [번지 점프] #방반말",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=tcL_3nxVyWg",
-      "published": "2026-12-04T03:03:59+00:00"
-    },
-    {
-      "id": "SNO-ZYfm15U",
-      "title": "'언니랑 무슨 말 하지...' #방반말",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=SNO-ZYfm15U",
-      "published": "2026-12-04T03:03:49+00:00"
-    },
-    {
-      "id": "4Gm-YgxEFy8",
-      "title": "[#IDOLSTABLE/EP.10 예고] 눈물 나게 맛있는 장하오 요리",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=4Gm-YgxEFy8",
-      "published": "2026-12-04T02:06:35+00:00"
-    },
-    {
-      "id": "y73HilliywM",
-      "title": "[#IDOLSTABLE/EP.10 예고] 첫눈 왔을 때 떠오르는 것?!",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=y73HilliywM",
-      "published": "2026-12-04T02:05:39+00:00"
-    },
-    {
-      "id": "_YaekWszQBk",
-      "title": "[EN/JP/ID/TH/ZH] [#IDOLSTABLE/EP.10 예고] '가게가 어디예요?' 추위도 잊게 할 겨울의 맛",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=_YaekWszQBk",
-      "published": "2026-12-04T02:00:11+00:00"
-    },
-    {
-      "id": "CiYS01OLO20",
-      "title": "[#2026MAMA] ONLY@MAMA FAN COMMENTS COMPILATION",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=CiYS01OLO20",
-      "published": "2026-12-03T13:12:02+00:00"
-    },
-    {
-      "id": "tNE4-uYZzkQ",
-      "title": "[#2026MAMA] ONLY@MAMA FAN COMMENTS COMPILATION",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=tNE4-uYZzkQ",
-      "published": "2026-12-03T13:04:57+00:00"
-    },
-    {
-      "id": "Da7VADe0104",
-      "title": "[#2026MAMA] ONLY@MAMA FAN COMMENTS COMPILATION",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=Da7VADe0104",
-      "published": "2026-12-03T13:00:08+00:00"
-    },
-    {
-      "id": "LgNUutCqdKM",
-      "title": "[미리보기] 유세윤 - 가시 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=LgNUutCqdKM",
-      "published": "2026-12-03T10:08:31+00:00"
-    },
-    {
-      "id": "eZGNceWRXhw",
-      "title": "[미리보기] 효린X성시경 - 친구라도 될 걸 그랬어 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=eZGNceWRXhw",
-      "published": "2026-12-03T10:08:12+00:00"
-    },
-    {
-      "id": "7Vne0U2CCiU",
-      "title": "[미리보기] 먼데이 키즈X곽범 - 이런 남자 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=7Vne0U2CCiU",
-      "published": "2026-12-03T10:05:24+00:00"
-    },
-    {
-      "id": "gehJzikChYs",
-      "title": "[미리보기] 자우림 - 스물다섯, 스물하나 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=gehJzikChYs",
-      "published": "2026-12-03T10:05:03+00:00"
-    },
-    {
-      "id": "VZvnixAgZSI",
-      "title": "[sub] 방지민의 방금 만났는데 방어부터🐟 먹으라고요? 이즈나 2주년 돼지파티🐷 | 방금 만났는데 반말부터 하라고요❓🏠 EP.12 | #izna",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=VZvnixAgZSI",
-      "published": "2026-12-03T10:00:11+00:00"
-    },
-    {
-      "id": "W8DjIp_IZ-E",
-      "title": "[#IDOLSTABLE/하이라이트] 오늘 밥친구로 이거 어때? 군침 도는 글로벌 음식 탐방",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=W8DjIp_IZ-E",
-      "published": "2026-12-03T09:05:12+00:00"
-    },
-    {
-      "id": "b1C6H507SMY",
-      "title": "[#2026MAMA] REACTION CAM ♬ Hearts2Hearts - RUDE! (MAMA ver.)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=b1C6H507SMY",
-      "published": "2026-12-03T09:04:21+00:00"
-    },
-    {
-      "id": "oN7GlFaoKmk",
-      "title": "[#2026MAMA] REACTION CAM ♬ Hearts2Hearts - ICONIC HEART (Korean ver.)",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=oN7GlFaoKmk",
-      "published": "2026-12-03T09:04:10+00:00"
     }
   ]
 }
