@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-09T01:56:58.822968+00:00",
+  "updated_at": "2026-12-09T05:04:24.489515+00:00",
   "videos": [
+    {
+      "id": "s6a4KKGazWU",
+      "title": "모르면 제발 좀 가만히 계세요.. [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=s6a4KKGazWU",
+      "published": "2026-12-09T04:22:40+00:00"
+    },
+    {
+      "id": "WG_rNS_LVJU",
+      "title": "[#IDOLSTABLE/EP.10] #장하오 '𝙨 𝙍𝙚𝙘𝙞𝙥𝙚",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=WG_rNS_LVJU",
+      "published": "2026-12-09T02:00:07+00:00"
+    },
     {
       "id": "49rWlm0ml9c",
       "title": "DINOSAUR | 마크리 [리무진서비스 EP246]",
@@ -1246,20 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=wfKd2eSDmRs",
       "published": "2026-12-04T04:00:07+00:00"
-    },
-    {
-      "id": "jTrXrdaESaE",
-      "title": "[리무진서비스] 찬바람 불 때 마크리의 ＜옛사랑＞ 한 잔☕️🎶 | EP.246 선공개 영상 #shorts #리무진서비스 #마크리",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=jTrXrdaESaE",
-      "published": "2026-12-04T04:00:06+00:00"
-    },
-    {
-      "id": "BCVXIJQtsTw",
-      "title": "독기 다이어트 마쨩 & 탈의실 닌자 빵개 #방반말",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=BCVXIJQtsTw",
-      "published": "2026-12-04T03:05:30+00:00"
     }
   ]
 }
