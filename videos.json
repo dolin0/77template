@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-09T05:04:24.489515+00:00",
+  "updated_at": "2026-12-09T08:40:06.226838+00:00",
   "videos": [
+    {
+      "id": "b9JAl5Lhg-U",
+      "title": "[#2026MAMA] FIRST MAMA STAGE COMPILATION #CHAPTER2",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=b9JAl5Lhg-U",
+      "published": "2026-12-09T05:01:33+00:00"
+    },
+    {
+      "id": "Sr8atnzSlCw",
+      "title": "[#2026MAMA] FIRST MAMA STAGE COMPILATION",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=Sr8atnzSlCw",
+      "published": "2026-12-09T05:00:22+00:00"
+    },
+    {
+      "id": "kGxBHWHdGOk",
+      "title": "[#2026MAMA] FIRST MAMA STAGE COMPILATION #CHAPTER1",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=kGxBHWHdGOk",
+      "published": "2026-12-09T05:00:11+00:00"
+    },
     {
       "id": "s6a4KKGazWU",
       "title": "모르면 제발 좀 가만히 계세요.. [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1239,27 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=kDSbO19DWho",
       "published": "2026-12-04T09:00:24+00:00"
-    },
-    {
-      "id": "DksdGGXeGIY",
-      "title": "[SM Classics] 서울시립교향악단 '첫 눈 (Orchestra Ver.)' MV",
-      "channel": "SMTOWN",
-      "url": "https://www.youtube.com/watch?v=DksdGGXeGIY",
-      "published": "2026-12-04T09:00:09+00:00"
-    },
-    {
-      "id": "fCdz1ffgzWw",
-      "title": "LE SSERAFIM (르세라핌) 'Made My Night (Holiday Remix)' Official Visualizer",
-      "channel": "HYBE LABELS",
-      "url": "https://www.youtube.com/watch?v=fCdz1ffgzWw",
-      "published": "2026-12-04T05:00:01+00:00"
-    },
-    {
-      "id": "wfKd2eSDmRs",
-      "title": "[리무진서비스] 로맨틱한 겨울맞이 필승곡 제출합니다🎄✨ | EP.246 선공개 영상 #shorts #리무진서비스 #마크리",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=wfKd2eSDmRs",
-      "published": "2026-12-04T04:00:07+00:00"
     }
   ]
 }
