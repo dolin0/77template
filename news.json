@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-10T19:54:57.533797+00:00",
+  "updated_at": "2026-12-10T21:42:41.718423+00:00",
   "articles": [
+    {
+      "title": "춤추는 대수사선서 서장으로 출연한 배우…기타무라 소이치로 별세",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBreFgxMkxnNl8wVzl3VmZ2ajNzVTBueE1sX1VYMmhpUEVoU2dCdnhRYmFSbUN6VDZIUjZTQS1XejhJeHJfVzhqOXR4Unk5b3U0?oc=5",
+      "category": "actor",
+      "source": "문화일보",
+      "published": "2026-12-10T21:05:41+00:00"
+    },
+    {
+      "title": "배우 故 주해미, 심장마비로 사망…벌써 3주기 [MHN:그날]",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EQzI0R0N4VFJ0Um8wQ184Z3NyMjhydHZSSnBPOXRiYU9ibW9QUkxzMVJtR2VxaUtRbnNrX2I0b2Q2NmlWUFZvSllwT1hvNTF2WVM3X3ZMSDhpS3dDXzFydmg0RQ?oc=5",
+      "category": "actor",
+      "source": "MHN스포츠",
+      "published": "2026-12-10T21:03:51+00:00"
+    },
+    {
+      "title": "메타버스 이어 가상 아이돌도 접는다…넷마블, 게임에 자원 집중",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55U2hFbVhkMHpyQ3ZzUmV0V1Z3Nkp2cTQzVHNHcnVOOGN1bUwzUEwzdC1jdEZzSzJ4OFlRYUNQQmU0czZDVkw2ak5TN05DUk40U0d3UXktSEFza0pn?oc=5",
+      "category": "idol",
+      "source": "뉴스핌",
+      "published": "2026-12-10T21:00:00+00:00"
+    },
+    {
+      "title": "14.3% 시청률 찍고 종영했는데...한국인이 사랑한 드라마 평판 1위 등극한 '한국 드라마'",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82LVZRay16WDdJU25sRXV2VHhqa2MtXzF5bjFlXzdQTFJYUV9QMnJzTWdPUUE2UmZwY1p1OEIyT3VtUUh6NlZvSElobloyY0NVNHJkWGZ3?oc=5",
+      "category": "drama",
+      "source": "위키트리",
+      "published": "2026-12-10T21:00:00+00:00"
+    },
+    {
+      "title": "[샷!] 숙소 침입에 위치추적기까지…범죄가 된 비뚤어진 팬심",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NTEVkdFliUzlIQjVrb3MtLWtSdHBmczVmZVJNYU5lVS1Rd3NpSmJHUS1kNkpudUVwcnBXTC1OSWVibEhPTE1BeVFQR2RvcWZoblI4djR0SFBPaGvSAWBBVV95cUxNbUVhMGpIbGpWbzZ6YTlmY2pNYU5DR2dsX2N1cjQ1Yk1SaFRSdVR4cmlmS2UzNlRpSHl6eTNUajJvajB3eHc0eGlFTDN6QklhWlNPMUFycDlXc2NmRXhqQjE?oc=5",
+      "category": "idol",
+      "source": "연합뉴스",
+      "published": "2026-12-10T20:50:00+00:00"
+    },
+    {
+      "title": "\"눈물범벅\"… 속편으로 돌아온 1400만 흥행 돌풍 한국 영화",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52clF6OEFmSkNER0I1amVmSU1KYkMwQmxLLVJYMHEwcDhiMlhkWkxqdUFpSE1EdHo1MjhhZHEtMFNPRTNGNTBZZWlZMHlfMkMyZVE3LWxB?oc=5",
+      "category": "drama",
+      "source": "위키트리",
+      "published": "2026-12-10T20:39:00+00:00"
+    },
+    {
+      "title": "김성규, 인피니트 전성기 때 얼마나 떼였길래…소속사 대표 된 후 `수입 4배`",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TQ00wMHdMY0tINXJuVktBaEFhV3UxSFFKRlhEdE8zTDVnTDhuS19fcklSb29ES0hBSjdpUG9rMk1CUDlHazRadUZ6TzVZMmlELWtfX0w1cHhVT1JVb21EaGtydnZRQQ?oc=5",
+      "category": "idol",
+      "source": "마이데일리",
+      "published": "2026-12-10T20:00:00+00:00"
+    },
     {
       "title": "윤남노, JTBC ‘돌아온 취사병’ 출연 확정…2027년 3월 첫 방송",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5URDJLOWJiMTNQT2ZZeU5sR2tkekI5clNkM0FRakdZWDF2anpGSlNLNzdzMks3a2JlYnZfNHlCT2lHYXd3Mk5EN1VfUQ?oc=5",
@@ -91,6 +140,13 @@
       "category": "idol",
       "source": "JTBC",
       "published": "2026-12-10T12:06:30+00:00"
+    },
+    {
+      "title": "K-pop의 국내 인기와 해외 인기, 무엇이 다를까",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoVnlka2VESlZwVkRhRGFPdlRnaVlLdGtxVkg1QXFhYVJPeEF4Y25tYTJ6Y1NvcWszdkFpRjNFaFIwQms0SjFWX3hR?oc=5",
+      "category": "idol",
+      "source": "뉴스N연합",
+      "published": "2026-12-10T11:20:13+00:00"
     },
     {
       "title": "日 톱 아이돌 한국 진출에 조회수 233만 폭발…외모지상주의 걱정→갑론을박 [룩@글로벌]",
@@ -275,13 +331,6 @@
       "published": "2026-12-10T07:55:00+00:00"
     },
     {
-      "title": "K-pop의 국내 인기와 해외 인기, 무엇이 다를까",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1NdGszUThJTmFTeVhvUTdxSkYtMzloazV1dVNtRXFpY1lVamRPaV9TWXBtdVpkV0RvbGRuQ1phMGVWenM?oc=5",
-      "category": "idol",
-      "source": "한국공공정책신문",
-      "published": "2026-12-10T07:54:59+00:00"
-    },
-    {
       "title": "한국영화 구원투수 될까…'국제시장2' 1월 개봉",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52anY2SUZwa3dUdlZRRG55dm5ra2x1cG0wVEZobUhIVXlySktXb1d4YXRBU2dVSXBkNEVJODgyZzR4YUZqSWU5am5qN2lqdC10bHc?oc=5",
       "category": "drama",
@@ -339,9 +388,9 @@
     },
     {
       "title": "2026년 한국 영화의 반등…극장가는 살아나고 있나",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BYjdMVFdfbzg5eVhnbEJhSnRZWnZsQ182aV9RdkF5a2VVdl9DYmxKUXpPUTdMNnVNSFExQjNySVZjci03VnBxVkJOSER2S0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1CS0ttSzgtT2d2WTJJbURLajJ3T2o0LVc4alNSbFd0cVFJMll3OEtobzRYT0N1UkFRbm5tbFVhdHR4UHM?oc=5",
       "category": "drama",
-      "source": "https://www.didimkorea.net/",
+      "source": "한국공공정책신문",
       "published": "2026-12-10T07:26:59+00:00"
     },
     {
@@ -766,7 +815,7 @@
     },
     {
       "title": "장신영 아들, 중앙대 동국대 합격‥길거리 캐스팅 밥먹듯 당한다더니 배우 꿈에 한발 전진",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iZ0U3ZjRPcWVNek53OV81UE42R1FHa1d4a245NjJIZ0FWcm91bGlDV3BGYUNQbnpsU1hhR0N6US11V1BPZm5QV0ZGVVl0UE0zRS0tZmVacmRhTWczTzNIU1YwRHlUc1ZmMGUzYnBpMFgyeU90RkFiRXdUSQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03TTdGcVRPR2RSdTBBT0JZY0JXbUZCMnhuc09neV8xUkVSVXVuQ3ZmSHFSMm1OT0VqMjJTNEVySUV1TXhjdUY0RnRzVXIwNUx1ckFjUUpnYkNZQ3Vpa0xXbXpPVk5vSGx5?oc=5",
       "category": "actor",
       "source": "뉴스엔",
       "published": "2026-12-10T03:20:40+00:00"
@@ -952,6 +1001,13 @@
       "category": "idol",
       "source": "bnt뉴스",
       "published": "2026-12-10T02:05:45+00:00"
+    },
+    {
+      "title": "넷플릭스·티빙 동시 1위…시청률 6.4% 찍은 한국 드라마",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKRlNKQld6T2VSaGl4cmkyU0N3SnVKNGV2TDh6QUQ4SmcwNW5qUU9GSDN6VVBTN1h6UlVvZ3JXZkRpTm5sNjdQUG0wd0hvUVpibVpWRUp3?oc=5",
+      "category": "drama",
+      "source": "위키트리",
+      "published": "2026-12-10T02:05:00+00:00"
     },
     {
       "title": "[슬라맛 롯데]①설렁탕 먹고 '광야' 간다…印尼 일상 스며든 K컬처·외식",
@@ -1152,7 +1208,7 @@
     {
       "title": "SF9 찬희, 총 대신 악기 든다…내년 1월 11일 군악대 입대",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oZVpGR09JVlAwWTJod1JtX25hQW1EaVUwR0cyYmZxT084MF9XdW8teGZYd1NVQlFOQUF1ejVnTjIwQTBHak96ZzhlNUhRak5MQ1V0WEVwd2daTEE?oc=5",
-      "category": "issue",
+      "category": "actor",
       "source": "씨네플레이",
       "published": "2026-12-10T00:51:57+00:00"
     },
@@ -1264,7 +1320,7 @@
     {
       "title": "14.3% 시청률 찍고…독립유공자 후손 위해 5100만원 기부한 '남자 연예인'",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ueXRUdVByTDJMa0Joak5KVEpuNEhyZDQ1YllfOVJRMVJNWTJMZE5Zc0tvaFIyd2lBODlFU1JJNFF5SzVHWVFwcnBfOFhZem5sdVBKUU5B?oc=5",
-      "category": "variety",
+      "category": "drama",
       "source": "위키트리",
       "published": "2026-12-10T00:22:00+00:00"
     },
@@ -1523,7 +1579,7 @@
     {
       "title": "12월 신부… 미공개 웨딩 화보 공개돼 반응 터진 '연예인 커플'",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Jd0d5cWhZdXJpMGowN2ZRSkpmcHZhd1hjb2JtcUdZLUc0b0JQODhkNG5ETDFSZWRQQ0dvUkk3djdvMkY4ZVhEVG9IUkttNFJzNHprVTlB?oc=5",
-      "category": "issue",
+      "category": "actor",
       "source": "위키트리",
       "published": "2026-12-09T22:39:00+00:00"
     },
@@ -1659,76 +1715,6 @@
       "category": "idol",
       "source": "헤럴드경제",
       "published": "2026-12-09T21:00:00+00:00"
-    },
-    {
-      "title": "“한국서 외모 평가에 상처받을 것”…日 인기 아이돌 한국 데뷔에 우려",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9naUlGWjlRSEtsN1ZYemN3TklvVm9Pc2FTcEpILWxBWGlra3duRFNvamZlbTdISTZQWVRXLVY5OXBHU1ZFQnJvU19tLXRXeGwxZ0VNOG5QZHPSAVRBVV95cUxOaXNXWDVVbkxtUk9PVkxOOUgzOHlBRUVsS1dsdDZ1SzVUZFhIeFJUVkt2MmZXRnZyR3A5elJCY1F6ZE9DQ2xKZU4tWmVFOEdrUi1rVk8?oc=5",
-      "category": "idol",
-      "source": "세계일보",
-      "published": "2026-12-09T20:48:24+00:00"
-    },
-    {
-      "title": "아산시육아종합지원센터, '제3회 함성프로젝트 공모전' 시상식 개최",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95eThnbUtZMlNQWi0zRDY5RXp0RkZyUnBqWmdXREw5MGxQZTEzeWZCUlpIeGhFZnRpSEVFcXh4VkppclFfcjduRXh5ZVU4d0Zwblo1d19SVm9odE05U2pVOVJTWjNjV1BZNnJLQzNB?oc=5",
-      "category": "issue",
-      "source": "아산포커스",
-      "published": "2026-12-09T20:34:57+00:00"
-    },
-    {
-      "title": "한다감 46세 임신·김용건 75세 득남…늦둥이 품은 연예인들",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40ckxOZDlIeVlhTkVuNFNPMWh1dVE1VFRMb3lNLW51eE9yX3VhOTdUNDV4QnRjUGZPTVk1cGZrRzJlazAycDk0M0pIdXpvemNYOHdaQkVDUEXSAVRBVV95cUxQX1hCeGREaTdBM3Jlb0ZxeVBncXJYQXctT2NzY3paMzE2NGVETUdTcnlsVS0xTWw1dFp1ZFpCbzllc3RCVVQtQXZ4YXY1OU1xblNxVlM?oc=5",
-      "category": "variety",
-      "source": "세계일보",
-      "published": "2026-12-09T20:31:23+00:00"
-    },
-    {
-      "title": "육아 예능 출연한 연예인 2세들, 입시 대박..성동일 딸은 성균관대→장신영 아들은 동국대·중앙대 [스타이슈]",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YSkZiQktnUkZKbUFFck4xNzVHWlRlQjdaclI1eHBReFBtNzBpdHRLSDJCcVlnUll2eW43MUZ2OG5DNUo0MVJGQ01sVThDeEZUbk4zVUl3ZHVCRVZnY1VsU2hBSHVxZEFXc1JnUE9YOFZJVDg?oc=5",
-      "category": "variety",
-      "source": "스타뉴스",
-      "published": "2026-12-09T20:30:00+00:00"
-    },
-    {
-      "title": "tvN 일냈네...단 2회 만에 넷플릭스 1위 찍어버린 ‘한국 드라마’",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oTENZdUxkcWE2ek5jblV6cnU4QlFyX3dZNUVkYngzTW1QQzl4ZlhJdlR2c3hmd2tNdjdTR1VaLW01cVg4aHJrdlB5NzkyMHg0aHFxOFV3?oc=5",
-      "category": "drama",
-      "source": "위키트리",
-      "published": "2026-12-09T20:30:00+00:00"
-    },
-    {
-      "title": "'신병' 배우 이정현, 비연예인 여성과 결혼... 예식 일정은?",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VSTlqbHF5TVNhZUhYRGpFanZ0ZEVVb2Z5VUZRcUdQMHVXRmJXUjd0eDI1Y2JJckxERk5GQzFyekVIRUtDQVNieWhtU2gwMmtxRlVPdlJ3YlhNdFRJZHREV2ZXaHVrWWVCaFE?oc=5",
-      "category": "variety",
-      "source": "금강일보",
-      "published": "2026-12-09T20:20:00+00:00"
-    },
-    {
-      "title": "2026년 베트남에서 가장 많이 검색된 콘서트 시리즈",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSjN5M3dobWsyeEpLcjNRbVNsWFRDdjV5OFBvakQzemRlM08yVmJQN29IWWRPYXNNSWdtd0hUTGtIcU56dktoWF8wOGlmWGFXaEQ3RVVJcnRpaEN5YXNYTTRJOEdfTkFBRWhuTWN3bjY0NjlQMnlvbU9EMGY4ZUxRb1ZKSnhSeTU5M2RwZkRn?oc=5",
-      "category": "idol",
-      "source": "Vietnam.vn",
-      "published": "2026-12-09T19:57:15+00:00"
-    },
-    {
-      "title": "서미화 국회의원(더불어민주당), 영화 '여전히 찬란하게' 국회 특별 시사회 성료",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwTGpJc3NMQWNUR19nYlhLYkpOZmlVbHVuNkZWbU5mSlRmZ3NyTXYxTU4yY0lmVlRoMmhLeDVVTWFQcm9mOGJndXFFVWhRTHpDXzVXR3ZCRUZqSmZ5OVVLWjAxN2FyUVFOMEE?oc=5",
-      "category": "drama",
-      "source": "의정일보",
-      "published": "2026-12-09T19:36:38+00:00"
-    },
-    {
-      "title": "거제시, 낚시 예능 관광홍보 조회수 54만회",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNi1RRHd2QkpmOGtUd1BJRUx0NXI3MUZZQUZpaXBHYkdRUlFHczJCZDdaV21iWm1MRlZ3dzZ6SXRWLWc2dlg2N2lhbDI4U3pCTk5WQXBNWVZRUDltY2VoaXJ3NHVXVWc1WmNuaNIBcEFVX3lxTE9xaHFqY1VxUktaUzNtWkV1RnZKWjdwTVNWTGE5SXNZNElRcUNweGlFdEo2dkU4ZDJzdjVlYXVvdlpkc0FMYUNWNlhjck1Yb2dsMHJCNTZzTld4QzY2SXdGLUhsenBhaGNET3lQNjhWaDE?oc=5",
-      "category": "variety",
-      "source": "한국금융경제신문",
-      "published": "2026-12-09T18:36:45+00:00"
-    },
-    {
-      "title": "'인신매매 수용소' vs. '래빗'",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xaVpxRmVvY1N0WDZGcEJXdUlqTnNVR19WZU9CRTJqZXd0Y1VQUkJOSURid29FQW9NbmxzVTl3Tk1sOWg5aVpBUkYtbkpUQXhhNXhwSzd1QVdiSGIzT3E2TzVGQ1VhRDA?oc=5",
-      "category": "drama",
-      "source": "Vietnam.vn",
-      "published": "2026-12-09T18:11:06+00:00"
     }
   ]
 }
