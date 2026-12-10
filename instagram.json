@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:09:18.347492+00:00",
+  "updated_at": "2026-12-10T08:31:09.748657+00:00",
   "mode": "not_configured",
   "accounts": [
     "eyesmag",
@@ -64,13 +64,6 @@
       "source": "indexed_news"
     },
     {
-      "account": "ymagazine_official",
-      "title": "‘천장미 간호사’ 하영의 여신 화보...신세경 닮은 고혹미 - 스포츠월드",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrVk9hZVF2M0lrOFctdVBZbVl0ekNzVHN1REhwX2loZkVXVWpmOWNaMmdBZVNGck5MMnpqQUpfc0t0QWloYjJCdWx4U2ZPSko1S19XU21TQWlpVXYzTmJpYTZB?oc=5",
-      "published": "2025-03-09T08:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
       "account": "hipkr_",
       "title": "인스타 피드 업데이트, 직접 실험한 최종 가이드라인 (AI썸네일 자동화) - 뉴닉",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTHduNmdvdjVIcG9oN0k0UllzNkhpaW85Q3BTV2h5dWhHbklPRnRlUDdWaXVKVTNvNEh4V0pFU1BwbDF2ZmZaYkVobTNBdEY5aUE?oc=5",
@@ -89,20 +82,6 @@
       "title": "인스타그램, 피드 리포스트 기능 도입한다 - 아이즈매거진 | eyesmag",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhRkZibjNkR192aW5wU1Z0bHZhN1RTR0VidkhjcFQwTmxnb21UcWpmNlZiZDdPblFDQWVkY1hxVzNtVFNlLTJ2eWcwODlCZk1zbERRdnN3eTIwMDI3SzFjTE50NGZzcFFTMWJENkJldkhVd0VLLVdqcnhR?oc=5",
       "published": "2022-09-12T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "ymagazine_official",
-      "title": "팬티 부분만 뻥 뚤려 팬들마저 동공지진 일게 한 (여자)아이들 소연 파격 패션 - web.insight.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tTGlJZG50ODRzS3hzN1VIWVQ3U0RjSHBaMnp6NmlHazVUbHZISnJOXzV3N2FxSl9lWUxsSnRidVJsTGJOX1hYTG94RUJTdw?oc=5",
-      "published": "2022-07-10T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "ymagazine_official",
-      "title": "밑가슴 드러나는 ‘언더붑’ 의상 입고 섹시미 과시한 전소연 (사진) - 인사이트",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Rc2tIWlg5bzVXdFdzMzlETDFXcXBDV0VQZmplSnlMbjY4RjRYR0hhc2xQc1lnRGhDYzRtOElGWk1QWlk5MjBHc3VVSm1CUQ?oc=5",
-      "published": "2022-07-07T07:00:00+00:00",
       "source": "indexed_news"
     }
   ],
