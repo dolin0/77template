@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-10T11:14:02.390393+00:00",
+  "updated_at": "2026-12-10T14:33:22.888745+00:00",
   "videos": [
+    {
+      "id": "_wwlQ6_XG5A",
+      "title": "[미리보기] 정엽X박주원 - Nothing Better (Guitar Ver.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=_wwlQ6_XG5A",
+      "published": "2026-12-10T12:41:10+00:00"
+    },
+    {
+      "id": "If7MSEppBtg",
+      "title": "[미리보기] 폴킴X성시경 - 너를 만나 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=If7MSEppBtg",
+      "published": "2026-12-10T12:40:23+00:00"
+    },
+    {
+      "id": "23o8DRlSv1U",
+      "title": "[미리보기] 로꼬 - Say Yes (드라마 ＜달의 연인 - 보보경심 려＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=23o8DRlSv1U",
+      "published": "2026-12-10T12:39:42+00:00"
+    },
+    {
+      "id": "00IFeMNiOLU",
+      "title": "[미리보기] 김연우 - 내가 너의 곁에 잠시 살았다는 걸 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=00IFeMNiOLU",
+      "published": "2026-12-10T12:38:52+00:00"
+    },
     {
       "id": "Axr-vHG3JtY",
       "title": "민규 (MINGYU) '헬렐레 (Helelleh)' Official MV",
@@ -1232,34 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=mYIiwgI214w",
       "published": "2026-12-04T14:48:30+00:00"
-    },
-    {
-      "id": "DuiIqLAbNAY",
-      "title": "[세로] 자우림 - 스물다섯, 스물하나 [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=DuiIqLAbNAY",
-      "published": "2026-12-04T14:48:03+00:00"
-    },
-    {
-      "id": "lNg0nC3sOwE",
-      "title": "[#2026MAMA] 2026 MAMA AWARDS BEHIND with Google Gemini",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=lNg0nC3sOwE",
-      "published": "2026-12-04T14:06:03+00:00"
-    },
-    {
-      "id": "Qd6T0O4z-uI",
-      "title": "＂느낌이 좋아서＂ 먼데이 키즈X곽범이 뭉치게 된 계기는? [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Qd6T0O4z-uI",
-      "published": "2026-12-04T13:41:45+00:00"
-    },
-    {
-      "id": "qQhHpeuaL-s",
-      "title": "먼데이 키즈X곽범 - 이런 남자 [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=qQhHpeuaL-s",
-      "published": "2026-12-04T13:35:45+00:00"
     }
   ]
 }
