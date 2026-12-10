@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:28:59.525105+00:00",
+  "updated_at": "2026-12-10T02:09:18.347492+00:00",
   "mode": "not_configured",
   "accounts": [
     "eyesmag",
@@ -19,6 +19,13 @@
       "title": "라프 시몬스, 브랜드 종료 3년 만에 공식 계정 업데이트 - 아이즈매거진 | eyesmag",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGxsRHZ5TXdRcmxWNXdCSTl0NXFqRE9QUTZDZE5IYWJHVERqRXFZMmNzYW5BNTlDS1E1NHEwMXlkVlZuak1QaU9tWVB5VkRhMi1iX20tZzR1NWRWUUs1THVnNnk5cThIUmpueUpEdU5CT1gyazZiSkRXUkoxaVpvSA?oc=5",
       "published": "2026-10-12T07:00:00+00:00",
+      "source": "indexed_news"
+    },
+    {
+      "account": "ourlogmag",
+      "title": "the hong suzu (@thesooju) on X - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE94MWFqX0k5QzRJb2tXN0UxdkNzNEFtdm1FV0NHY3dKclpaNTI5MTllMUQtUjd3ei0xS1ZV?oc=5",
+      "published": "2026-07-24T07:00:00+00:00",
       "source": "indexed_news"
     },
     {
@@ -57,13 +64,6 @@
       "source": "indexed_news"
     },
     {
-      "account": "fastpapermag",
-      "title": "종이 잡지 저물고 '손 안의 디지털 페이지' 부상 - civicnews.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qaGVyR1F0akp6Z1Y5NzBrU0V5V0RlMUFpTGwwZ2xlNlRmUThDbG5XV1pOYllNb2hhM09mS0l4SFBmWVM4SFhBSk55MHcwNzJsOUxMSV9Pc3ZVYnAtUzZDaE1ZRmI3d1lhT0sw?oc=5",
-      "published": "2025-05-12T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
       "account": "ymagazine_official",
       "title": "‘천장미 간호사’ 하영의 여신 화보...신세경 닮은 고혹미 - 스포츠월드",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrVk9hZVF2M0lrOFctdVBZbVl0ekNzVHN1REhwX2loZkVXVWpmOWNaMmdBZVNGck5MMnpqQUpfc0t0QWloYjJCdWx4U2ZPSko1S19XU21TQWlpVXYzTmJpYTZB?oc=5",
@@ -86,9 +86,9 @@
     },
     {
       "account": "eyesmag",
-      "title": "메타, 페이스북・인스타그램에 구독 서비스 도입한다 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjVWRFdsQlFidzRfMHdtSnE1cEk0YTBDRlRWSzgzdU5Kdy1tMzVjY2w2QjF5cHpiVlRCTDZfSF9lMEQ3X2ZjdW9OT0RIcHZMTG1GTERLamIzMnM2Z2lDZ2ZzV0MyNUNTYkNHRVYtb2NlV3luN3VUVUdfcVBzdHN2QnRKbXJ3Sk40TjJadmNuNA?oc=5",
-      "published": "2023-10-30T07:00:00+00:00",
+      "title": "인스타그램, 피드 리포스트 기능 도입한다 - 아이즈매거진 | eyesmag",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhRkZibjNkR192aW5wU1Z0bHZhN1RTR0VidkhjcFQwTmxnb21UcWpmNlZiZDdPblFDQWVkY1hxVzNtVFNlLTJ2eWcwODlCZk1zbERRdnN3eTIwMDI3SzFjTE50NGZzcFFTMWJENkJldkhVd0VLLVdqcnhR?oc=5",
+      "published": "2022-09-12T07:00:00+00:00",
       "source": "indexed_news"
     },
     {
