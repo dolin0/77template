@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-09T22:43:13.493307+00:00",
+  "updated_at": "2026-12-10T02:28:04.536647+00:00",
   "videos": [
+    {
+      "id": "J8NMiU2RXK8",
+      "title": "[예고] 2027 카운트다운 쇼 Light Now | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=J8NMiU2RXK8",
+      "published": "2026-12-09T23:00:15+00:00"
+    },
     {
       "id": "D4JU-b-8CYM",
       "title": "2026 KBS 가요대축제 글로벌 페스티벌🎉 라인업 무대 모음 | 2026 KBS Song Festival Global Festival Stage Compilation",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=Pg1T94k9l64",
       "published": "2026-12-04T13:05:29+00:00"
-    },
-    {
-      "id": "9ku-5duublE",
-      "title": "마희쭈 ver. [I Want You]",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=9ku-5duublE",
-      "published": "2026-12-04T12:44:23+00:00"
     }
   ]
 }
