@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-10T22:51:04.061055+00:00",
+  "updated_at": "2026-12-11T02:21:35.890803+00:00",
   "videos": [
+    {
+      "id": "2bZat1-61sI",
+      "title": "[#IDOLSTABLE/EP.11 예고] 맛있는 음식은 레이도 춤추게 한다",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=2bZat1-61sI",
+      "published": "2026-12-11T02:06:24+00:00"
+    },
+    {
+      "id": "1pBvLbuq_h0",
+      "title": "[#IDOLSTABLE/EP.11 예고] 복근 운동이 뭐야? 난 볶음우동밖에 몰라",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=1pBvLbuq_h0",
+      "published": "2026-12-11T02:05:11+00:00"
+    },
+    {
+      "id": "nbrA9UKAX0A",
+      "title": "[EN/JP/ID/TH/ZH] [#IDOLSTABLE/EP.11 예고] 오감을 자극하는 헬시푸드",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=nbrA9UKAX0A",
+      "published": "2026-12-11T02:00:01+00:00"
+    },
     {
       "id": "_wwlQ6_XG5A",
       "title": "[미리보기] 정엽X박주원 - Nothing Better (Guitar Ver.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1239,27 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=3Ug2J_dx7g8",
       "published": "2026-12-04T14:52:32+00:00"
-    },
-    {
-      "id": "VEHON4jBpT0",
-      "title": "[세로] 먼데이 키즈X곽범 - 너의 모든 순간 (Feat. 임창정, 윤민수, 이경영, 조용필, 정우성) [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=VEHON4jBpT0",
-      "published": "2026-12-04T14:51:32+00:00"
-    },
-    {
-      "id": "D--nYHARLSY",
-      "title": "[가로] 유세윤과 따따블 - 술 적당히 마셔 [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=D--nYHARLSY",
-      "published": "2026-12-04T14:48:40+00:00"
-    },
-    {
-      "id": "mYIiwgI214w",
-      "title": "[세로] 자우림 - 퇴사할게여 [더 시즌즈-성시경의 고막남친] | KBS 261204 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=mYIiwgI214w",
-      "published": "2026-12-04T14:48:30+00:00"
     }
   ]
 }
