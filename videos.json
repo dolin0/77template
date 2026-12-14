@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-14T05:25:57.292827+00:00",
+  "updated_at": "2026-12-14T09:09:51.264710+00:00",
   "videos": [
+    {
+      "id": "cai3yiMwjEA",
+      "title": "[#2026MAMA] WHEN IDOLS SPOT A BACKSTAGE CAM 👀 | CHAPTER 1",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=cai3yiMwjEA",
+      "published": "2026-12-14T09:01:15+00:00"
+    },
+    {
+      "id": "OuFmlA22q0c",
+      "title": "[#2026MAMA] WHEN IDOLS SPOT A BACKSTAGE CAM 👀 | CHAPTER 1",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=OuFmlA22q0c",
+      "published": "2026-12-14T09:00:04+00:00"
+    },
     {
       "id": "GMEpMbjurno",
       "title": "[2026 JYP EDM DAY] 예고편 (w. SKZOO)",
@@ -1246,20 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=GnamdRPcjhA",
       "published": "2026-12-05T09:05:16+00:00"
-    },
-    {
-      "id": "LqI7v64CIh0",
-      "title": "[하이라이트] 먼데이 키즈X곽범 - 오로라 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=LqI7v64CIh0",
-      "published": "2026-12-05T09:04:14+00:00"
-    },
-    {
-      "id": "vnsjqI5DM9Y",
-      "title": "[하이라이트] 먼데이 키즈X곽범 - 너의 모든 순간 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=vnsjqI5DM9Y",
-      "published": "2026-12-05T09:03:48+00:00"
     }
   ]
 }
