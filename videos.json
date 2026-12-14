@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-14T02:29:29.841875+00:00",
+  "updated_at": "2026-12-14T05:25:57.292827+00:00",
   "videos": [
+    {
+      "id": "GMEpMbjurno",
+      "title": "[2026 JYP EDM DAY] 예고편 (w. SKZOO)",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=GMEpMbjurno",
+      "published": "2026-12-14T03:00:35+00:00"
+    },
     {
       "id": "JcrHrWfjYRY",
       "title": "[하이라이트] 폴킴 - My Only One [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=vnsjqI5DM9Y",
       "published": "2026-12-05T09:03:48+00:00"
-    },
-    {
-      "id": "BOxMb1mnhwM",
-      "title": "[하이라이트] 먼데이 키즈X곽범 - 이런 남자 [더 시즌즈-성시경의 고막남친] | KBS 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=BOxMb1mnhwM",
-      "published": "2026-12-05T09:02:47+00:00"
     }
   ]
 }
