@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-15T05:16:27.493136+00:00",
+  "updated_at": "2026-12-15T08:41:57.792374+00:00",
   "videos": [
+    {
+      "id": "3GK5NspPga0",
+      "title": "[2026 JYP EDM DAY] EDM 사회공헌 사업 총 정리🩵",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=3GK5NspPga0",
+      "published": "2026-12-15T07:00:33+00:00"
+    },
     {
       "id": "3BC0rZOa7ck",
       "title": "[2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)",
@@ -1253,13 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=_Nql8Ij3BJg",
       "published": "2026-12-06T09:33:40+00:00"
-    },
-    {
-      "id": "HyTjwlX4wZU",
-      "title": "[#2026MAMA] From REHEARSAL to STAGE: #KiiiKiii🎬",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=HyTjwlX4wZU",
-      "published": "2026-12-06T09:33:35+00:00"
     }
   ]
 }
