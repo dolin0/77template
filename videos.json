@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-15T11:11:42.239862+00:00",
+  "updated_at": "2026-12-15T14:28:06.027663+00:00",
   "videos": [
+    {
+      "id": "VZpDviIBfdE",
+      "title": "Stray Kids “Irreplaceable\" M/V Teaser",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=VZpDviIBfdE",
+      "published": "2026-12-15T14:00:01+00:00"
+    },
+    {
+      "id": "l_LuIDIzHHo",
+      "title": "[Teaser] 크래비티는 크리스마스에 돌박에 나오는 선택을 해버려 | 돌박이일 CRAVITY Mood Sampler 4K",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=l_LuIDIzHHo",
+      "published": "2026-12-15T13:00:39+00:00"
+    },
+    {
+      "id": "5uCJP9vjCZA",
+      "title": "[선공개 보너스캠 4K] 투어스 '연애의 조건' TWS 4K Bonus Ver. @2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=5uCJP9vjCZA",
+      "published": "2026-12-15T11:30:17+00:00"
+    },
     {
       "id": "hzdl6Gq2m_w",
       "title": "[선공개] K-Fancam 투어스 도훈 직캠 '연애의 조건' (TWS DOHOON Fancam)  @2026 뮤직뱅크 글로벌 페스티벌 in JAPAN",
@@ -1239,27 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=431oFgGLL5Q",
       "published": "2026-12-07T08:01:10+00:00"
-    },
-    {
-      "id": "CQ98bKCUEl4",
-      "title": "[#2026MAMA] BIGBANG (빅뱅) | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=CQ98bKCUEl4",
-      "published": "2026-12-07T08:00:20+00:00"
-    },
-    {
-      "id": "YhGmRA2X_SI",
-      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TAEYANG🎬",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=YhGmRA2X_SI",
-      "published": "2026-12-06T09:57:45+00:00"
-    },
-    {
-      "id": "joPVSxDcrus",
-      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TAEYANG🎬",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=joPVSxDcrus",
-      "published": "2026-12-06T09:55:00+00:00"
     }
   ]
 }
