@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-15T02:17:09.722675+00:00",
+  "updated_at": "2026-12-15T05:16:27.493136+00:00",
   "videos": [
+    {
+      "id": "3BC0rZOa7ck",
+      "title": "[2026 JYP EDM DAY] Every Dream Matters! (w.SKZOO)",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=3BC0rZOa7ck",
+      "published": "2026-12-15T05:00:33+00:00"
+    },
     {
       "id": "SEYtQe6BhXQ",
       "title": "폴킴 크리스마스 캐럴🎄My Only One [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1253,13 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=HyTjwlX4wZU",
       "published": "2026-12-06T09:33:35+00:00"
-    },
-    {
-      "id": "NUgWXqIGkJI",
-      "title": "[#2026MAMA] From REHEARSAL to STAGE: #TREASURE🎬",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=NUgWXqIGkJI",
-      "published": "2026-12-06T09:33:33+00:00"
     }
   ]
 }
