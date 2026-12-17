@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-17T10:20:10.794980+00:00",
+  "updated_at": "2026-12-17T13:37:05.960208+00:00",
   "videos": [
+    {
+      "id": "aKLb0Htf88M",
+      "title": "[미리보기] 테이X성시경- 한번 더 이별 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=aKLb0Htf88M",
+      "published": "2026-12-17T11:41:20+00:00"
+    },
+    {
+      "id": "pP-LXfH-47o",
+      "title": "[미리보기] Mark Lee (마크리) - 1999 (Band VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=pP-LXfH-47o",
+      "published": "2026-12-17T11:41:11+00:00"
+    },
+    {
+      "id": "c_aLmcxS1T4",
+      "title": "[미리보기] 강승원X곽진언X소수빈 - 말하지 못한 내 사랑 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=c_aLmcxS1T4",
+      "published": "2026-12-17T11:41:08+00:00"
+    },
+    {
+      "id": "n5Y3msALrKs",
+      "title": "[미리보기] 스윗소로우 - Snow For Love [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=n5Y3msALrKs",
+      "published": "2026-12-17T11:41:06+00:00"
+    },
+    {
+      "id": "DccOSjCl0kk",
+      "title": "[미리보기] 스윗소로우X성시경 - We Wish You a Merry Christmas [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=DccOSjCl0kk",
+      "published": "2026-12-17T11:40:54+00:00"
+    },
     {
       "id": "MBIbpDP1r9A",
       "title": "조만간 웃겨줄 테니까 기다려 러비티",
@@ -1225,41 +1260,6 @@
       "channel": "Mnet K-POP",
       "url": "https://www.youtube.com/watch?v=AsjPwNnqi4I",
       "published": "2026-12-08T08:22:02+00:00"
-    },
-    {
-      "id": "UZ2ekTB9BCg",
-      "title": "[#2026MAMA] ZEROBASEONE (제로베이스원) | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=UZ2ekTB9BCg",
-      "published": "2026-12-08T08:20:35+00:00"
-    },
-    {
-      "id": "DMaQkVGizqw",
-      "title": "[#2026MAMA] Street World Fighter : Directors' War (스트릿 월드 파이터 : 디렉터스 워) | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=DMaQkVGizqw",
-      "published": "2026-12-08T08:13:38+00:00"
-    },
-    {
-      "id": "Aeyaaj0XV7A",
-      "title": "[#2026MAMA] TUIDE | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=Aeyaaj0XV7A",
-      "published": "2026-12-08T08:10:25+00:00"
-    },
-    {
-      "id": "ixu96J7PNg0",
-      "title": "[#2026MAMA] TREASURE (트레저) | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=ixu96J7PNg0",
-      "published": "2026-12-08T08:09:32+00:00"
-    },
-    {
-      "id": "qVK5m0rSOqA",
-      "title": "[#2026MAMA] Panic (패닉) | ALL MOMENTS",
-      "channel": "Mnet K-POP",
-      "url": "https://www.youtube.com/watch?v=qVK5m0rSOqA",
-      "published": "2026-12-08T08:08:04+00:00"
     }
   ]
 }
