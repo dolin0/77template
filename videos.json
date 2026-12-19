@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-19T07:27:51.521343+00:00",
+  "updated_at": "2026-12-19T10:09:05.759751+00:00",
   "videos": [
+    {
+      "id": "aAu85oT21eU",
+      "title": "[하이라이트] 곽진언X소수빈 - 흐린 가을 하늘에 편지를 써 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=aAu85oT21eU",
+      "published": "2026-12-19T09:02:20+00:00"
+    },
+    {
+      "id": "EPYBmgAzGDw",
+      "title": "[하이라이트] 강승원X곽진언X소수빈 - 말하지 못한 내 사랑 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=EPYBmgAzGDw",
+      "published": "2026-12-19T09:01:49+00:00"
+    },
+    {
+      "id": "PNGV9hSOMjo",
+      "title": "[하이라이트] 테이(TEI) - 여전히 아름다운지 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=PNGV9hSOMjo",
+      "published": "2026-12-19T09:01:40+00:00"
+    },
+    {
+      "id": "y4gmN3P7okk",
+      "title": "[하이라이트] 강승원 - 일종의 고백 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=y4gmN3P7okk",
+      "published": "2026-12-19T09:01:28+00:00"
+    },
+    {
+      "id": "XFcdlDtL-Nw",
+      "title": "[하이라이트] 테이(TEI) - 신이여 (뮤지컬 ＜레베카＞ 中) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=XFcdlDtL-Nw",
+      "published": "2026-12-19T09:01:27+00:00"
+    },
+    {
+      "id": "ACh9kPfR68U",
+      "title": "[하이라이트] 곽진언 - 프리스타일 랩 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=ACh9kPfR68U",
+      "published": "2026-12-19T09:01:24+00:00"
+    },
+    {
+      "id": "Xpq2tGZnVZU",
+      "title": "[하이라이트] 곽진언 - 그녀가 처음 울던 날 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=Xpq2tGZnVZU",
+      "published": "2026-12-19T09:01:07+00:00"
+    },
+    {
+      "id": "6mibMhpsGN8",
+      "title": "[하이라이트] 소수빈 - 기대어 앉은 오후에는 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=6mibMhpsGN8",
+      "published": "2026-12-19T09:00:53+00:00"
+    },
+    {
+      "id": "_I2Ja2zU1g8",
+      "title": "[하이라이트] 테이X성시경- 한번 더 이별 (테이 CAM) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=_I2Ja2zU1g8",
+      "published": "2026-12-19T09:00:08+00:00"
+    },
+    {
+      "id": "LP2Psgi4E40",
+      "title": "Mark Lee - “What’s your dream?”,“Don’t have one” [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=LP2Psgi4E40",
+      "published": "2026-12-19T09:00:01+00:00"
+    },
+    {
+      "id": "qiLALmuiGDU",
+      "title": "[하이라이트] Mark Lee (마크리) - 1999 (Band VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=qiLALmuiGDU",
+      "published": "2026-12-19T08:59:57+00:00"
+    },
+    {
+      "id": "8UlxaAaxP1I",
+      "title": "[하이라이트] 성시경 - Last Christmas [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=8UlxaAaxP1I",
+      "published": "2026-12-19T08:59:56+00:00"
+    },
+    {
+      "id": "fbGUbBUq1Rs",
+      "title": "[하이라이트] Mark Lee (마크리) - Ready or Not [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=fbGUbBUq1Rs",
+      "published": "2026-12-19T08:59:56+00:00"
+    },
+    {
+      "id": "KkRqpQdluu0",
+      "title": "[하이라이트] 스윗소로우 - 정주나요 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=KkRqpQdluu0",
+      "published": "2026-12-19T08:59:52+00:00"
+    },
+    {
+      "id": "p-WFPISaAtA",
+      "title": "[하이라이트] 스윗소로우 - 아무리 생각해도 난 너를 [더 시즌즈-성시경의 고막남친] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=p-WFPISaAtA",
+      "published": "2026-12-19T08:59:51+00:00"
+    },
     {
       "id": "ZyX3unNT4lc",
       "title": "[얼빡직캠 4K] 투모로우바이투게더 휴닝카이 '지금까지와는 다른 무언가가 필요해 + Angel Bite' (TXT HUENINGKAI Facecam) @2026 가요대축제",
@@ -1155,111 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=l1oNHYy35Ws",
       "published": "2026-12-11T14:47:48+00:00"
-    },
-    {
-      "id": "KiSdG9Vo7oQ",
-      "title": "[세로] 박주원 - 러브픽션 (영화 〈러브픽션〉 OST) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=KiSdG9Vo7oQ",
-      "published": "2026-12-11T14:46:25+00:00"
-    },
-    {
-      "id": "OQeIlsx523c",
-      "title": "[세로] 정엽 - BABY BABe [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=OQeIlsx523c",
-      "published": "2026-12-11T14:43:03+00:00"
-    },
-    {
-      "id": "FRGt8Ewn9Ok",
-      "title": "[세로] 정엽X박주원 - Nothing Better (Guitar Ver.) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=FRGt8Ewn9Ok",
-      "published": "2026-12-11T14:42:50+00:00"
-    },
-    {
-      "id": "uGHV47u1j24",
-      "title": "[세로] 로꼬 - 제발 가자 [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=uGHV47u1j24",
-      "published": "2026-12-11T14:42:05+00:00"
-    },
-    {
-      "id": "Mm1jtIPcnZo",
-      "title": "[세로] 로꼬 - Say Yes (드라마 〈달의 연인 - 보보경심 려〉 OST) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Mm1jtIPcnZo",
-      "published": "2026-12-11T14:40:47+00:00"
-    },
-    {
-      "id": "ORwd997fg3s",
-      "title": "폴킴 - NEON [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=ORwd997fg3s",
-      "published": "2026-12-11T14:39:28+00:00"
-    },
-    {
-      "id": "oQWn47W7ucU",
-      "title": "[세로] 로꼬 - 고백 (영화 〈늑대의 유혹〉 OST) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=oQWn47W7ucU",
-      "published": "2026-12-11T14:38:14+00:00"
-    },
-    {
-      "id": "qUyPZa4bdo0",
-      "title": "[세로] 김연우 - Lovesick [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=qUyPZa4bdo0",
-      "published": "2026-12-11T14:37:22+00:00"
-    },
-    {
-      "id": "c76Gd9QpE4w",
-      "title": "정엽X박주원 - Nothing Better (Guitar Ver.) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=c76Gd9QpE4w",
-      "published": "2026-12-11T14:12:41+00:00"
-    },
-    {
-      "id": "H3Rsrq7cKOA",
-      "title": "의외의 조합 정엽×박주원, “두 분은 왜 같이 나오신 거요?” [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=H3Rsrq7cKOA",
-      "published": "2026-12-11T14:05:27+00:00"
-    },
-    {
-      "id": "LMfJCIGCfBQ",
-      "title": "정엽 - BABY BABe [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=LMfJCIGCfBQ",
-      "published": "2026-12-11T13:56:33+00:00"
-    },
-    {
-      "id": "bBCaP-SrglA",
-      "title": "로꼬 - 제발 가자 [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=bBCaP-SrglA",
-      "published": "2026-12-11T13:54:14+00:00"
-    },
-    {
-      "id": "w05SY5tQ-WM",
-      "title": "로꼬 - 고백 (영화 ＜늑대의 유혹＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=w05SY5tQ-WM",
-      "published": "2026-12-11T13:50:08+00:00"
-    },
-    {
-      "id": "cyl4KFZ_Cjo",
-      "title": "로꼬츄 + 코러스 = 츄러스 [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=cyl4KFZ_Cjo",
-      "published": "2026-12-11T13:45:02+00:00"
-    },
-    {
-      "id": "-ALGuuFG92Y",
-      "title": "로꼬 - Say Yes (드라마 ＜달의 연인 - 보보경심 려＞ OST) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=-ALGuuFG92Y",
-      "published": "2026-12-11T13:42:03+00:00"
     }
   ]
 }
