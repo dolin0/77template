@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-20T04:16:52.174889+00:00",
+  "updated_at": "2026-12-20T10:07:41.007071+00:00",
   "videos": [
+    {
+      "id": "WRLEHqN8hgY",
+      "title": "[SUB] EP.82-1. CRAVITY | 이 마을에서는 이장님이 크래비티임 [크크 투어 : 크래비티 크리스마스 파티]🎄 1탄 [4K]",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=WRLEHqN8hgY",
+      "published": "2026-12-19T16:41:02+00:00"
+    },
     {
       "id": "aAu85oT21eU",
       "title": "[하이라이트] 곽진언X소수빈 - 흐린 가을 하늘에 편지를 써 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=VF4U-q5Pldo",
       "published": "2026-12-11T14:49:29+00:00"
-    },
-    {
-      "id": "l1oNHYy35Ws",
-      "title": "[세로] 폴킴X성시경 - 너를 만나 (폴킴 CAM) [더 시즌즈-성시경의 고막남친] | KBS 261211 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=l1oNHYy35Ws",
-      "published": "2026-12-11T14:47:48+00:00"
     }
   ]
 }
