@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-22T13:39:11.485035+00:00",
+  "updated_at": "2026-12-22T16:26:20.529458+00:00",
   "videos": [
+    {
+      "id": "m9c_FyYgxcQ",
+      "title": "Lee Know \"KNOW\" Trailer",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=m9c_FyYgxcQ",
+      "published": "2026-12-22T15:00:02+00:00"
+    },
     {
       "id": "yG5yerBT-l0",
       "title": "ILLIT (아일릿) 'Pop (Holiday Ver.)' Special Film",
@@ -1253,13 +1260,6 @@
       "channel": "JYP Entertainment",
       "url": "https://www.youtube.com/watch?v=tIguRJxwFZM",
       "published": "2026-12-16T07:20:27+00:00"
-    },
-    {
-      "id": "ZFhNEE9C7Dw",
-      "title": "[2026 JYP EDM DAY] 리노의 첫 연기 도전🐰",
-      "channel": "JYP Entertainment",
-      "url": "https://www.youtube.com/watch?v=ZFhNEE9C7Dw",
-      "published": "2026-12-16T07:10:13+00:00"
     }
   ]
 }
