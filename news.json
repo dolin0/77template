@@ -1,12 +1,61 @@
 {
-  "updated_at": "2026-12-23T17:10:46.478609+00:00",
+  "updated_at": "2026-12-23T19:18:50.278104+00:00",
   "articles": [
+    {
+      "title": "연예계 자녀들의 특권: '그들은 유명해지기 위해 줄을 설 필요가 없다'",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0RVVzhnNWpHSG4yaUZLMmFHRS1VVmdzaFJ3TU5CRmtNSkVwT1hldzR3OTRObFdMOWVZXzg5cE9ScUR1UEpGVHdyVUZrWndiZTBMTDhFem92S1NNSlNMZ3VBT1c1YTlQRC1JNmo1bUoybVZpampTaGl1OXY0RUlBdUllLWZZV3hTSU9CQ2ZqZFQxMEtLT0dQMUVR?oc=5",
+      "category": "variety",
+      "source": "Vietnam.vn",
+      "published": "2026-12-23T18:10:13+00:00"
+    },
+    {
+      "title": "김연아 새삼 위대하네!…평창 金 따고 17세에 빙판 떠났다→7년 뒤 현역 은퇴 공식 발표 \"배우로 활동하고 싶어\" [오피셜]",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nMlZOYmx2TzhtWGdlalUxVlU4ZjVNQ1dWLV9HTklNZXZ3SWRzMTNYSUVaNkNsaGRYdEJocWlMVG9XVDEwZnNRMzFFczdkbXo1bG1ZRw?oc=5",
+      "category": "actor",
+      "source": "www.xportsnews.com",
+      "published": "2026-12-23T17:28:51+00:00"
+    },
+    {
+      "title": "허경환, 비연예인과 결혼·임신 발표…예비 신부?",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1TnhPUW9JUFZpNzA5VF9xSFRwRE1nSW9ZcV9fMkhOWWlQY0s1U3ZadUc1WTc5dFU1Y042eWFZMGVicXZnVHRjeUJZZkE4U0wwcGdmYTdaak9zMWxUTks5cXlKX1E1eHNCTFlRYXNEdlVmdw?oc=5",
+      "category": "actor",
+      "source": "톱스타뉴스",
+      "published": "2026-12-23T17:24:12+00:00"
+    },
+    {
+      "title": "크나큰 출신 오희준, 우승으로 활동명 변경…앤드벗 컴퍼니 전속계약",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRU5HNUNudlVUQzVfLXp3NTk0ZFN3WVQ3VnpOd1ZqZlZWRWRwcEdxX1g1MTdSelRjRmRaZGVlZC1acUx3VFpQOGtIRHpReXdaRjdFd3E3RDhXTmtseGVjY29CNUlHYWpoM2c?oc=5",
+      "category": "actor",
+      "source": "JTBC",
+      "published": "2026-12-23T17:02:34+00:00"
+    },
+    {
+      "title": "아역배우 김건희, 백동철 감독 영화 ‘고멘나사이’ 출연 확정",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54bng4QzJ1N1RlX0xaZ3pnSHVZMFpBTHl6OHhqSWF0Z3M2S1c4RExyb0pyRHc5WDM0b19BY3FJTFBBSktaR2NiRngtYUdlaDAwa1E?oc=5",
+      "category": "actor",
+      "source": "뉴스21일간",
+      "published": "2026-12-23T16:02:40+00:00"
+    },
+    {
+      "title": "《가짜 석간》: 벨기에 레지스탕스 신문을 다룬 영화, 파리에서 시사회",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTkhPM2wyaF9hcUxfQllzWFhaMnd4aVk3eWY0WVNsd19Vb2NiYkdMaThjblpVYS10aTdPLU1rUWsxbDE1STlsaFkyeWlPVU1tNHpVNzRreEhWTGxMOGd3cDh5TGtzamdWeUZzRzM4ZmVuMXhQbmdZUlE5LUNEUktEaW83Rmw4NkhwcjQtRHRpYmJRZTBWa1cySVZWNjExenpYNzVLWFNLNzVRRndfMERqOHNST0ZBdnZuVlUwQ1lqWVZFLUFzQVFMLWNtNlJleF9qNWlVQjhmdUR0S3VjaGliQzIxQkpZdDRKT2c3aWRXdVpzMHBOZE5RSEpCbEdFS2lVSm43Yw?oc=5",
+      "category": "drama",
+      "source": "Sortir à Paris",
+      "published": "2026-12-23T16:00:06+00:00"
+    },
     {
       "title": "'실조찬', 12월 30일 개봉…한국 영화 예매율 1위",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Ed2xRbEhfM3g2cGxvOXNxVHhIZEcwQ2lvYVNFczRkS25rNDJTYXN1TllMdTRWRFNQMGxqLXN6STB5SEgwNjVYUE03R0lTcVhuSjVhaXJYakczRVhidHBxUmlGUkJQdEQxRGQ0c2VraUFtZw?oc=5",
       "category": "drama",
       "source": "톱스타뉴스",
       "published": "2026-12-23T15:47:54+00:00"
+    },
+    {
+      "title": "클리시(92)에서 깜짝 시사회… 상영 전까지 영화는 비밀",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU1VQQjVDLWwxUThBanpIVFpDbnJub2NzekVLaERLbGFmY21jNFREZ2tQZE9hdzBxNzVVbktwOXRSSDNpNHdrZV9GaFVVZUpNNmQ3TDNTOVp0LV9IY3ZkaHJmZWgzUHZTUFg0RGtmeHJOSE1hbXhZMEdlMVB3TTV0cXZOMHVvY1VfWEN4UmxWaWVIUkxvQWQtSVFvQ0kzZmxsV1JLX2pWcEZjOXpmTU9nZU5zek1iS0xkUkFCNXBnWTdlNlkxZTlTZmlpQXJtVEQ2X3dRYVUtV0NfWms1ZHhkQXE5OWZvaUpjLXlLWUhRXzhpQl9zZGFj?oc=5",
+      "category": "drama",
+      "source": "Sortir à Paris",
+      "published": "2026-12-23T15:30:01+00:00"
     },
     {
       "title": "오마이걸 유아, 첫 아시아 단독 팬미팅 투어 개최",
@@ -24,7 +73,7 @@
     },
     {
       "title": "日 현역 여자 아이돌, 골프 티칭 프로 합격…2년 반 도전 결실",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5M2dBUjdWcEEzbTl2dHp0UDhqLTFvYi1TdFlWTmJENmM1WVN3ZWNoN1NPaUliVUZENEhqQkJXeTJCOTVSVWV3TVNiZXZ1Nkp5X3ZQMHNFMVlaTUZTS2xTdzRXNkZ4a1p0X2RleURFWXRqNWNvclhSbdIBeEFVX3lxTFA5M2dBUjdWcEEzbTl2dHp0UDhqLTFvYi1TdFlWTmJENmM1WVN3ZWNoN1NPaUliVUZENEhqQkJXeTJCOTVSVWV3TVNiZXZ1Nkp5X3ZQMHNFMVlaTUZTS2xTdzRXNkZ4a1p0X2RleURFWXRqNWNvclhSbQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54Z0dYOUMtSlk0cnlWZC1Sb2JpdFU5SXM0YmNPSENkWlppYkdLYy0zRlh3OHl6ZUZIVUhsVm10VXh2c3FlTDJBTWRqX2tmQ0IzMEdGNlJtZnVqc1ZUMTFyVtIBeEFVX3lxTFA5M2dBUjdWcEEzbTl2dHp0UDhqLTFvYi1TdFlWTmJENmM1WVN3ZWNoN1NPaUliVUZENEhqQkJXeTJCOTVSVWV3TVNiZXZ1Nkp5X3ZQMHNFMVlaTUZTS2xTdzRXNkZ4a1p0X2RleURFWXRqNWNvclhSbQ?oc=5",
       "category": "idol",
       "source": "뉴시스",
       "published": "2026-12-23T15:00:00+00:00"
@@ -52,7 +101,7 @@
     },
     {
       "title": "연예인 특혜 논란 터졌는데 ‘父 후광’ 부담 토로한 윤후, 윤민수 콘서트 게스트로",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WaXduTVgtUl9FYTFiZG9kUk04R2cyTWdNamotNVBxUVVqbWdUM0FVek1tVGpPUHlHN25hd3A2eE80dTJZWkJqbDI1cWtDRXp6UHpyUVc1eUViZVBTXzdJWlRYSWJ1Q0E3QUZiVnlYbXk1MEktQV9LUHFpYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zV3dUeXVldjdKV1JFZXRHSzJGX0N1WWNtSHQyVkZWR1ZDZ2VzOWdKcnUyVGdISVpOdGt2aHBacnJoejRIWDU4eE9nR1cyeXEwaXNYSDdUN3BOc2JuZUZ4U2hXX25jLXNWUmk4?oc=5",
       "category": "variety",
       "source": "뉴스엔",
       "published": "2026-12-23T14:40:27+00:00"
@@ -119,6 +168,13 @@
       "category": "drama",
       "source": "트래블데일리",
       "published": "2026-12-23T13:21:27+00:00"
+    },
+    {
+      "title": "[포토] 전소영, 떠오르는 예쁨 담당 배우",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UTktoYWNtbUtJMzF6SkFkVTAwcjdVeHZtdVBLX3g2REFqQTNQRk1lTENOUmlMWnpKVTJud2FwVjBIX0t0R3VOdHpka0wtSk0?oc=5",
+      "category": "issue",
+      "source": "조이뉴스24",
+      "published": "2026-12-23T13:04:00+00:00"
     },
     {
       "title": "[공식]어반자카파, 크리스마스 콘서트 매진..조현아도 화답 \"사랑 보답\"",
@@ -303,9 +359,16 @@
       "published": "2026-12-23T09:09:00+00:00"
     },
     {
+      "title": "안재현, 핑크빛 로맨스 떴다…상대는 배우 서하정→’터치 미 낫’ 출연 확정",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lTW1WTm9FWVZaU01UbG81TzhUVjE3clRGQmc3RlY2NWUtcVI0c0xKcTFPWDRsd0xoQ3Y0Q1hlVU1KaVFkNmtTcFF1T3huVG83Qk9MMDVIRWJqVlh1M1VHbGZld9IBaEFVX3lxTFBma1pVZzZ4VjdfdFdYUzZXNlJlMVdCTzBEQnJ6S3BXNTVWbFZUZ0YzWjB0VENVMzUzQlpaY29KZDI1VnVaR1lFLUg5NTFPaFJJeWswRDBIWVNOT3BHbEpnNDZqZTlZQTlw?oc=5",
+      "category": "actor",
+      "source": "TV리포트",
+      "published": "2026-12-23T08:56:29+00:00"
+    },
+    {
       "title": "박지환, '허깨비' 웃음 책임질 마지막 퍼즐…캐스팅 확정",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTllHblJ5RjA5RW51TkVxZEZCTTd0cGVjQUdTOWxjZnREWkkxczdZM205eThOa1QtcGpEZjB2Yjk4bHE1c0RkZHNvaXZjNWo3MGQ3TVVlNnhWQ0c2VFFBN3BXOE9VNGFHYmpr?oc=5",
-      "category": "drama",
+      "category": "actor",
       "source": "맥스무비",
       "published": "2026-12-23T08:53:51+00:00"
     },
@@ -315,13 +378,6 @@
       "category": "variety",
       "source": "스포츠조선",
       "published": "2026-12-23T08:48:57+00:00"
-    },
-    {
-      "title": "안재현, 핑크빛 로맨스 떴다…상대는 배우 서하정→’터치 미 낫’ 출연 확정",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lTW1WTm9FWVZaU01UbG81TzhUVjE3clRGQmc3RlY2NWUtcVI0c0xKcTFPWDRsd0xoQ3Y0Q1hlVU1KaVFkNmtTcFF1T3huVG83Qk9MMDVIRWJqVlh1M1VHbGZld9IBaEFVX3lxTFBma1pVZzZ4VjdfdFdYUzZXNlJlMVdCTzBEQnJ6S3BXNTVWbFZUZ0YzWjB0VENVMzUzQlpaY29KZDI1VnVaR1lFLUg5NTFPaFJJeWswRDBIWVNOT3BHbEpnNDZqZTlZQTlw?oc=5",
-      "category": "actor",
-      "source": "TV리포트",
-      "published": "2026-12-23T08:48:28+00:00"
     },
     {
       "title": "오마이걸 유아, 데뷔 첫 아시아 단독 팬미팅 투어 ‘FROM YOOA, TO YOOA’ 서울·타이베이·도쿄서 개최",
@@ -458,7 +514,7 @@
     },
     {
       "title": "'기프트' 흥행 이어 '너의 그라운드' 출격…야구 드라마 맞대결, 누가 웃을까 [이슈&톡]",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtcFRUZHIweENkNTFUVmhIMXNLamJTdEVScmY0aVNubjdFMHZfVFY0N2x6YVF5VXh6Uk1zVlVDUDlwTGFBZmZSa3lETDFVWjdwZXBNZmdSdXN3elA2YXpvbzdfQ3A4Uk1ITXZv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWmE4Sjl6VldCZXlkNFJCeGdjdzFIWkRNbXJTNnh1Z1RFQkZaU251Um4xQnBJVnlUaWlPZDdPdC1hSl9URWhzSDVBUEJoaGYtRmUxbXltcjMyYkNVZHNITW02SnN2LTZ0aGJB?oc=5",
       "category": "drama",
       "source": "티브이데일리",
       "published": "2026-12-23T07:45:48+00:00"
@@ -501,7 +557,7 @@
     {
       "title": "이병헌 소속사, 대형 영화에 계속해서 배우 투입 논란",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNME15alNveVlYSklrZEVDU2RQYW56UlV2RDVKaEppQnNGdVFLbHlfcWdYd0FXWDVPSzdaUThqYTBnM0xlbWlPUXNIT0J1X1JYakVkT3V4bnFIR01lZllmYjhxN2ZQa1RPeXFRb3BKRGU5NnduMFFDTzR2Z0NsT2YxNnoycG85Tk9uVGpHWHNGWV9KQjl3VVlHOHc3aVpqLXlNOHIzd2U4RWN1ZlBSUTlXOFZWX1drRzFhWGpYQlpzUDRYWTZUaldEN2h5c3dXUQ?oc=5",
-      "category": "issue",
+      "category": "actor",
       "source": "Laodong.vn",
       "published": "2026-12-23T07:22:41+00:00"
     },
@@ -518,6 +574,13 @@
       "category": "actor",
       "source": "bnt뉴스",
       "published": "2026-12-23T07:09:14+00:00"
+    },
+    {
+      "title": "Becamex는 HOZO 2026과 협력하여 문화 산업 발전을 촉진합니다.",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3h5UW0zQllnaDhiOU51RjE2b3dkcXNfTTlMU0QxcmdDMWlvUDctTXVRRU45UkZOM21wX3h3cmtCdUE3MzNtMWVyOEtoUUlhMHhnbUhmS19kOWtVbmRwOHZxNjNJV2JRakVrUHJQZktQYXZhMUt1MVpXRmdYSDdOUXA4SGxQQWw3MEkxcEt6aXVNWkNCb0xLS3dXOWpvTWs?oc=5",
+      "category": "issue",
+      "source": "Vietnam.vn",
+      "published": "2026-12-23T07:02:57+00:00"
     },
     {
       "title": "AI 배우 틸리 노우드, 1년 넘게 스타 대체·영화 출연 없어…제작자 \"경고\"",
@@ -823,7 +886,7 @@
     {
       "title": "BH엔터테인먼트 배우 출연 논란, '특혜' 단정 전 검증이 먼저다",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5oSENPVUp3elQ1aldGZzROZmRnQmphSWJxdFQ1aG5lLTh0ZDZ3OTdPSWFsT2N1d1F6NDZFdnc0TlJkTlFpUm5qS3cwOXVRWlJMZVFwa2FtVnFNSVhJLWFES1Nxb1p6OWY30gFsQVVfeXFMTTJJcGctUXZnZ2dHdHpWWDN0aHNEVU9RV1dreUpOWDAxM2lXNlJBOFZjOU5CSkRlU2NOYmZadlFsYVhCUktEekZ1ekpXMlh6ZjVMZkJnLXA5QW10ZVVqVm9pQURYcUJvSy1PVF9V?oc=5",
-      "category": "issue",
+      "category": "actor",
       "source": "EPN엔피나우",
       "published": "2026-12-23T05:11:16+00:00"
     },
@@ -975,9 +1038,16 @@
       "published": "2026-12-23T03:43:02+00:00"
     },
     {
+      "title": "2027년 개봉 예정 영화 중 아주 사적인 기대작",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vUXhVNHc4cVR3R25qVlZneUlZMDlidXJTZm9IMXJQZnM1R0txcGlZQ0Zzc1dtSTRJQmIwcXhtbzJMWmY3cGJ6bExsQQ?oc=5",
+      "category": "drama",
+      "source": "브런치",
+      "published": "2026-12-23T03:39:49+00:00"
+    },
+    {
       "title": "‘연예인 2세’ 20대 男배우, 아침드라마 출연…연기력 지적→특혜 논란 [MHN:글로벌]",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14OEc0UjEtSVNyM3E3WjNBY3NCeTRjX0padVVxSks1S1J6a0FCQTBGWG9iNkVNYS1MRWFxUVRYWkZkWGxvWTBYcW1wQnVHaWMyblY5MXlhOGVhWkZmOHBPaGU4WQ?oc=5",
-      "category": "issue",
+      "category": "actor",
       "source": "MHN스포츠",
       "published": "2026-12-23T03:36:52+00:00"
     },
@@ -1596,48 +1666,6 @@
       "category": "drama",
       "source": "인사이트코리아",
       "published": "2026-12-23T00:45:45+00:00"
-    },
-    {
-      "title": "[잡담] 젤다의 전설(영화)출연 배우",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mdjFrUGxXMnR5UHUwNHhXWXVXM0F1VEdFbEYtZmV4dkZRNTg5bnYyLWl5dF8zWWJxbHZaTHRLdWxiY1dkVEN1bVBEd2FaNHJ1Z2JDUWowdW9nQ0kwdm0w?oc=5",
-      "category": "actor",
-      "source": "인벤",
-      "published": "2026-12-23T00:45:24+00:00"
-    },
-    {
-      "title": "오스카 향해 순항하는 '가능한 사랑' 뉴멕시코비평가상 4관왕",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zcm9vR2FTOENfampDTXRndWxndHV1ek9RU2tCcnVQSjM1UENxUWVLeVZWVGVnUG9yMkFlNGs0eHpfbkZhTnlEcnhXWmJxWDdvRGR1VUQydHdOTTZEUXhXc2Z0eUJyYlBSY2w5TjJKaWlZMEtaUzhMRdIBeEFVX3lxTE8zcm9vR2FTOENfampDTXRndWxndHV1ek9RU2tCcnVQSjM1UENxUWVLeVZWVGVnUG9yMkFlNGs0eHpfbkZhTnlEcnhXWmJxWDdvRGR1VUQydHdOTTZEUXhXc2Z0eUJyYlBSY2w5TjJKaWlZMEtaUzhMRQ?oc=5",
-      "category": "issue",
-      "source": "뉴시스",
-      "published": "2026-12-23T00:43:34+00:00"
-    },
-    {
-      "title": "개봉 후 줄곧 1위…‘어벤져스: 둠스데이’ 일주일 만에 311만 [IS차트]",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9scGdMYUVsY1NSdEowYXBMa09mQU5kSkdrMVhJN1RYaU5sVDBrYU1qRjlBWUdJTmxGOV8tMnNuTHBuZnE5cjZfa2FubW1KWHVicnluNnYya2hxcEk?oc=5",
-      "category": "drama",
-      "source": "일간스포츠",
-      "published": "2026-12-23T00:43:00+00:00"
-    },
-    {
-      "title": "‘가능한 사랑’, 뉴멕시코비평가협회 4관왕…해외 시상식 휩쓸며 오스카로 질주",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tZk82ZThNTTNNRkJxQ19aS1dnYVBCSmtaU1BWajVkUWhkTGptUGFfeTV6Yk5EaDhJaWJKVTJmU1VBVU9TZWhrd1lFUUUtei16X0xseWptS0VfRDZoQ1NR?oc=5",
-      "category": "issue",
-      "source": "YTN star",
-      "published": "2026-12-23T00:36:00+00:00"
-    },
-    {
-      "title": "김무열·이선빈, '미스터 바코드' 출연…통쾌한 정의 구현 예고",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fZ2FzTGViWHgyNnk3bjlsOEJDbGxyMEtOaFB6QXdMNUt5NUFTMm8waGQwNVNkeThrcjQ2RHdyem9zaGRjaUZ4RkVBZnZ0VWJUWWRsQkJja3lLZmY50gFXQVVfeXFMTWU1Y0JPeGFFNXFNRkhhVEEtTERPZUFQd2w5R284dTBxck9yemFZWGxxM1NTeDRZMnFIdDhKdW9sNHpoUi1Ybmp3R0Z0UlY5bWRGdnRrVVBr?oc=5",
-      "category": "actor",
-      "source": "더팩트",
-      "published": "2026-12-23T00:35:01+00:00"
-    },
-    {
-      "title": "에일리, 이혼 발표 직전 4시간 게임 방송 진행…“놀라지 않으셨으면”",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSE1ycHNodzJVRnVCOEJvU2tSYVA4dk5RSDFDTFF1VUFfU1gzUmdici1BSkdNdGhldGRhU2tUWC1Ya2NtUHNQVXpxMVBsMWFBejBmNFZ6Nzd6U2tFZURPVlBOVlVoc1BMLVBsUk8yZWxXLTYzZkHSAWZBVV95cUxOZERTcWtrQmc1VXRpTzB2dDFxQU15ZWwxcEJZLXlwbVU4THYwWTdSSGR0VDhDZlVpTzYtTngyZXAyelpaMDZPZDNQMkJkb01IY2FFOXRDOUZ1R3c4aHRvdGF2bjNYWGc?oc=5",
-      "category": "actor",
-      "source": "동아일보",
-      "published": "2026-12-23T00:34:00+00:00"
     }
   ]
 }
