@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T04:27:28.244151+00:00",
+  "updated_at": "2026-12-23T10:24:45.774937+00:00",
   "videos": [
+    {
+      "id": "XkzFR6XvwOk",
+      "title": "크리스마스를 기다리며🎅 연말 무대 모음✨ | Christmas Stage Compilation",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=XkzFR6XvwOk",
+      "published": "2026-12-23T06:23:22+00:00"
+    },
+    {
+      "id": "BdNfN_hjWM0",
+      "title": "[#IDOLSTABLE/EP.12] #석매튜 '𝙨 𝙍𝙚𝙘𝙞𝙥𝙚",
+      "channel": "Mnet K-POP",
+      "url": "https://www.youtube.com/watch?v=BdNfN_hjWM0",
+      "published": "2026-12-23T02:00:37+00:00"
+    },
     {
       "id": "m9c_FyYgxcQ",
       "title": "Lee Know \"KNOW\" Trailer",
@@ -1246,20 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=7kX9c0mub0s",
       "published": "2026-12-16T08:00:37+00:00"
-    },
-    {
-      "id": "M-pI3gSI25E",
-      "title": "[선공개] 🎵 라이즈 - '전야 (前夜) (The Eve)'",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=M-pI3gSI25E",
-      "published": "2026-12-16T08:00:33+00:00"
-    },
-    {
-      "id": "tIguRJxwFZM",
-      "title": "[2026 JYP EDM DAY] 아이엔의 첫 연기 도전🦊",
-      "channel": "JYP Entertainment",
-      "url": "https://www.youtube.com/watch?v=tIguRJxwFZM",
-      "published": "2026-12-16T07:20:27+00:00"
     }
   ]
 }
