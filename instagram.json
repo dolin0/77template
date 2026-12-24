@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:07:04.084972+00:00",
+  "updated_at": "2026-12-24T23:03:58.541387+00:00",
   "mode": "not_configured",
   "accounts": [
     "eyesmag",
@@ -22,62 +22,6 @@
       "source": "indexed_news"
     },
     {
-      "account": "fastpapermag",
-      "title": "영원ᴱ (@nayoungtaku) on X - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5MNFI4ajBNdGtyckJETEZQaTVDNXJrR1lscHZSLW0zbFVzdW9QOXVLU3VKdmNMYVVaX09N?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "라프 시몬스, 브랜드 종료 3년 만에 공식 계정 업데이트 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGxsRHZ5TXdRcmxWNXdCSTl0NXFqRE9QUTZDZE5IYWJHVERqRXFZMmNzYW5BNTlDS1E1NHEwMXlkVlZuak1QaU9tWVB5VkRhMi1iX20tZzR1NWRWUUs1THVnNnk5cThIUmpueUpEdU5CT1gyazZiSkRXUkoxaVpvSA?oc=5",
-      "published": "2026-10-12T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "이토록 찬란한 코치의 85번째 생일파티 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xQWpQTDF5V1lBdDROMGFkMzBWSWZDeTN6WHBLY3BWY2x0bzkzeUJkOE8zRzJvaHlfMUJoN2FyRnhWM3V1MXJ0QXJtd09qaVZnTjBaSlVVT1R1SzVSLWt6OGZjczZacnRHNk9RWEZMYw?oc=5",
-      "published": "2026-09-09T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "인스타그램 대규모 ‘유령 계정’ 삭제 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBRNUZBZ3NId0lrMU9VYUY3NGtOYUIyVWRFaWtGaldkV0xycUx5andWYlViVWowMVFyMHVlbW95TkFiNkcxd1poSTF1eklsNHllUW50N1lTM25oUnlrZFlWNWpjLUhvZXFrS0N2anhNQnZWa1hE?oc=5",
-      "published": "2026-05-07T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "엔하이픈 전 멤버 희승, 에반으로 새 출발 예고 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbmhrSDJSUURJZ29RQU4zOXNxNXYxc21TbU5ISDF3SGhWTW1RbnZyY0luTEphVjlsRnlRTEEzVk5zelFkWEswNzZLY2ItTnpNRkpLb2tYTXBHRTVVcUkzSEtLcVhGWlZTSDJBaVZBV25SeXFCc3U2dW5qWnFpSHZUOUZsMWE?oc=5",
-      "published": "2026-04-08T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "인스타그램, 스토리 몰래보기 가능해진다? - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50MDFZRmw2N2pLd1RFS1QzT2EtMWZOb3k4QmVoOGZFczJvZTNDRC1CN2Y1YnJ1Y3Y5dlFKYXJzTUV3azNCMXFxTUVaN2JqQkdielM0Ri1rdFB4MExodS1sYmRTbmVYMUls?oc=5",
-      "published": "2026-03-30T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "F1의 재미를 두 배로 끌어올리는 인스타그램 계정 9 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vNkNFQ2d6eW1DWHotQVBQRF9TTTZwRWN1RDg5ZV8tMG9EWHBRNXBpUTVTT0tqN29oY3pZLTFfa1F5dTBoY1NETjFfbE1yaXFBS1JnUk5OYm8xcHg0QzlSZk5oWWlkckwzQkI1Wg?oc=5",
-      "published": "2026-03-24T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "이제부터 인스타그램 슬라이드 순서 변경이 가능하다 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORDJWZnEzR0xtWkYydmt4RmlwMm43N3ItaTlKbk1hYkJDZ1owQmRuVnRuWFV5dVgyTVJzUUlGdWlhTDU1YVpGVm1ISEZGdUkwWnZ0QzNGQXJxVkdnb08yMzdTcUUzTXNGRTZnSy1vVzBEc2VFUGVGQ1BnWDRvbDhSLXJ6NGlZTFZKSUE?oc=5",
-      "published": "2026-03-23T07:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
       "account": "ymagazine_official",
       "title": "‘천장미 간호사’ 하영의 여신 화보...신세경 닮은 고혹미 - 스포츠월드",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrVk9hZVF2M0lrOFctdVBZbVl0ekNzVHN1REhwX2loZkVXVWpmOWNaMmdBZVNGck5MMnpqQUpfc0t0QWloYjJCdWx4U2ZPSko1S19XU21TQWlpVXYzTmJpYTZB?oc=5",
@@ -89,13 +33,6 @@
       "title": "인스타 피드 업데이트, 직접 실험한 최종 가이드라인 (AI썸네일 자동화) - 뉴닉",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTHduNmdvdjVIcG9oN0k0UllzNkhpaW85Q3BTV2h5dWhHbklPRnRlUDdWaXVKVTNvNEh4V0pFU1BwbDF2ZmZaYkVobTNBdEY5aUE?oc=5",
       "published": "2025-01-24T08:00:00+00:00",
-      "source": "indexed_news"
-    },
-    {
-      "account": "eyesmag",
-      "title": "인스타그램으로 돌아본 2023년 트렌드 - 아이즈매거진 | eyesmag",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZ2RaUXJBMXNLbVpoZGlEOXNaaVhfQWJ1V2cxNGpNYU90ZjNPZWxCaVVUN01TZDkydHNhWmRXMXFzUzUtbVFLdE16eld4RmtLWXRxRTRZN1kwN21nazE0a3BSOUVHQ3BGYXc?oc=5",
-      "published": "2023-12-04T08:00:00+00:00",
       "source": "indexed_news"
     },
     {
