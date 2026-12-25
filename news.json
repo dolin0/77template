@@ -1,9 +1,359 @@
 {
-  "updated_at": "2026-12-24T23:06:56.950071+00:00",
+  "updated_at": "2026-12-25T06:34:01.521662+00:00",
   "articles": [
     {
+      "title": "BTS '자카르타 콘서트도 파이팅!' [★영상]",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DVDg1R01tZTl6ajRHREVLY3piQU9rSDVHTFlMMkNORlJfbjVlZ3JJajNNTEhrVEstSk40aTR3RnM0c3Q5a2lOMUlZNXFpS2dSSnB1ekplSkZMbnBfMXlQblVaRFdxZjVxWlBXYm1mWm50Ui0z?oc=5",
+      "category": "idol",
+      "source": "스타뉴스",
+      "published": "2026-12-25T06:23:20+00:00"
+    },
+    {
+      "title": "영화 '기생충'에 출연했던 배우 최우식이 겨울을 피해 푸꾸옥으로 휴가를 떠났다.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTm0tTG5DREZoNTQ0SGlOZ0ktRmx0Y3duZjlGRVlaM3EzRkZnN1pGa1Z2bVZiNU1ReDRsUmt1TTlHMzV1b19QWnlQNHB3dFc0c1RHbmlYa05HcVFLaFpva1RVaTU5S1FXNXozUVI2RHZnT1dSeFY2cXVxM2lPZFRha1E5V2R0U01nX3BNWGEyNm80QQ?oc=5",
+      "category": "actor",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T06:20:05+00:00"
+    },
+    {
+      "title": "코르티스 '레드레드' 1억뷰… 1년 넘은 데뷔 앨범마저 9억 돌파",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MamZtT0k0UUpPajlabjlZNEJVTTdhV2UzcGFVZmp2S0R0Z09ka3RTb3NEM1QweU9fMWUtMGNUWk5TX0xmTVJJV0VpQ3k3bVk3d3VRelZReFZXcEU?oc=5",
+      "category": "idol",
+      "source": "씨네플레이",
+      "published": "2026-12-25T05:37:00+00:00"
+    },
+    {
+      "title": "아이브, 6만 7천 석 日 국립경기장 연다…데뷔 5년 7개월 만에 최단 기록",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54c3hpZGhLZE5uNklJTkpUT2g2R09DUDVDUHdJNGhnWmVnTGN0RnlVcnlocjg1RlBHams2ZG1QTHNNTkY5TjROaUxndm52OUxMNWs0UnV4U2dvekE?oc=5",
+      "category": "issue",
+      "source": "씨네플레이",
+      "published": "2026-12-25T05:24:00+00:00"
+    },
+    {
+      "title": "[연예리포트] 크리스마스 극장가 흥행 경쟁…연말 시상식과 K팝 축제까지",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWNU5aSTVwME5jYS0tbnNrVEwzbHNyMXNYSW1icDJFOG01UGVYc05fY2dkOGg0ajBZd2h5RW9uSmZvcFZCY2pSVlVjSXUwU2N1bDRqQ0xkbURmZnpOUGh2RFY4RzIzWm4zdXpxTFZocw?oc=5",
+      "category": "issue",
+      "source": "강릉뉴스",
+      "published": "2026-12-25T05:15:07+00:00"
+    },
+    {
+      "title": "마이린과 호앙하이가 출연한 콘서트는 크리스마스 밤에 좋은 인상을 남겼다.",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM19DdktaazdJUEREaVRBbi1tSUJNemtSRlJTa0Q2TEhoWDgzM2Q3ampJVXRXSzY3aUJZcGxNREVwRVhaQ2hIV1ZVbkZSdnNDeW16ZTVYbDdYTDg0NEpoX0lzMHY4cDY5TVBUdkgwYkFEREpON1Itd2hXMGpHSkJ1X3JrT0JXc09kdW04dHVDcmQ3akhZ?oc=5",
+      "category": "idol",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T05:06:27+00:00"
+    },
+    {
+      "title": "수많은 콘서트 중에는 '가족'이라는 이름의 콘서트가 있습니다.",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUhzaUowRFZIWDFaejNEOWZId29XWksyM0xBNzhSRFhXbzUyX0l4ZGg3S1FIcTk1b3NHdGpfT010U1lGdWV6WHplLTVlRldBNWlaWUNBOGxMU2ZXdXU1UlFwbkdMb0JxQmRMSjBLLTRIdEZQRkJmVXJvRm81Qm40YUVWc3Z6VDg?oc=5",
+      "category": "idol",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T05:02:40+00:00"
+    },
+    {
+      "title": "‘듄스데이’ 동시 개봉에 극장은 북적, 한국 영화는 숨죽인 연말",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IY1FjNERoM3hzR1lsLW5GZXJ6c2NINUs1QUtETUhsenhLMXdpUWp5TExiZmUtMzZPWVJmY3dOR2VfYXc5MmtjaGRjU3J6VUlPQnRESGl3?oc=5",
+      "category": "drama",
+      "source": "중앙일보",
+      "published": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "title": "【C1 연예읽기】 무대를 잃은 아이돌, 의족으로 꿈을 이룬 수영 선수…유기견과 다시 꿈을 꾸다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1X1EyM29MNmFUbTRVWG5pNmJxa3FycC1uM1dpdnZpQzBOUzJaUUlsOTF2am9sSnpUSzVXZEYzdFJxXzBvMlZKS09rdHhSa0RWU1FfZlI4RUNqamZFeXZjdElSNFBXOEU?oc=5",
+      "category": "idol",
+      "source": "씨원뉴스",
+      "published": "2026-12-25T04:57:20+00:00"
+    },
+    {
+      "title": "‘목숨 걸고 7년’ 유명 男아이돌, 최종 2위에도 ‘퇴출’→눈물 고백…“아무리 봐도 짜고 치는 조작” [MHN:글로벌]",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JVmZ3MVFOMGdhd0RNTVdyZzgtMFZTWXZqVnJkdEpUcUhkSTFzN1h2bTNjMGhUS09DR296WVlDbjVqVHJaM3hoUVBqakNqQW1oU3RnWHRFM1U2NXhBYjNueXJmYw?oc=5",
+      "category": "variety",
+      "source": "MHN스포츠",
+      "published": "2026-12-25T04:41:03+00:00"
+    },
+    {
+      "title": "[공식] '핑계고 시상식' 후 또 반전 행보..최현욱, 김수현 품 떠나나 \"전속계약 기간 확인 불가\"",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11aU1OeE8yRDBKWFlCT29RU3c5SENOd2stMmVmWFFpM29sMHM0YmFvem5JaERpT3VDQVI1Sk5GcE94WGluUUtUWnpURmd0MmdEdHUwVzZUVDlDUk5JZzc2Rjh0dDlkZ0RQMkFxNlVSQXhod0U?oc=5",
+      "category": "actor",
+      "source": "스타뉴스",
+      "published": "2026-12-25T04:37:06+00:00"
+    },
+    {
+      "title": "어쩐지 남다르더라…11년간 야구선수 생활하다 배우 된 휘문고 출신 '기프트' 배우",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83N09rWlZ2UXgzOE5iSWdkamttcDFCR2JoTE1YNUZ1Y3JaMFFJYmYyU2V1WHJzR081RmVvU3V5c29wRDFYTjRmRFZ4cExGMURoN1VydlBR?oc=5",
+      "category": "actor",
+      "source": "위키트리",
+      "published": "2026-12-25T04:24:00+00:00"
+    },
+    {
+      "title": "‘미쓰홍’ 박신혜 ‘100일’ 박정연, 특별한 크리스마스 인사 전했다",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tcTdHSjZxMTh6RTFMOU9lVlkyTkpzS3lnX3VBaVQxZXBrTGtyYkhtMEV0V0ZyMnN4TjQ2dktOT1pWVmtIemZRTzlYQ0xnZHZQYTBudXZRUEgxM3lCYkNTeTJmdWlxalFTaXZBUmtOaXBBelI3bzlTU3JoYw?oc=5",
+      "category": "actor",
+      "source": "뉴스엔",
+      "published": "2026-12-25T04:23:22+00:00"
+    },
+    {
+      "title": "영화 ‘지우러 가는 길’ 개봉…영화계 호평 잇달아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xVEo1LU1UaHVld2FBa0lHYkNRYmRwU2J3WE1TWjk3dDNqYnZLa3hOZEc0ajd1QmVTSjBQM29rclZDTDBJNWNGVE9aQQ?oc=5",
+      "category": "drama",
+      "source": "재경일보",
+      "published": "2026-12-25T04:18:54+00:00"
+    },
+    {
+      "title": "정예인, 라디오·웹예능 섭렵…청취자 \"텐션이 장난 아니다\"",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50X2Eya0VBRHpwT0dWUHJHMVNvMDFEb0hGRzA4anU5WmpwQkU3NDdEQjNGWWJCbTZGYzNNVHJiUTRqdkxHeFFLMW1FeW0xR0NXZmlhR3RtREJRblVENjJrVHd2MA?oc=5",
+      "category": "variety",
+      "source": "MHN스포츠",
+      "published": "2026-12-25T04:10:57+00:00"
+    },
+    {
+      "title": "MK Pick | 유니세프 한국위원회, 하지원과 ‘유니세프 엑설런스’ 캠페인 전개",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzLXZHYWhsaUFGUUhrUDdDcFJvck5PYUlaT1RNLWFKSEcxZEFmWUtmRHROaGUyV3pCRnFHWURRblRUVldOdlI5WTdTZ1JqMm8z?oc=5",
+      "category": "actor",
+      "source": "매일경제",
+      "published": "2026-12-25T04:00:00+00:00"
+    },
+    {
+      "title": "영화 흥행 타고 문경새재 ‘북적’…촬영지 관광 특수",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81ZUNBc2lVUHRPa1UybWxOMExTbUZFeFI3dTJhRnVldkl1ZjZhLXBWbkFfT3NNNlVoWFhweWc5MmE5OG0ySVMxVmw3eVlnYVZXRGg3MkxtY2UzWFhQNkJwUXlxWUtJNHBXSnc?oc=5",
+      "category": "drama",
+      "source": "www.hidomin.com",
+      "published": "2026-12-25T03:55:38+00:00"
+    },
+    {
+      "title": "2026년 두 개의 전국 음악 경연 대회에서 총 64개의 상이 수여될 예정입니다.",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUNkNmZIYjR0WnRVbGN1WjdLd0E5aksxcjc0VkkyWlFYRFJWeGY3dDNSdjZ1bjZ1bExjdnFveGZqMGZ2WGZRMjdpbDg2MWFUVGdzMEhuT09KSjNjcEdxSVRiRE5iaERqXzVfdlNvMG44TVVPd1owbEszd1RPYzIyUHZwVzZuNlFpSGhFM2R1NDBXY3M?oc=5",
+      "category": "issue",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T03:33:53+00:00"
+    },
+    {
+      "title": "배우 수지 유퀴즈 온더블록 출연 송혜교 제니 이제훈 동생 이야기",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EWnFuU1hZX21Jd2VrTVFTTHBVQ29nR1BHam0xMmNTb2ExZ2xJUkROeU12cC1WN21vYXk5SjI0eFEyN2JYYUYyT2dKN0ZPWjcxN0g2QnFtbkc2d1RqNUYtWlBYVy1PN1B3?oc=5",
+      "category": "actor",
+      "source": "CBC뉴스",
+      "published": "2026-12-25T03:18:00+00:00"
+    },
+    {
+      "title": "수지 ‘유 퀴즈’ 출연…17년 활동과 차기작 조명",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBGemRYZF84N3V6NDJscHFmeFJRODRpSjBPRk9zQzdhTFlJdkRWTjU2REY4eGlQZk5vY2hlNUJtVDJoZ3l0TVNoejRiaw?oc=5",
+      "category": "actor",
+      "source": "재경일보",
+      "published": "2026-12-25T03:13:58+00:00"
+    },
+    {
+      "title": "코르티스의 2026년 시대",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRF9LRVJ3YmNQaTRWTzlaZ0diSER4ZkRoNnM5aUVxSDRKREVVMFBCWXZoX2ZvTnRIZndfTU01OE94VDNVRTZ1RmxrbFJPbmhlXzdGT0hMdnBDRTdrZWVoWg?oc=5",
+      "category": "idol",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T02:32:18+00:00"
+    },
+    {
+      "title": "god도 극장으로…공연 영화 내년 1월 20일 개봉",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YRFhSel8wZHRDaDB1clhfUVl3d1oyNkV5NktxVTJoU3NtNG5hZWNXTXA4Yl9mcXN5RkJRVGEwRVkyYWZDTElPOWhkTE81NElkbkw0aQ?oc=5",
+      "category": "drama",
+      "source": "JTBC",
+      "published": "2026-12-25T02:28:00+00:00"
+    },
+    {
+      "title": "2026년 가을 음악 경연 대회: 유망한 기악 음악 인재를 발굴하기 위해 45개의 상이 수여되었습니다.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPam9GSVlaaUt1aVZRVzVoTWFXd3NzbTREM2UxcXBrZnRlX0Z6Z28xZnY3aHhxLXFQTHgzeExMVWpsMHZXODI2b25MSXNRNHZWcDdnaThyclNkLVJsV3kzVlFLMUp6MVlGN1ZSTDhvU0ozMGx3aV9XQkF2bUhscU5QMGdRYUxyRHBwUXRJUTFSbUNGcVJTVk9fT2VYYmx4QXY3STdVbzhhS2llSHN0YlZYYlBXNVVlZThVeFdr?oc=5",
+      "category": "issue",
+      "source": "Vietnam.vn",
+      "published": "2026-12-25T02:16:27+00:00"
+    },
+    {
+      "title": "‘90년대 아이콘’ 양동근·우희진, ‘기프트’ 연인으로 특별출연",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2VHlLcEwyZVRtSU9ZaW9JWGNMd2dteFJmcDlOWHNnOWVOMHMtLWFJRGZFaHE0VGRVZTBKYlE0RjJHRGtUYkh4dGcwYmJ3OEdBZFNQaXc1ZkhDNi1WM0HSAWNBVV95cUxPYy10ejZ5UXFUZG9nR0pJTDFYdGxLaWoyNkFWVkw1UHE4Q2U0NV9KU1pxWWpkZ05JWjE3czAwTGxSdUNTYmltYnBUV05PZ2tjMXM5dVNrajNRbmY4SUpteEs5Wm8?oc=5",
+      "category": "actor",
+      "source": "스포츠경향",
+      "published": "2026-12-25T02:16:00+00:00"
+    },
+    {
+      "title": "유어즈, 'KMVA 2026' 신인 보이그룹상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IY0ZzaWdGc1p1dHFEQ3UxTHdmMFgxUDQtVUZhS19KVmRheC1JWGhwRzhkQms1cmEtNUtDcE1NcjY1RVVJQUR0dDlPb3dsVXFRYndTTi1MTkV5MXI4dnh6WG5fRGU?oc=5",
+      "category": "idol",
+      "source": "bnt뉴스",
+      "published": "2026-12-25T01:43:48+00:00"
+    },
+    {
+      "title": "베트남 연예계, 조폭 영화 출연 배우 구금…’걷는 천년 반얀나무’ 화제",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBmNFJnVTQzVmI0MTN3cFFHdGFmQ1hCWGFvWV9lV1pVRW5veDNsMmtsNnpjaUZIYjlla1NaalFNM3lEX3R3UERvRw?oc=5",
+      "category": "actor",
+      "source": "씬짜오베트남",
+      "published": "2026-12-25T01:37:05+00:00"
+    },
+    {
+      "title": "결혼·2세 동시 발표 허경환, '미우새'서 비연예인 예비 신부 정체 최초 공개",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2Q4UXZvSmtSNVdRTHhwTGthTDR0aE5MS2hPWXFrU3lDS1puZ0pJaF84UEpsdGxrd0hrRV9aaEFrcGxLTlN0ZVU5ZEh2MWVDM1lnYXg3V3ZlLWtFbGlpb0NHZkFkYkJ1RlBQMVhaLWp2cHpJTVZnRkpYaGNiWGZaTHA0dEdoTEVYY1dmcA?oc=5",
+      "category": "actor",
+      "source": "글로벌이코노믹",
+      "published": "2026-12-25T01:35:23+00:00"
+    },
+    {
+      "title": "YUHZ, KMVA 2026 신인 보이그룹상 수상",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVdFRDVlVPbVU4QUV4ajM5V0M3QUNENnBTQy04RWxOVE1fa0VVZlJZdWlPZ1Rod2U0NnVHUjN4U3VtcS05UEdjSXpIbFdicUF1SjdRb1pwc1JkMUc0dFJmUmhuUmF1VGk5T2RIUkRmQ1VxQQ?oc=5",
+      "category": "idol",
+      "source": "톱스타뉴스",
+      "published": "2026-12-25T01:35:06+00:00"
+    },
+    {
+      "title": "태국 차은우와 열애설 리사 \"결혼 빨리 하고 싶다\" 눈물까지",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zbDJnVmZ3SlFYZnBlUU1XcF9xM3ktNGdkek5XOHpEeE1TS0ViVFo5clBKcVRQbTd1aERkQnpjYkQ4Ynk1Xy1NQ3VOc3RPTzZERWN1d05RMUhtMGRlRjhoTS02N0l3WkQzVjVDSDFLa29OelNEYld6dtIBeEFVX3lxTE1zbDJnVmZ3SlFYZnBlUU1XcF9xM3ktNGdkek5XOHpEeE1TS0ViVFo5clBKcVRQbTd1aERkQnpjYkQ4Ynk1Xy1NQ3VOc3RPTzZERWN1d05RMUhtMGRlRjhoTS02N0l3WkQzVjVDSDFLa29OelNEYld6dg?oc=5",
+      "category": "variety",
+      "source": "뉴시스",
+      "published": "2026-12-25T01:32:29+00:00"
+    },
+    {
+      "title": "그룹 떠난 마크·에반, 그룹으로 돌아온 엑소·BTS…K팝 지각변동 [2026 가요결산]",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1sNVBCTVJXcHQ0UUZtbXNqTUItbG91cmwwR2Z6U082dTNtV2diSHc1SFNEM0JpMlRKZ3NROXFDYUN5clluYVlfRGFMTVZlc3NpVWlZaHpIYlBUSWlrOTFObGpKS0NqM21rbnhmSDFmemxKSkRGWktBVDEyV1Q?oc=5",
+      "category": "idol",
+      "source": "디지틀조선TV",
+      "published": "2026-12-25T01:01:00+00:00"
+    },
+    {
+      "title": "진정성이 빛나는 배우 박지현⋯\"받은 사랑 돌려드려야죠\" [인터뷰]",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BZGo4NHZzQzJ0ckg4SHlvYjV1SjBJdVB6UGhBOUNvczNZRGdqYjdEODlWSVBWWGNvZXE2S3J1bFF5NW8zT0tPeXZCREo5RHo2RWNxUA?oc=5",
+      "category": "actor",
+      "source": "이투데이",
+      "published": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "title": "god, 공연장 열기 그대로…다큐멘터리 영화 내년 1월 개봉",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9OQ0dDbTFhVlRYV29ZMjhBV245WXB0RTBqaC1xdC1lNzlsUTlwdWhnTEJrVmxQTEdvZElBUVZMQUt0Mm5TNVVHVkRoN0VQczlXRlpaVHhib3JkN0NhTWhLOWpvaGp3Y3lTUTVOM1RB?oc=5",
+      "category": "drama",
+      "source": "스포츠동아",
+      "published": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "title": "타블로, 예능 출연 얼마나 힘들었길래…“그냥 죽고 싶었어” 소속사 대표 앞에서 눈물 ('에픽하이')",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUU3OUo1Sl9sRlNTZEY3UVdncVlJbTJRNFROaE1TVUJGNC16ajE0RzZDVGc5eU4yejcwV2lpejZKbk40bk1ST19fbk4xNUVIMVctNXdwU1hqN0ZWX1ZiazEtdHMzWWVTSkhSa19OY2xmVDA1WVd2VDBYbXpzYnpleDVGRjhIRklyNC04YVNEQjZFOFnSAacBQVVfeXFMTU1DRVJkYVE3bG05eG5XaTd6TEg2NVdMYldQMkdYM0I4elZEZkJKVVlUT0t6clBSSV8xbXE0RmhLMGpyQ2RFeFhRazNod1BvN0t0dDgyMkxsc2Z0QzJWNDR6VXZPREhMVEFmMmVvWEJibUVmV0QtUG9JN0Z1LThhcWNYZ3hMUmFJZzVLWEkzSGVEa2xQM1lBWDVqa1VqZ1NsMmE0QVc3WnM?oc=5",
+      "category": "variety",
+      "source": "Chosunbiz",
+      "published": "2026-12-25T00:56:00+00:00"
+    },
+    {
+      "title": "크리스마스에 되찾은 이름…은하·신비·엄지, 다시 ‘비비지’로 뭉쳤다",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3bUE0dkRzRDd6TUtZYThTMXhyMUdPRWI2TFVET3N1SWdjdEpSdEdVSWVvdDUtQlpMY0l3LTROazdLQVRObktYa2ZfamhzY0NJc214d0c2VjE?oc=5",
+      "category": "issue",
+      "source": "매일경제",
+      "published": "2026-12-25T00:49:45+00:00"
+    },
+    {
+      "title": "허경환 예비신부 공개...러브스토리 최초 고백",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02cDBodEI5d0tqQmRiQlhRbS04YUpEMm1Ba21RRUtnWUtfcHhtNF9YdUx4bEVpWnNueXJraEUySXlicTd5a0o5UzYyQWZKWWdxMmN2Y3h3NVpZeE5xcWYyRElEekotT3ExVV9ndzlwTQ?oc=5",
+      "category": "issue",
+      "source": "내외일보",
+      "published": "2026-12-25T00:39:39+00:00"
+    },
+    {
+      "title": "팀 스토리, 흥행 10억 달러에도 눈에 띄길 원치 않는 영화감독",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPWTNwaVFYSGM4Umh3NFI1WWJPekp6Y2JVQTI4ZU5sUU8zNGRGVjVzVHFNVmFib0xvY3ozdkFDc0o3WXdCR09TdW9zc0thb2ktR2d5QVVrcjdGd1NyamxkdkZYNHhFbnpINXRUTDU0ZXZTQTg3SlRwLXdBMmV1M1F2MW40a3gtdUp4UXE1aWtYWWRFbzM4Q2JmNUZ3SWc2WnlIWl9GTEl1RWtGUDhnWHFwdWE3Q2F4VmR3eFUyV1dJdEZTMHZZX0hwUTZ4bENkdFRLenNlM2tFS1p0d0c1UDBkYWNGWndRanpxQ0xJd2ttZGxMa0Z6TmF5amFmUThxa1U4WjhadTFhakRIQ2p3YmdDdlBRUHBqa0t0QU1Xb04tX0s?oc=5",
+      "category": "drama",
+      "source": "Martin Cid Magazine",
+      "published": "2026-12-25T00:26:10+00:00"
+    },
+    {
+      "title": "'엔싸인 법적분쟁' NCH 측 \"전속계약 유효, 사실관계 밝힐 것\"(전문)",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52UXE3RklKNE1la1Y2OWNjZkt1RFBSSWo4MTdpU3o1eEx1X0d3cWRhLU5HY2s0SDEzV3cxdGlTOFM2QUtBdkRGYjI1U2NPbjQ?oc=5",
+      "category": "issue",
+      "source": "조이뉴스24",
+      "published": "2026-12-25T00:10:00+00:00"
+    },
+    {
+      "title": "god 콘서트 '아이코닉 박스' 실황 영화 개봉",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1WaEo1X3I0b29odlE4akN1cGd3Vmczd3d6clhlQ1gxbmpYLVl5R3YzbFUxbDNqcnI5NmpKQXJLeUNnZGJSUFNxbmswbzlKbXVCYUdteXdR?oc=5",
+      "category": "drama",
+      "source": "비즈엔터",
+      "published": "2026-12-25T00:02:48+00:00"
+    },
+    {
+      "title": "고우림, 드라마 '너의 그라운드' 캐스팅",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XaWdqVExzMUxra0xSUGxQaFFzNHBCRXVUTjBGREYyV2g0LWk0RzBIdkp1TDJPRU9iV2NBMlRjdFc3TnlSbi1VTU5RdUFIM2t4T3FEcHA1WUtQMjNEWWctM1ZkRXNGRjI0cEQ3QjV30gFwQVVfeXFMTTBNcUxuZzJWaXAyRVpybUYxeVJQbnRGazk5V3NuOU9HOEJLVEZOekNtY1lkM0Jwc1lTMEtfUWJvM2d3R0xsczBwX2N5bVJxbnY5Z1o3cVg3SnViLTFhRTdSNzF5aTE5eDhrOVRraHZmZA?oc=5",
+      "category": "drama",
+      "source": "내외뉴스통신",
+      "published": "2026-12-24T23:56:56+00:00"
+    },
+    {
+      "title": "유아, 첫 아시아 팬미팅 서울 2회 전석 매진",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Gb252WXVocGxTTndtUXF3ZFBxZ2R1NnhVbmZFY3pPSEc2VV8zRVlBMDYzSWhlUjl1QWhPVkd6b0ZBeHFzaVRORU1RdjBEbkItR0VrVU45dHd1Y2dhQ1M4MDR3TG1keDlSQnh6WW1xQ0Z1UQ?oc=5",
+      "category": "idol",
+      "source": "톱스타뉴스",
+      "published": "2026-12-24T23:50:41+00:00"
+    },
+    {
+      "title": "허경환, 비연예인 연인 첫 만남…결혼 결심한 러브스토리 공개 (‘미우새’)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwU01lWjVMYmtCQzNzU3k3UXV2Y1dOVEM5YTdqSHE2MU5hek9Nd09rSHpkYVdfYThxWVI0Z0YxRUFDMm1GTnVTMW9xczNCekJXaFhKMWltd2Y1eXZjV0w0UW9yTQ?oc=5",
+      "category": "actor",
+      "source": "MHN스포츠",
+      "published": "2026-12-24T23:44:59+00:00"
+    },
+    {
+      "title": "[Pocus 대중문화 해설] 해리포터 드라마 시즌1 8부작… 캐스팅·원작 복원·논쟁 총정리",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yd1YyemgtQ1VtSUJ2SndsUGx3MFp6VFE3Mzk0U0k3VlhsdVlrQVpkaVloY0JxTDNDaHk4RE9JelAxLS1ySTBTUWhn?oc=5",
+      "category": "drama",
+      "source": "뉴스N연합",
+      "published": "2026-12-24T23:43:54+00:00"
+    },
+    {
+      "title": "[공식] '괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVjkxRlZNeE4xMFJ2czlMTUFnU1FTRTMxNDJYS2o2M3BFbHZMMGNxR0ZPbDhuZVo4UFVZY2Q5MHpVeU1BVXJ2QTE3eGY3eUNvX3RjRFdMMUNGdl9EaUNrbFpBcm11aXNnWmpHMkFHMXpOWU0?oc=5",
+      "category": "issue",
+      "source": "스타뉴스",
+      "published": "2026-12-24T23:39:30+00:00"
+    },
+    {
+      "title": "[단독]가수 성리, 2027년 영화·방송·축제까지 ‘대형 스케줄’ 예고",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zcWl6aG5jN3VUZU1yYnh2dXR3NHktbVJBMXJLazdSS2lXZHdMYml1QVBESEVMTFBaYzY3UmY2ZmpFNFh6V3RYMmRuOGFEMWpzUEprdmx3Ukh3R250T0stOTFGZHc3V000dzJJ0gFvQVVfeXFMT2dXVURzRzIyeENob2VmWFQzOXMtcjNWYmRhaEJpVDBwTEEtS09XRW5mLTlrSkJSYV81dU9oZ2N1bXAzc1cwUGRxbnJ0MHFBbGVTNm5Wd0RZMjRtdXpqLVlhOG5jcHY1cHdxNm9xdUlV?oc=5",
+      "category": "drama",
+      "source": "더퍼블릭",
+      "published": "2026-12-24T23:39:10+00:00"
+    },
+    {
+      "title": "늙지 않는 콘텐츠 IP…크리스마스마다 돌아오는 흥행 강자들",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE95d0FZakxDYXZHbmlFVlJWcjVjZDE1cWtGUUpfOTg1NTZTSGNqbGFqRlBLbUtmd091ZlFXa0p3SFFXT2tQaTdZSWJjUzA2ZEtzamRRdld0d1E4bVNhMWlaS29uYkc?oc=5",
+      "category": "drama",
+      "source": "디지털데일리",
+      "published": "2026-12-24T23:38:44+00:00"
+    },
+    {
+      "title": "'음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tYm1DOThSeFBuVlFrb0R5V3hsbERDYzJXczFEcTM1Y2REMjBoNFdMTGNkMFZMU01oRjVXa2haS25Kc2x4MTNpRmc1NjY4YXQ1VFlveXdTczF6N280NGRFY2RDTXA5NTZ5SVlPWUFiQ1prczRR?oc=5",
+      "category": "idol",
+      "source": "스타뉴스",
+      "published": "2026-12-24T23:30:00+00:00"
+    },
+    {
+      "title": "`혼전임신` 허경환, ♥예비신부 정체→첫만남 `미우새`서 다 밝힌다",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pOS1icVdQaEVzNlhiN3FNdHJCZWJXbXd3V0NGY3lla1p1ZEpHRzB2enZTREZnemRWaGtpcEtWNnZkUTBpakhJekVUVDJFc2Q1Q3dJeWI5dnRtVFN6STljeA?oc=5",
+      "category": "issue",
+      "source": "마이데일리",
+      "published": "2026-12-24T23:24:35+00:00"
+    },
+    {
+      "title": "문경새재 오픈세트장, 영화 흥행에 방문객 33% 이상 증가",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NRU5qQWNrVkFmNnl0TmdZMGlqMVdnaVdIc205RDgwSW1GMkl3VUs5V3ZzUTFYY0RJR29jdmE4Y1d5QzhQdVRLNnBLaFJxdXlBbG9LaE05eWM?oc=5",
+      "category": "drama",
+      "source": "경북신문",
+      "published": "2026-12-24T23:12:36+00:00"
+    },
+    {
+      "title": "‘god ICONIC BOX : UNBOXING’ CGV 단독 개봉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rMFhGTkI2YnpDMjZYOHh3Y1Y3RlY4X21iVTNLYUtyMGVlMV8yanBUVEo4ZlVha1Q1MFhKRkxhcFFtNnExNC1TWjV6cUtjQlpTSW5sb2NCc2tkeVRMS2g4RThic1hjQQ?oc=5",
+      "category": "drama",
+      "source": "싱글리스트",
+      "published": "2026-12-24T23:06:58+00:00"
+    },
+    {
+      "title": "“웃기고 싶었어요”…류경수, 개성파 신병즈 사이 ‘잘 우려낸 육수’로 [인터뷰]",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IWVhaY3JBTkR0WDFkcXF6TVlsLWk0dlU2TFg5TGpIV0pDZVc5bGxlRGFBVlZYTUxuT1ZhQ1duSWhnUERIS1RZNXlKQzBVRzYyZ1NJ?oc=5",
+      "category": "actor",
+      "source": "매일경제",
+      "published": "2026-12-24T23:00:00+00:00"
+    },
+    {
       "title": "기대 컸기에 아쉬운 영화·보고나면 생각 달라지는 영화 [2026 영화있슈 어워즈③]",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmxTbHduTl9nTXg0NkZlcnpUUUVqYmFTWFN1VExpcEtvQkZrSmRtbWZPUUhyWUhMYUkwdHhxY3J6ajJzT1VyU2VJMzhzeEozSEdtX3BPdzNQbTl6bXRpMl9iQlk3N0trd1FV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmxTbHduTl9nTXg0NkZlcnpUUUVqYmFTWFN1VExpcEtvQkZrSmRtbWZPUUhyWUhMYUkwdHhxY3J6ajJzT1VyU2VJMzhzeEozSEdtX3BPdzNQbTl6bXRpMl9iQlk3N0trd1FV0gFwQVVfeXFMUHdMUkp5ZEZnN1F4aHEyR08xQ1BQaGhoQ0hmSS1EMGlGUHJab2Nwc1QzUm5scVBrOEZJVV9QMnJZSl9OTWxTVy1oYy1hVWhxM3MzeDU5MXh6LU1mWDhHaUJWVHltcXd0d1JodW5PMHhxWQ?oc=5",
       "category": "drama",
       "source": "머니투데이",
       "published": "2026-12-24T23:00:00+00:00"
@@ -23,11 +373,18 @@
       "published": "2026-12-24T22:40:00+00:00"
     },
     {
-      "title": "[Pocus 대중문화 해설] 해리포터 드라마 시즌1 8부작… 캐스팅·원작 복원·논쟁 총정리",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB6VEtIdEF3OTVjckRCaG01NjRGS1VndDhvQWhFR3E2RXJVYTJtaHl6c2dZTjRCcE1tYzlDRVRaQlc5NHFMMmZLQjRB?oc=5",
+      "title": "'나인 투 식스' 육성재, 박민영 지킬 결심→교통사고 충격 엔딩...시청률 하락 3.6% [종합]",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83cDExenZremRad0VyZGptWE0xUU80NUdESzJBZ0FyM2pTdlFTNnZlcjFmdm9rNmZ4czlhTnQyNXhESXBSVFRGNlBWOUNwNFBZWVlJaUh3NTN1UktDUXRsV25xby14UdIBakFVX3lxTFBmTG9Wa0VoR0lPWlZSQV94ZksyUzBwczUxdWdXU1ExUnJoOWpXZmNESzVNdDg2YkREaGx6Tlltb20zTW80SWVNVWVwMDdoLXVlRW5TU3RlWkh3MHA4aHh6TFdhS01UczhFdkE?oc=5",
       "category": "drama",
-      "source": "얼리어답터뉴스",
-      "published": "2026-12-24T22:26:19+00:00"
+      "source": "아이즈(ize)",
+      "published": "2026-12-24T22:34:11+00:00"
+    },
+    {
+      "title": "일본은 잡았다! 한국 축구도 가능할까…'오피셜' 공식발표 임박! 아르헨티나, '아시아 투어' 3경기 추진 → 日과 16년 만의 재대결 \"사실상 확정\"",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xNzFKODh2ejkyaTlRelVRS1RHX0pITDVOZlBfcWJaRGtFVlYwYTVMVTY0ZDJRaHBUREtCX1gtbTZYV0RtODRlRDlHS081MVBRdXZ1YlJDYzR1Tmg1UTNzemlSUExIQVlsYXlPSTlNcnU?oc=5",
+      "category": "issue",
+      "source": "SPOTV NEWS",
+      "published": "2026-12-24T22:12:00+00:00"
     },
     {
       "title": "god 공연 실황 영화 1월 개봉",
@@ -44,11 +401,18 @@
       "published": "2026-12-24T22:00:43+00:00"
     },
     {
-      "title": "소시 유리, 사촌동생 임신 발표날..'성희롱·명예훼손' 법적 대응 발표 [전문]",
+      "title": "소시 유리, 사촌동생 임신 발표날..법적 대응",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CLXlhT1RUVVNwQ1FLVmliMVZZMHVHanQwcEtWbG9ZX1YwT3pHN29LalRaOWoyYmxYRTRlSkg0N042SllJczBLX3Q2aG1CMGotTXdaRmZpMXpRc1dPNzUtUGdBdW5URlBua2ZJWlVXV2I1R2s?oc=5",
       "category": "issue",
       "source": "스타뉴스",
       "published": "2026-12-24T22:00:00+00:00"
+    },
+    {
+      "title": "[개봉영화] 소녀들의 우정 이야기, ‘지우러 가는 길’…토마스 만의 여정, ‘파더랜드’",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pMC0zWDNXc1RpMF9zdEljdGV0ZlR6ZXJaaWs4dEY4ZU5Eazg1ZG1jdENiSjdXYi1pQXVoYUtiQ0dlWmV3NUtXLTlZTVRRWGdrVXZVQWp0S2FrOGM?oc=5",
+      "category": "drama",
+      "source": "KBS 뉴스",
+      "published": "2026-12-24T21:59:00+00:00"
     },
     {
       "title": "'음원킹' 방탄소년단 정국, 스포티파이 K-팝 솔로 최다 스트리밍 기록 경신..개인 계정 2억 스트리밍 통산 15곡 달성",
@@ -84,6 +448,13 @@
       "category": "actor",
       "source": "https://www.frame-less.co.kr/",
       "published": "2026-12-24T19:11:33+00:00"
+    },
+    {
+      "title": "'핑계고' 대상받은 윤경호, '고딩형사' 신년 흥행 '초록불 예고'… 연초 무대인사 확정",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Mc1dGOVA2S0xPUzV6VzVsdXhDdGREQzRFVXA4VVdiNFZzajhQN0t1RlVqaU5sUDBLQVhkMklEYndmR1NtRDJKS0JVVDFWVmoyOGtMQ05veGJrUmhTcldxLWVpZGtLNVdNaWYwNmFMLUbSAXRBVV95cUxQYmwzcWxmY0dMQU54LTlZNzh0bzNKUmx5LTdra20xOFhGcllUTXlFN0dpcjFQb0dmdlhYWmhEOVE3TEdWM2s2dm9oRThtQVBGRzBEbVZZRkk4c2VYakFkY2FxdVA1UEZBOENCU2ljYWVhWkFFeA?oc=5",
+      "category": "drama",
+      "source": "스포츠한국",
+      "published": "2026-12-24T18:42:49+00:00"
     },
     {
       "title": "영화 개봉 기념 '카이지' 팝업 스토어, 1월 21일 나카노 브로드웨이에서 개최 - www.haveagood",
@@ -154,6 +525,13 @@
       "category": "issue",
       "source": "울산저널i",
       "published": "2026-12-24T15:00:51+00:00"
+    },
+    {
+      "title": "[NC포토] 나빌레라, 동화 속에서 걸어 나온 다섯 소녀",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81ZXJ6WDd2cDI4ZEpxTGhuOXFtakpDQjZnSnVZS0U0WEVpdFd0UTdrY0IwdU5uRDloYVVjSF9xWDR3eTZZWVFlaWRHclo5UHRwc2I5OUQ4ZGk0TGMwZDJlRlozTllEdw?oc=5",
+      "category": "idol",
+      "source": "뉴스컬처",
+      "published": "2026-12-24T14:58:43+00:00"
     },
     {
       "title": "‘사랑이 온다’ 박유나, 생일에 첫 연기상 품었다…데뷔 11년 만의 반전 선물",
@@ -241,7 +619,7 @@
     },
     {
       "title": "클라라, ‘2026 에이판 스타 어워즈’ 아이콘상 수상…아시아 무대 존재감 입증",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nd1VhYzNYUThBRm5zdlBGekNTUUF0VkpJR0NBWUdRdVU1WDNIM2pqS2tzbGtKeVhqcTk2ZUhaaVlOMW43OGRRV2V3RE1Wd3ctcklDRU9tQlNQQTB6RUd2RHNDMGVPdTN2bGN2Ykln0gFyQVVfeXFMTllyRENTTW5MM05HNml0a0liaWF3QXBGS0dUTWxTa1dnUkJuTWdTZnRjbktrdTBYSVRMSWVLTU45cW80clVNTWRrN1dWenFiSUVwS0oyYVZwN2RLUU16TTFPU0kxZXl0eEYzY1J5UlhjVUZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YM2x3X1l3ZDBKWnpiZlZHcHowbjBRSm9WMkNsN3RaQXhiN0RTdC16ZzFnTk9YT1pqc015bHlVUzgyZ281LXk2cXdiRUxqaFBWcTRkM2RaNnNIUEY3NjQzY25pVlNoS2h3clA5QjItMNIBckFVX3lxTE5ZckRDU01uTDNORzZpdGtJYmlhd0FwRktHVE1sU2tXZ1JCbk1nU2Z0Y25La3UwWElUTEllS01OOXFvNHJVTU1kazdXVnpxYklFcEtKMmFWcDdkS1FNek0xT1NJMWV5dHhGM2NSeVJYY1VGUQ?oc=5",
       "category": "actor",
       "source": "뉴스아이이에스",
       "published": "2026-12-24T12:43:23+00:00"
@@ -331,6 +709,13 @@
       "published": "2026-12-24T10:46:00+00:00"
     },
     {
+      "title": "‘성형 의혹’ 오나라, 시상식 직후 올린 영상 보니…비빔밥 먹방 “처묵처묵” [RE:스타]",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PZ3hLWlNBbTVJQ1lUb3B5dU5Bb2lXS2hCVVFYSDhNbzBEZEdIeHVlQUhwS2V6OTFnUXVwcDVaMm9lcE92QnhmUGNvRm45Z3J0LXRTRlJPNEdNVE9HQTM2VHE2VdIBaEFVX3lxTE1HSEQ5OWp0NFRxNGNzYkRlYm9KWmFMUy13SzBLSXhMSE1fenlsNk5QSkdPeTA2TkoyMGFtbkIwc0N4cUVveGxjWFJuNlpsWTVWSDF4bDhDRm9ZaHY0Uy1PU1FkamFDMENT?oc=5",
+      "category": "issue",
+      "source": "TV리포트",
+      "published": "2026-12-24T10:31:54+00:00"
+    },
+    {
       "title": "윤경호 전성기는 지금…본업도 예능도 다 터진 2026년 [1인N역]",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FM3JKMDhURlZ4UFFjNHo3OHowUEpoXzJsa0diYVEyYllsQTNJcGZzd1EyUTJsY2dHSnlycV96N0RUdEZkWVF0dlkyNWdMbDItc1lZRg?oc=5",
       "category": "variety",
@@ -364,6 +749,13 @@
       "category": "idol",
       "source": "스타뉴스",
       "published": "2026-12-24T10:17:38+00:00"
+    },
+    {
+      "title": "오나라 에이판 달라진 얼굴 시상식 후 화제 이유는",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Vemp4bHpnUVFiVktrUjdNbGRDa2pvOVZRTlNJSDZMMnlydnV4T0E2MmowSzlHaEZaT1d4SDEtcFdkQ0Y4NUJwUG5uSjM3WkdjSEtOT2Y2ekFwWlIwR1R6VE5ocnVhZw?oc=5",
+      "category": "issue",
+      "source": "판다랭크",
+      "published": "2026-12-24T10:03:52+00:00"
     },
     {
       "title": "아일린 앳킨스, 명작 드라마를 만들고도 출연은 마다한 배우",
@@ -408,6 +800,13 @@
       "published": "2026-12-24T09:08:05+00:00"
     },
     {
+      "title": "'흑백요리사'·'크라임씬' 다음은?…스튜디오슬램, 2027년 흥행 IP 확장 승부수",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1Hd0pjalB5NHNxeHRnOHhsVGo3SExaM0tuOEpnWUJfelA5LU9kVnMzTkowX3NBWms2am5MNm5kTGcwNW94VXhfd2VnSXVQeGFqZmwxVw?oc=5",
+      "category": "variety",
+      "source": "iMBC 연예",
+      "published": "2026-12-24T09:06:00+00:00"
+    },
+    {
       "title": "[인터뷰] 돌아갈 곳, 돌아갈 수 없는 곳 - 배우 잔드라 휠러",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qMUppOWNUZ0x0Sk5Dc3M3Q3NibVN6VHNFTW1aZFBqUFZKWEltSGdiR0JCbFhBTmNTeW9yeGZCcUdUMENJQ1Q3VW5nVW9BdkZGS0l4QmdB?oc=5",
       "category": "actor",
@@ -427,6 +826,13 @@
       "category": "drama",
       "source": "위키트리",
       "published": "2026-12-24T09:00:00+00:00"
+    },
+    {
+      "title": "진중권, 아이유 압박 누리꾼 겨냥 “인민재판 마인드”",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ockthNk9tYnItYlQzVUNodFdyQUttZm9GbFdKdzJwODVURmh5UlJCMGx4SG5BdlE3Ym1PdXJWNXl4S1hOTEVneV9DdXUydl91TjRyT1hmZ2ZEUVhGMW1KSzV4d0pUMGdvWHl4c3Nma9IBc0FVX3lxTE4tdERqaV9vcmc2SW50UExyX29yX285dDFuNjVWSDFSbGVSekMwY3A1SXlaU1RrTlVoRlpCMUE5MEtUYnNqM3NEVldCcE9hcmcyaHJFZ2w0U2NCSF9yU25DWl85TEpsekxMdUNoc1YxS0k1UTQ?oc=5",
+      "category": "actor",
+      "source": "시사저널",
+      "published": "2026-12-24T08:56:27+00:00"
     },
     {
       "title": "[화보] 김우석, 에스콰이어 2027년 주목 할 배우 선정…“두 번째 단추도 잘 끼우고파”",
@@ -455,6 +861,13 @@
       "category": "idol",
       "source": "bnt뉴스",
       "published": "2026-12-24T08:38:58+00:00"
+    },
+    {
+      "title": "[공식] 엔싸인 7인, 소속사 상대 전속계약 효력정지 가처분 신청",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUEZmY21YZ3lSbXVNN2NLN1R5aUNmV2FPSUZNTnhzbXI5WTJaYzFCbk5iTmpJb1ZjMkhDekhMWTAtYTZLNV9YbF9TQk9QTDBFS3VuWTQ2WEhEczQ?oc=5",
+      "category": "issue",
+      "source": "일간스포츠",
+      "published": "2026-12-24T08:37:00+00:00"
     },
     {
       "title": "美 타임 선정 K드라마 '100일의 거짓말', 국내와 온도차",
@@ -591,7 +1004,7 @@
     },
     {
       "title": "‘김부장’으로 23.1% 찍은 소지섭, 에이판 이어 SBS 연기대상 대상까지 정조준 [돌파구]",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sSmU2ODU4dE1HaEJENG9SVUI2UkZvSGxLSW9XNGVyUWdMMHpoYlBMQ2dxSTlMSEtCQlhDTlM5ZWpwb0hRcUIzRU9VbGlHeF95ZTZGMGVVS24?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE03ODZ1OWxnZ2c1WmE2VXNpRWk2ZXR4X1Y0SlBMazBTZGZSbG9SVnpwQmxkdmQ1RHktQ1dkLUxUN1JwUWJsdXc?oc=5",
       "category": "drama",
       "source": "매일경제",
       "published": "2026-12-24T07:07:36+00:00"
@@ -602,6 +1015,13 @@
       "category": "variety",
       "source": "스포츠조선",
       "published": "2026-12-24T07:05:20+00:00"
+    },
+    {
+      "title": "[인터뷰] 연기, 내가 힘 빼고 꾸는 꿈, 배우 문지훈",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRWZ2MEN1bkFsY2sxQXNtRURLTUItYmJMMXlfMmU1UU1BRkZXYk5EM0N6TUxuek9RMlhEU1ZIT29jUHdPcDJjNDVFWDdndFgzeUI5ZzVB?oc=5",
+      "category": "actor",
+      "source": "씨네21",
+      "published": "2026-12-24T07:05:00+00:00"
     },
     {
       "title": "영탁, 정규 3집 ‘GOGO’ 초동 37만 장 돌파…음악·예능·콘서트까지 눈부신 활약",
@@ -616,6 +1036,13 @@
       "category": "actor",
       "source": "전자신문",
       "published": "2026-12-24T06:59:09+00:00"
+    },
+    {
+      "title": "‘하늘이시여’ 배우 강지섭, JMS 탈교→심경 고백…”아직도 상처, 회복 중” (‘언더독’)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxVnI2ajJjYkR0ei1VdmZWTDBQejJUN3BfQ244Z3gxS3o3TVNXOFdrR0JoNHRCajZzNkk4YjdlbGdFWG94cGtVTzRDY2tKSGs2c3hrUURUOUJyZTk4MUdLb05IYw?oc=5",
+      "category": "issue",
+      "source": "MHN스포츠",
+      "published": "2026-12-24T06:52:05+00:00"
     },
     {
       "title": "IVE는 최고의 K팝 그룹 중 하나로 자리매김했습니다.",
@@ -717,7 +1144,7 @@
     },
     {
       "title": "씨네큐브·찬란, 파더랜드 개봉 첫날 독립·예술영화 1위",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNREN1NGdiX2ZLVDhXWVMzVThEVHI1Tlo2WkhXLUFEYXVmczJoQkhwSXhoQ0N5WEIwNlN5YnVheE9pMlNrUWlRNEpYWkY3eW1YN2c0d29mXzBYd2pPYXRrdlloT3oydjZYd3NhY9IBb0FVX3lxTFBoUDllOGpnOE5ORFdzSXBIMUdIdkREbkoyZnRNcW9aRU44d0VPdF9GZ2I1el9QUGZvWl9FcmwzengtUjlBZmpwV2RCTjJPVndGUFE3aF9xTVBVbndYYUZKR1ExR3FiTzdLcW95eU1Sdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qX0ZnYXR2NGcwVDFLX2VHUWFjUmZjSUl2T1JqM0VmVkFnMTZsQ0lJUVN3aVE1blJjVm1RelhkZzBMa2JSZVlZVThBbDlsWVdlMEpuTV9HbUNOTGdfTklfeEU1OEVkMUxndHow0gFvQVVfeXFMUGhQOWU4amc4Tk5EV3NJcEgxR0h2RERuSjJmdE1xb1pFTjh3RU90X0ZnYjV6X1BQZm9aX0VybDN6eC1SOUFmanBXZEJOMk9Wd0ZQUTdoX3FNUFVud1hhRkpHUTFHcWJPN0txb3l5TVJ3?oc=5",
       "category": "drama",
       "source": "한스경제",
       "published": "2026-12-24T06:11:30+00:00"
@@ -850,7 +1277,7 @@
     },
     {
       "title": "해리포터, 영화 개봉 25년 만에 드라마로…성탄절 공개",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NaU1aSVdJaC0wblFWMVF4THZqOXJBOE8wc1JwNGhqcktIcWxIa2ZHQWE5UHd2TmV0WHFaaFpPVXVkNE5BTWpVckpqWVJ3TjFfdklpS1k2VFlNZVYzb0E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42MHY0empUb2Yzakl4azZMSG4xc2c1N3c0bDRHSUVlN0ZaRGY0S2lxSUpiUGpOUzE2aFhBeC1fMHdIYVNPckoxejVYSHFWWjJDVlVwQVhzTkttZEk?oc=5",
       "category": "drama",
       "source": "뉴스투데이",
       "published": "2026-12-24T05:02:00+00:00"
@@ -858,7 +1285,7 @@
     {
       "title": "강지섭, JMS 신도 논란에 배우 은퇴 고민..\"아직 상처 아물지 않아\"[언더독]",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE12U2R1d21UX05aeHhTajBFZ2l4cmVJbDJWZU1oaE12dmFYMkNXQkxrUzliMkJwQjR5TWNzaTZXSWZNTFRBWDFrNFZOQ2FoNS1nWk9hZEFSdnNmeWNaR2JuZjVadDVpbnZOTUdvbU50M3djY1k?oc=5",
-      "category": "issue",
+      "category": "variety",
       "source": "스타뉴스",
       "published": "2026-12-24T05:00:14+00:00"
     },
@@ -882,6 +1309,27 @@
       "category": "actor",
       "source": "마이데일리",
       "published": "2026-12-24T04:47:57+00:00"
+    },
+    {
+      "title": "김재중이 공들여 만든 아이돌인데…＇소음 민폐＇ 이어 ＇사생활 논란＇ 터졌다",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UVGJZcWtVaFVnWmFIWmlYdnZpNnJzckpVYkE5T2FSdkN6b01oWE9xbnV4UzV5UTNEMVVwMjZFaGw5ZVBsV3BjeEtSOXU1RTVyZlBQWkdHMGFMU3cxMlRmSjBfQjdDcWVhbjAxd2lWckVQcVlLSVRn?oc=5",
+      "category": "issue",
+      "source": "한국경제TV",
+      "published": "2026-12-24T04:38:00+00:00"
+    },
+    {
+      "title": "'가능한 사랑' 조유리 “실패의 경험이 나만의 무기” [화보]",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96Sm5LRjBCbm5qMVJlMXkwNlZrTFloZ0lQaFdzdGtIZjdfSDdRU2ZVZHVxZ0dnLUFWeVVRc0dKejFDNktRVlc4Q0Y4TXl1akZWQ3BudkY5ZkVrdjFpY054Nm95NDR4dw?oc=5",
+      "category": "actor",
+      "source": "싱글리스트",
+      "published": "2026-12-24T04:32:28+00:00"
+    },
+    {
+      "title": "'미망교실' 서은영 감독X권용근X배준형, 그리고 김정현… 개봉전야 시네마톡에서 전한 비하인드",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yd0N2ZDhqZXFpNnNrR3Q3TC1od1dHUDFpbFZVQUJBSExrd0JBcFVJejZvUG9LcXlZUXVMZGtlUE1yMnpVS2kxb096ekFQZUVURU44OGRYTldTOXM?oc=5",
+      "category": "actor",
+      "source": "씨네플레이",
+      "published": "2026-12-24T04:32:00+00:00"
     },
     {
       "title": "‘오디션 없이 주연 꿰찼다’…유명 女배우, 시청률 ‘역대 최저’ 위기에 캐스팅 논란→“매력이 없다” 혹평 폭주 [MHN:글로벌]",
@@ -933,6 +1381,27 @@
       "published": "2026-12-24T03:41:56+00:00"
     },
     {
+      "title": "유아, 첫 아시아 단독 팬미팅 투어 ‘FROM YOOA, TO YOOA’ 개최… 주최 링컴즈·유니온픽처스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zOU1SeFRZZm1nN1lBck9LcVdLTEZ3SktWd2R2QzIxNC1pd2kxTVRBUTQtSWtnMkM5OXdTb1FvMnF0ZnVtX2h0SkRPbkQ4ZUVkZU8teVdqbDFxejBLT2NLYVdQVWRxbXhCN1RNMHZR?oc=5",
+      "category": "idol",
+      "source": "스타인뉴스",
+      "published": "2026-12-24T03:41:00+00:00"
+    },
+    {
+      "title": "'43세' 성훈, 먹방 예능 '비매너 논란'→복귀…'고깃집서 전한 근황 \"연말인데\" [MHN:피드]",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3ZHZnRktWaExzVG5zZU9KSExreVo1aERfNmh5UHNPZWR2X01HNWZkMDhFNFVKbTliNE5xRXZLRHNPRkNPazV3eW5oMnBNTEdtWGk4?oc=5",
+      "category": "variety",
+      "source": "네이트",
+      "published": "2026-12-24T03:33:00+00:00"
+    },
+    {
+      "title": "박성웅, ‘고딩형사’ 특별출연…드라마·예능 이어 새해 스크린도 접수",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44NW14WWlUbEVlbS0ybTFpc19GOGlqclJSVEp4LWREMDFpYU9IU0tDTTl2MFo3NjhWbG9UeEZUTmMtZnM3ZGd1bDB5ZnZVNndzaXNyTER6UnI3YjFsM3fSAWNBVV95cUxPX2JLaTRELVN3VmRTVDJGQmNZa085enBOY1UxbXFiNG9IYmQwc29XcWpCU2l0c2d3c2NaTU5QblZieGp3dHU0eXlKNHhVNzhNYndBaDIxVzZ3eEpETkgxRzY0SHc?oc=5",
+      "category": "variety",
+      "source": "스포츠경향",
+      "published": "2026-12-24T03:28:00+00:00"
+    },
+    {
       "title": "2026년 최고의 한국 영화",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oVkZSTllycl9XMFRSR3dfaDlkcEVwTEtjaFpmNmJFT19QLWp6anFsT3RHM1psWEEwYXhPYnhWMnJyNDNoU3l6ZzdDb1N6ci1SQ0N6RVZZdldUM0tCbzI2LU9zcw?oc=5",
       "category": "drama",
@@ -982,6 +1451,13 @@
       "published": "2026-12-24T03:10:03+00:00"
     },
     {
+      "title": "`비매너 논란` 성훈, 고깃집서 전한 근황…\"연말인데 다이어트 하는 사람 없죠?\"",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBTERvaGc5ZU1NSS03d2d1QWduRXR3elM2aS1RQ0ZmYzhQZnNEUmVxVzBLRlByUlpEREhzWFA1RGtSd25GS2xTUHhBYnRVc01Md2xnRktTaU1mSEYyaEV1ZA?oc=5",
+      "category": "issue",
+      "source": "마이데일리",
+      "published": "2026-12-24T03:07:00+00:00"
+    },
+    {
       "title": "유아 데뷔 첫 아시아 팬미팅 투어, 서울부터 도쿄까지 가네요",
       "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9BUk1UOWlGQ05jWEJpc09Saml4Uk5XUV9CMlV0T01ZaGE4d2JMaHdiYUZncTNCMHROb0Rr?oc=5",
       "category": "idol",
@@ -1006,7 +1482,7 @@
       "title": "귀여움 넘어 중독성까지, 아일릿 코어의 무한 변신",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9abS0tekJkZEZ5Y2JGaXAtNF8tc1dJVzJQU2tlOHAxbEhuc3FVVTNIRmdFVUxGVWNXLVBpWHN5RE5jdHlsRjBZbGNiWTRtU2ZraW9NU1FLZWhjeWgweGgzZmFkeGJuZ0dYd0E?oc=5",
       "category": "issue",
-      "source": "www.newsq.co.kr",
+      "source": "스포츠Q",
       "published": "2026-12-24T02:56:53+00:00"
     },
     {
@@ -1080,6 +1556,20 @@
       "published": "2026-12-24T02:30:35+00:00"
     },
     {
+      "title": "'국민 첫사랑' 수지, 17년 차에 또 사고 쳤다…'유퀴즈' 시청률 1위 기염→아이유 출연 예고 [종합]",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1S1pXUWtjSVdBei1paUpXQWJKbDNoWTVoOEJSX3lxdXA2bnpEbm9jbHdtc3pnZzg4QTI4SEdOODhNajBVc0NUbDRzeEZNS0M5QlJDai1LOW51bG8?oc=5",
+      "category": "actor",
+      "source": "텐아시아",
+      "published": "2026-12-24T02:29:00+00:00"
+    },
+    {
+      "title": "\"엄마가 말한 대로 살아볼게\" 손나은, 수상 소감 중 끝내 울컥",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DNnpKbWx3b0x5a3c0a2NvWlNNX2ZFNW55VFRyS1I5dXRULThFM3JSczFEdDA1OHp3NTJJTzNES1dNS3hTZzVHQno3LXcxbnFEUWMyOWhlODNSVXAzM3pNNmJNak1YaEpodUdGMFFuck9PdVE?oc=5",
+      "category": "actor",
+      "source": "스타뉴스",
+      "published": "2026-12-24T02:25:12+00:00"
+    },
+    {
       "title": "[TOP이슈] 태리 취소ㆍ윤후 정식 게스트",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MNUlRSDc0ZDF3T3hPLXJfMHhOOUg3NE80ZHpqWEQtYjFfVi00aTdCdWkxREdJbWdoUUEzOGpPLU9ESllZVE9wc2lkRXNzVEV3Y0NnNzBhZWlPd04zLW45MlJPdG1hSXhrRjVLakFlT2JFdw?oc=5",
       "category": "variety",
@@ -1092,6 +1582,13 @@
       "category": "idol",
       "source": "뉴스탭",
       "published": "2026-12-24T02:18:08+00:00"
+    },
+    {
+      "title": "김준호에겐 나가라더니…'혼전임신+결혼' 허경환, 4년 만에 상황 뒤바뀌었다 [Oh!쎈 이슈]",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVQxZ2MwNlRfNFRPcnpld1NJZzJDSjRBX2lwMUxMVFZpbGJFNVJPMmtmVlhwaFUtaHNaY0VQTk9oNmtKeFRtQlRkbmVXdTQwRzFzd011SVU1aUx4MmFVVkIwWHNDeFpYT3JxUVBxMUFFaE5ZMW8zUDFUZFZNblNUMGEtWGVHZUp5SjVUNmRBNA?oc=5",
+      "category": "variety",
+      "source": "조선일보",
+      "published": "2026-12-24T02:17:00+00:00"
     },
     {
       "title": "“악플 상시 모니터링 중”…혜리, 외모 지적→태도 논란 ‘억까’에 칼 빼 들었다 [공식]",
@@ -1190,538 +1687,6 @@
       "category": "actor",
       "source": "네이트",
       "published": "2026-12-24T01:24:00+00:00"
-    },
-    {
-      "title": "콘서트 가려 아버지 훈장 판 재일코리안 소녀…'트로피'의 특별한 성장기",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdm9CQ2tUbDhQZDJNU0RmMzlXSnZNcDdnU2FNVmxNTC1LWHgzTWhiWXpOSU10cHR2eE5yeXNnUE5ndFNVcndqZHV2R2g3ai1HTmF2NDY0SzVuZ2R3N2haX0xJTTBkM1ZWTV9SUzhaWk5pMHF5ZkJqMmxGZWhzQ1NPZlB0YzV1dHNtYnZpU0tjVDhDb2xVYy1GTGYzbjNJdTEwYnZ6N3VRX0RieUNCZ01sRkNpNWdDZnFyQWoxS2hIWGNaMDlyVkszd0lRY1Q4YmROek81a0hfMHJ5VmV3US16WFhxQjBlVjRmS29ldnlDQXFCZDFxekhxUlpYYmZVcVhheElQb2YzQk1nRVUxZ2MwNVAwaXhEODZy?oc=5",
-      "category": "idol",
-      "source": "데일리안",
-      "published": "2026-12-24T01:19:00+00:00"
-    },
-    {
-      "title": "구구단 이후 10년 만…젤리피쉬 새 걸그룹 앤무아, 내년 1월 데뷔",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZlhpSTh4dWRRZTJfWVBHaTNJYk5yeGx2SVR3cmRrU1RDSDlmVzViZmZlNlFRN1hXUFRmdkdETnJaMS1CYlBwd1pqU2xHc0MtMWEwMDdCXzJMbUlLblFwajZwY2dpTUJoX3F3cVZpZWdwSWlhUThTRHFEQ3JHV2U2Nnl4RkZUVWZvSjVHVGxMTkNiWjRzR0xuN185UmI2b0dsMExTVWVOQjFXSGljdjlSMVk0NVNHWUxIM0lPWmV6dk5ZR0xRcUFMYlNvSlpWbVBjMm1ZQ2NPYlhGMm5lYlBUdXdEZHZGVVVtVTZfc2RaSExZV240djBZU2k2M0cydUJUeVBv?oc=5",
-      "category": "idol",
-      "source": "데일리안",
-      "published": "2026-12-24T01:18:00+00:00"
-    },
-    {
-      "title": "‘흑백요리사’·‘크라임씬’ 새 시즌…스튜디오슬램, 흥행 기세 잇는다",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPX2NydGoyUGdBbWd4SnlKS2Jqb0dFQkZPM21JWUNhYzNycHlxRGZBaFgyVU9ieUp0SFdRTm5ueXNzWDhxQlJDTVN5aHA0NExFSmdnZVA0b2hodUZzS1h5VkhQTldrVkJSVWpGRXhMaExaVUR6RUlHa2FGWVRZbkJFa1dLOUwzWTlCdGM1RFVGYmhWQ1lMbzNoLVZpRl9Qa0dTdTh4QnlYajRQZlVJRlV2UFpJM0FsUkdRa1NtbmdOelptOFByOUpaZ3BEeEtKNWh2ZWVHVTNDczlJcTd2U3FFcHdZRkY5SHZuQTRtTzVPdXREYkJLaFo1bzdhaS0xeUtEb2htbVd6OTN4OVhsUDlKcmlFdlVnLWFRUXc5LVllX2dUalh1aVJQNkhYU01OT1p3OXRsVXJiWDc?oc=5",
-      "category": "variety",
-      "source": "데일리안",
-      "published": "2026-12-24T01:16:00+00:00"
-    },
-    {
-      "title": "AIA생명, 축구부터 K-팝·마라톤까지… 8천여명과 실천한 ‘나눔’",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE93WUI2S1VJdmFfRzlPMy1WZ0thMlB3RlZrajFqRkJib1MzQ01PMkxsMTJmeEd3aExVQkxxa1djclZCeFNNR25ObTZSbUVKOFZ2dF9pcWhIczhmY01CenFISDdJQmdjQzZJdG9N0gFvQVVfeXFMTTJ5bWplS0xlenJjUEhyUEx2dlhXYnlsLUNMNHhIdmt6U1B0ZmNfYjkzWDh2SmV6ZTdnaU91WXljN2ItcERMLWQ1djFncVN6WFd4VUlzV2tIdi16d1B2QU42cktMeTJlOGl1TGhOOUs4?oc=5",
-      "category": "idol",
-      "source": "한국보험신문",
-      "published": "2026-12-24T01:11:18+00:00"
-    },
-    {
-      "title": "박신혜·김건우, SBS '지옥에서 온 판사2' 주연 확정…2027년 방영",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SZzRIbmU1U29HQlhiZ0dXZE9JemRoZmdlQTN4Q3BuMlJDZDhNYmFmUmtGbE9LeUVnZGNtNGFncWM1a0tYT3ZzOWZWRWprQ2ZLUU5GWFpZSHVBcndYUzBwTlQ1MXNxQms?oc=5",
-      "category": "actor",
-      "source": "제민일보",
-      "published": "2026-12-24T01:09:21+00:00"
-    },
-    {
-      "title": "성리, 데뷔 14년 만에 꽃핀 전성기",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSZ2lXUXZjbk9kNHAtdVU1SGY4RHFFekFmXzhuZWtweXpjV0FKbmxHWE4wRHg2aG9kNGVQTW9iTmJWdDM0MU9ISjctak16X0dsSFFrR0x1WGF6QU1XSnFGUkxWYUU?oc=5",
-      "category": "idol",
-      "source": "bnt뉴스",
-      "published": "2026-12-24T01:08:40+00:00"
-    },
-    {
-      "title": "AIA생명, 올해 8000여명 참여 사회공헌…기부금 6억3000만원 조성",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xdF9KMUxVSjhab0hhd2hFR19lUUYzWlBJX0w0RkFWYXZ5cnNWVmhEdVRUbjhGdUQybGVONV8tNW82a0VGTVRPMkE1a3BjaGZWNzdWNkFEcng2WE5tVnRWWtIBeEFVX3lxTE9Fd19nckM0STZmb3l2NlU0Z2xabzVHZ045UnRudTFtdjM4aGhpbGdmdXNENVFhclRPUktMcWVzN1ZkQUgzQUR3LTN3eVp1WHBwNXZHaUZzYkpCRHZ5d1NQR3pERTBORF9YT0VFNDRfLVJxb0FDS2xfZA?oc=5",
-      "category": "idol",
-      "source": "뉴시스",
-      "published": "2026-12-24T01:07:47+00:00"
-    },
-    {
-      "title": "아일릿, 데뷔 전 ‘편스토랑’ 출연 소문 언급",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfcGpZdy0wa3RrcHNuU18xYy0xcFAwbGxydGxmNGJmRU9OanZjSWVHTWFsNmcyLVFKTUcwNHpOQ3FoWmY2M0MwcW5ZSGltamJ0dHJvcHhQUTBFQUFMZkhFNENPS2dLdDFpNFdENjF4SU1xZw?oc=5",
-      "category": "variety",
-      "source": "톱스타뉴스",
-      "published": "2026-12-24T01:04:37+00:00"
-    },
-    {
-      "title": "시청률 23.1% 찍더니…대상까지 휩쓸며 '5관왕' 오른 한국 드라마",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3QklWYS1QVVE0Tzk2TFJpbEF6dm5rRkNEM1VqSXRXcUljTTlJaWlSRjBOLVZya1hJOXI3WDlhRi1lNnUtTkpFNEI4YU03WmxLSGpWdlVR?oc=5",
-      "category": "drama",
-      "source": "위키트리",
-      "published": "2026-12-24T01:04:00+00:00"
-    },
-    {
-      "title": "축구·정원·K팝·마라톤으로 나눔…AIA생명 기부 캠페인에 8000명 참여",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuR3lqUUNGejVqdmlwaHprRzNubDBxNlBoLTE5SHZrbGpBSXMwTE1lX3E2b21md1F3YUcwUDV3dTNBV0sxUlFOaE1QVVYxT2YxQWpPMmNMQQ?oc=5",
-      "category": "idol",
-      "source": "세계비즈",
-      "published": "2026-12-24T01:00:00+00:00"
-    },
-    {
-      "title": "정종민의 CGV, 독립·예술영화 320여편 개봉…1인 관람객 80% 넘어",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrVVVMMXo4bE5jNGR1N2tncUd0UjE4bklXenphOE5jYzhaeTQ1V1BVWHRCU19DcmxmQjNfLU9ndE1IZUhrZEFrU3NubGE3UVRuRWw3YnZ6NjVTc2RlQ1MyOHpOellaQ2M0?oc=5",
-      "category": "drama",
-      "source": "팍스경제TV",
-      "published": "2026-12-24T00:55:17+00:00"
-    },
-    {
-      "title": "tvN ‘기프트’ 자체 최고 시청률 7.4%",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GcURodmt6U0llLVNYRS1kejVEaHJzcktyMEdRZlhmMU84dFZIcVgzT3dYRmxxUEI3WDBfaUNRSDJrMnVtRmdrempnZE1JQmVrMGR1OWotanRSOXExN2RGS0g0MXM0ZGEwRWJYUDRWanpxZw?oc=5",
-      "category": "drama",
-      "source": "톱스타뉴스",
-      "published": "2026-12-24T00:54:38+00:00"
-    },
-    {
-      "title": "성리, 아이돌→트로트 유명 전설로..14년 내공 안고 새 출발",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9aY1JCQ2lOOVEwSk91YUR2VUxIS3h6YkdwV1JGZFJoR2xIdGYtd0NQN3R5ak5HTW1RcGxlM1lpUkh3WVhmN3RGYVlGSDduaGtUejBENVFSNEJrMHFVb0Z0Q0lQbGVQOVlYdmdDdlVWQkc1LUk?oc=5",
-      "category": "idol",
-      "source": "스타뉴스",
-      "published": "2026-12-24T00:49:59+00:00"
-    },
-    {
-      "title": "청년취업사관학교, ‘새싹 동문인의 날’ 개최…청년 디지털 인재 교류 확대",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53Z2pvWjBRNTBhVFRrTGpEUHBNcjhoaW9NWDRkTnNTb1hUbEJsTzBVak9OQXFHQTNEWk0yelBFZmN5TVV1cjJuR0dTM0NiSXhVUWsydVpKaW5Hc3IwOGNPZndWbTVIbDAzQjRHYklpRWV0WjA?oc=5",
-      "category": "idol",
-      "source": "마켓인",
-      "published": "2026-12-24T00:44:49+00:00"
-    },
-    {
-      "title": "송혜교·공유 12월 넷플릭스 흥행 인연, '더 글로리'·'오겜'·'천강'",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55ZXVYdnVBbVIwWTBLUy1EMVAzSFRXMHRwRVQyTmtvRjF0OE9FeFVyS25mWlhwNjFlNEJScnlHTjVwbTRZTVF2Zl9zekdfY1BKSGRCWVRRWjVkWldOYmtqTzNTT25OcVVsLXc?oc=5",
-      "category": "drama",
-      "source": "www.newsq.co.kr",
-      "published": "2026-12-24T00:43:38+00:00"
-    },
-    {
-      "title": "[단독]성리, KBS 연예대상 출격 앞두고 ‘불후의 명곡’ 62만 뷰 돌파",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjc0JieFhWS0p0eWFxb0FXVURtdWF3SElUODZRd2h5T2JaUkRoYkQ5aU1xQkJ5d2Z1c0tTWDlER0J4VTRSZ3ZIZW1lNU5SR2dUc0pvRFpIWUQ3X3NPV3A3YVN6WS02eFRsUnFF0gFvQVVfeXFMTVFMVkhGR3lzUjVwN0k4Nmx1UmFzRFdXbExqN2ZNWkNTY3FiY0pQaWo2Yzhta3R3X1VIOXV5Mi10NWFuUWZmRHNfd1dzTHhGZTVzaXhwM2VkNVlwXzJKMkVmNnFrR1k5dzc0UEVWeTZR?oc=5",
-      "category": "issue",
-      "source": "더퍼블릭",
-      "published": "2026-12-24T00:42:48+00:00"
-    },
-    {
-      "title": "성리, ‘무명전설’ 우승부터 음방 1위까지…데뷔 14년 만에 맞은 전성기",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GY1RLcEV4WkJWNFFqRWdwM2JIQVhLM3pVa1UyeUU5SGdqZnpHZzYwZHJhbHhKWTdHUnlTMXFwWGRVM19TVUlmM3ZodERybENIOGNOTGFPZEZtd3JRX3d5b1Y4dVpjdw?oc=5",
-      "category": "idol",
-      "source": "싱글리스트",
-      "published": "2026-12-24T00:42:05+00:00"
-    },
-    {
-      "title": "인티큐브, AI 팬 소통에 굿즈·팬미팅 결합…\"IP 수익모델 다변화\"",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQ3h2aV9sQnlLUWZGUUx0UC1LWjJfeGQyckEtaWJ4TXUtekxWTHFjQVJqZS1XWnozMUFBYVZhUjkzTlBtZnl0ZTBGRTNxWURLUENsdnVadnRCdw?oc=5",
-      "category": "idol",
-      "source": "파이낸셜뉴스",
-      "published": "2026-12-24T00:38:40+00:00"
-    },
-    {
-      "title": "고현정 시사회 참석 “영화 ‘신병’ 시사회! 민호 파이팅”",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mdGJ5OHE5Tm9ja2FCMzhiUkw0QUloWElSb0V1MnpQUG53Y0xyeE05RVdDSHVHc3FJYng2YUx0bFc2ZUFiWHJhMUs0Zw?oc=5",
-      "category": "drama",
-      "source": "재경일보",
-      "published": "2026-12-24T00:34:41+00:00"
-    },
-    {
-      "title": "'남편 버닝썬 논란' 박한별, 전문가 찾아 상담까지 \"정신 온전치 못하더라\"",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0yQ19jZy1LWjkzYVhTWDVwZjRyWHZRQmxZYTlvUTFfRE55VFEtRWhoYnRTa09XSmRkYURDMTdRYWlZb3dvV2h0anNITWl3SWp0V25ST25DQ1JoVUhaNjNxZm5jTFhLb2d3aDRveGVocU9NVmJhRmJxcNIBeEFVX3lxTE0yQ19jZy1LWjkzYVhTWDVwZjRyWHZRQmxZYTlvUTFfRE55VFEtRWhoYnRTa09XSmRkYURDMTdRYWlZb3dvV2h0anNITWl3SWp0V25ST25DQ1JoVUhaNjNxZm5jTFhLb2d3aDRveGVocU9NVmJhRmJxcA?oc=5",
-      "category": "issue",
-      "source": "뉴시스",
-      "published": "2026-12-24T00:30:11+00:00"
-    },
-    {
-      "title": "크러쉬, 아이유와 입맞춘 후 인기몰이..연말 콘서트 하루 남았다",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yc1JyZXdqOWVWUDh1VWVfMy11TnBLcEdUX25feWwzUTNSWlYzUDlzZGtFTzlwYVIzaTh3OVJyRlNjaFhVd3E4YUVRTV9jdE8wLXl3V19jYkxkM3prdkQ1RE5xcDJIQdIBakFVX3lxTE95MVdYN1hiLU1EdDhtdDRkXzBNUnQ2VDk1VV9NQ0xyNkdpWUxBcUJ3bjNDRzN2WHhaWjFOcHA3X1ZDekpLZXl2cUdjRWRfMjY0RlhZc1dVY2RxSzZFZTdjZUdPbnlQTFJvcnc?oc=5",
-      "category": "idol",
-      "source": "아이즈(ize)",
-      "published": "2026-12-24T00:29:15+00:00"
-    },
-    {
-      "title": "박시우, 연말 시상식 2관왕…2026년 빛낸 대세 신예",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xQWYyV3JRM2M5S1pYeWUzeVRnQXhlaVFwVElJSTA2aTlGS0hEUGR4TXU2cU83LUVvWHpGX0FwR1Z0Y1JRLWFGTGlLWmJsTkpsTVpNNdIBWEFVX3lxTE1qMU43bDRDNU9Wa3hLN1NpdEVVRGhjcGZOQ1FSd0UxUmJmTGpVQnlRNDZReXdrMWpnVE91WWJoM24wNnN2WXNna3NtMEFRSWFWZE9nVmlxcDM?oc=5",
-      "category": "issue",
-      "source": "미디어펜",
-      "published": "2026-12-24T00:21:18+00:00"
-    },
-    {
-      "title": "AIA생명, ‘Give Together’ 캠페인으로 6억 3천여만 원 기부… 8천여 명 참여",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3ZG9BMVFDRzRXeUxYVkpTQVNaM3V5NXIwOUkxQTZiTHNXSXRyLXpYVF9lRUZSeGF5dFoxT0NaMUprbGU1aC1VSzRxLVM3M2ticmwwTVJGSFFtcmlxUF9Lc3JLTVpFaUUyei1hc3N5Zw?oc=5",
-      "category": "idol",
-      "source": "보험저널",
-      "published": "2026-12-24T00:19:30+00:00"
-    },
-    {
-      "title": "확신의 대세..코르티스, 데뷔 1년 4개월만 해외 평단 접수",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HdzhuMmt0cy13dzlmTEJzQVNMY3Z0dGNoVUpoQ2gxUUlyaFpYRldvbzFmOTRtMHo2NVAxTzRJMGhUYUdCSkVidWpJNzZVT0Uwc094OGdjcXQ0OGFHNkZ1UGV5dTJtZ9IBakFVX3lxTE9qYlZxZDZnYWJXMjBydDZEZ09LMWFpTEZIcDhMRVE1ZHNlUTZad0hReVJaZ2RTNDI0ekNhWjU5dGx0NzlsLUZQWkI1eXlIY2p0Z0U0c1ZWVHdoRTVzSHJiVlNPYjVTRjNQUlE?oc=5",
-      "category": "idol",
-      "source": "아이즈(ize)",
-      "published": "2026-12-24T00:18:41+00:00"
-    },
-    {
-      "title": "아이브(IVE), 해외 아티스트 최단기간 도쿄 MUFG 스타디움(국립경기장) 단독 콘서트 [공식]",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4TllwQ0JkanZnakpGNzgxZzhKRjB2SFgtZEg2TnpoWGlEdWRoOXpVeDUzdjhjQ3lRWkRwaUxkb3pCWUk4RUREdnZNaUNGakpGdE1RbTNwYVUzWkU3WmtoM20wNmd5YVQyTUNKS0tiZzNKQzdO?oc=5",
-      "category": "idol",
-      "source": "스타뉴스",
-      "published": "2026-12-24T00:18:08+00:00"
-    },
-    {
-      "title": "'흑백3'… SLL, 2027년 대형 예능 라인업 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vVTlSUDZ4NXI4RFJUanQzdEZOOVNtdTFacHg2d1Jaa0hGdS1McDdBcmhmQ0tUaFUtUThTbGc1Nk9JMXYwdWlodjI3azRtTnM3Vmw4QVVkV0xENnlMWXpfRzAtaXo?oc=5",
-      "category": "variety",
-      "source": "bnt뉴스",
-      "published": "2026-12-24T00:13:58+00:00"
-    },
-    {
-      "title": "‘조춘청랑’ 플로라 손천, 드라마 흥행에 광고계도 주목…패션 브랜드 잇단 러브콜",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04UXJySXpxQ1U4RjU3dUxzM0dlTzVLdEVPZmpiSmhDYk9fcklNeDRQbmR4QjBmVUdhTWtNczZSd3ZVR25fQ2gtb1k4cWJrNHNweV9MdWNvekNMZWwwRjdlTENTbXBja1VhLV9uZjZrbWLSAXRBVV95cUxQdll0MG9DaThlckxaUkMtQUpYeGFxV2NzQ0VCalBFdVk5TGhhcUF1ZlhFTk5TQ1hOMk52R2RWQnlRMjdmWmIzaFRYMm12NjUzZkxGTVdxNGJmOU81UTEwZk40Xy05NVpfTXZXMFE2S0dXbThsMA?oc=5",
-      "category": "drama",
-      "source": "뉴스워커",
-      "published": "2026-12-24T00:11:25+00:00"
-    },
-    {
-      "title": "AIA생명, 축구·마라톤 등으로 6.3억 기부금 조성…8000여명 동참",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdkgtMGp2MmZmR01qYm9VM0xXZEtiUk9RX3VHX3BQMy1FWmVrajNWZDF5Wk15MmRtTGhMb3F1ZEtnRGJic3hkUkV2X01JLWlQRDdjNE9CaWRVWHQ3ZU91S2tTYVowU2FublI0YWNING50MExUX3NSUERIbnJUOWNoSw?oc=5",
-      "category": "idol",
-      "source": "이데일리",
-      "published": "2026-12-24T00:07:01+00:00"
-    },
-    {
-      "title": "AIA생명, ‘함께 기부해요’ 캠페인으로 6억3000여만원 조성",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2WEg1ODRTQUxaQ2JEc3BRb2FHU2M0WVFlWnctZ2g2Y3RaR3hxUU93cnNBSU5wVzEtUGxyNjZiblVMckU4NVUzMUM3QjgxbXRCeHVpb1EyamR2b3pCUHF6M29CYTY4NmNiOVJvYXNUX05yNzTSAXdBVV95cUxQNEVFZmV5eFA0US1tRnJlUzRZMnJBeENmSHE1dTc1ME9XNGJrWlhybnY0TmZGbXkyeTVHVGZTbGR4NXV6VEZEZlYtbDFaSkpDX1VodlA3UjNocExTdUNEc0xwMGZoaGM5d01jUGVsUVpwdmREQ2ZZTQ?oc=5",
-      "category": "idol",
-      "source": "핀포인트뉴스",
-      "published": "2026-12-24T00:06:14+00:00"
-    },
-    {
-      "title": "최시훈 에일리 이혼…“양쪽 모두 귀책 사유는 없다”",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uSlMtbGNSaGM3c2FDTExza1JlQm5YcjY3aTdZRlR1MVIxNll5WjJ5MV9vSkhQa3hyWFptUmY0Y2Rad3V1STVOLVlDdw?oc=5",
-      "category": "issue",
-      "source": "재경일보",
-      "published": "2026-12-24T00:04:35+00:00"
-    },
-    {
-      "title": "“공연 보러 한국 가요” 콘서트 티켓 예매자 5명 중 1명이 외국인",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1INWU2ZTFMOUlzSV93M0YxQ2Y3cmlkMTRUdkVWRGh6THRybXA4SmFmSEJfOG5vb29DQjVXZXhESUlLNzVMMFZPTExZbVhzQ09uaG5JZQ?oc=5",
-      "category": "idol",
-      "source": "매일경제",
-      "published": "2026-12-24T00:03:22+00:00"
-    },
-    {
-      "title": "스튜디오슬램, 2027년 대형 예능 라인업 잇따라 선보인다!",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BWTNkalBGV0JrY25Qd0wxZWxldVhmdHlZeFVmdXRHRDlQbnRXa01JVjNmWXd3MUlUVzB0SWxfZjV5STAwWmZxYUd4eEpoSW9QTTB2Wg?oc=5",
-      "category": "variety",
-      "source": "JTBC",
-      "published": "2026-12-24T00:03:00+00:00"
-    },
-    {
-      "title": "\"10명 중 8명은 혼영족\"…CGV 아트하우스, 올해 독립·예술영화 320여편 개봉",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBnMlJfUXpiZEZLLVI3dnRsSWxnMlBNMUowZDJNSmhlS2J1UHNrUDRxRWc0bnJ3ZkhaLUlWZlpMMjBVVWRzV2dTVGtPSUtjS2NoSm0xY0FZT003NnFBbnRJ?oc=5",
-      "category": "drama",
-      "source": "뉴스1",
-      "published": "2026-12-23T23:50:32+00:00"
-    },
-    {
-      "title": "YG, 2027년 신인 보이·걸그룹 동시 데뷔 준비",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QaG81aUxzeW5PVFc0NExiMHFiNkZXcUxHOEp2ZXd2QV9oOF8yMjVLQ1pWdEZxbXZDTGc0ZHBtOXFkRlJ5RnFWZkpJcw?oc=5",
-      "category": "idol",
-      "source": "재경일보",
-      "published": "2026-12-23T23:49:00+00:00"
-    },
-    {
-      "title": "축구하고 K팝 즐기며 기부까지…AIA생명, 8000여 명과 6억3000만원 모금",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jUF94Y3ljeWc0UzVEMERyNUJGMFItOHlFMG9kS0poNkFOYThnb2FiRWtKNWVEV29BbjZHRENmODhyMUl6V29BekNzQ2RKR1EzeTFPRkVUVHFMVmNwNkpNaQ?oc=5",
-      "category": "idol",
-      "source": "뉴스1",
-      "published": "2026-12-23T23:39:02+00:00"
-    },
-    {
-      "title": "CGV 아트하우스, 올해 독립·예술영화 320여편 개봉…‘호루몽’·‘어떻게 해야 했을까’ 최다 관객",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zeXBnTDJSdG1KMGlKSVlhU1ZvMmU2V0pOSXk2c3FNQncxaXQ4dzZpTVpRS0t0VmQtNFg3Y05XYWlHVzg3eG0tRWRWdVBiXzZaSm12TnVjN1dNSXZCRGJFVlpCUFBNZw?oc=5",
-      "category": "drama",
-      "source": "싱글리스트",
-      "published": "2026-12-23T23:37:52+00:00"
-    },
-    {
-      "title": "클라씨, 신곡 ‘화이트 룰라바이’ 공개…연말 가요계 ‘열일’ 시작",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zaVNqT1Y0dXVLeTgyWFRYdG02cUNmcHdpVjVKdGhfTFZMblhCYTFPVVVicWJkZlJhVk0zcjhURms2Z2IxSkVCQ09qcVBrTlFFdS1kd0tMV0NST2p1NlHSAWNBVV95cUxPLXlxUndaUWh5SUVzN3A1cGZKRGp1WVN3Rkx3d3l4OFZUb1BQT3liejFsaGxCN3NpZG5SckVYRWhfc2UwM1lDNlNrT3ZHbW50REh1WXc5X2ZnU0lzWW1ZZEh5cW8?oc=5",
-      "category": "idol",
-      "source": "스포츠경향",
-      "published": "2026-12-23T23:37:00+00:00"
-    },
-    {
-      "title": "소지섭, ‘에이판 스타 어워즈’ 대상..‘김부장’ 5관왕 최다 수상",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5iX2cxZ1pvekFId1l4OTF5OHNZRHg5QXN3V3oycUcxdE1PZWZhTzFBZHlNb2xOU0VKdnhVcDhXTlVhdFo4Y2FRVg?oc=5",
-      "category": "actor",
-      "source": "브레이크뉴스",
-      "published": "2026-12-23T23:35:00+00:00"
-    },
-    {
-      "title": "“지드래곤 재계약 필요 없을 만큼 계약기간 남아”…갤럭시코퍼레이션, 계약 만료설 일축",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE85c3dzOVJaWndjRHI1V3Y5dDBLQzJqeUpjOUc5Sy1MLTZQeFM1eVNaWHc5MHhYZUFxMXYzTUg5V3hqYkJnR0E?oc=5",
-      "category": "actor",
-      "source": "매일경제",
-      "published": "2026-12-23T23:30:01+00:00"
-    },
-    {
-      "title": "'나인 투 식스' 박민영, 질투 폭발 엔딩...시청률 3.7% 전채널 TOP 11[종합]",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KeUoybTlrUVAwdG5FTVF4cUFCdXQ1RnJrdGsyd0FKM29CaGMxa29GM3FZMXE5NWItWHRwQTVuLWJXTzZtT3EyOVRyc1l3NUZhVGc1Z0xqbzRRMGJHWkN3ZWdBMFNaUdIBakFVX3lxTE9sb19mb0ZaV2kyYkxPV0IzRTE2XzNkSjNUOTl4NVAwT2ZBcVpDbXU2eGxqREJNUllHR2VBUXpGRVdyYzJGWTA5NlBwbDZHSmZNY181anNDWlBNeG5qbkpxcVFveTJOc0tKY2c?oc=5",
-      "category": "drama",
-      "source": "아이즈(ize)",
-      "published": "2026-12-23T23:27:58+00:00"
-    },
-    {
-      "title": "'어벤져스: 둠스데이', 크리스마스 앞두고 326만..흥행 질주 어디까지 [★무비차트]",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42Z3lndDl1NUI3ZFI2QTl2SHZJdWJFRjdYbkhQci1GM1BXX3F6SGQ1d0RzbE5TVVFuWDJnN0RVNWhobzVub20xZlR2WUtILTNvTk5UalZfcVBuTUExYlRoNC1tR3ljSlUwZi1wVlk5ZHJKLTEy?oc=5",
-      "category": "drama",
-      "source": "스타뉴스",
-      "published": "2026-12-23T23:26:42+00:00"
-    },
-    {
-      "title": "김우석, 에스콰이어가 꼽은 새해 주목할 배우…화보 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oWXQ5R1FrT2ljdVd1WllaakJhcVEta2N3MVRHUEJiUWlJLW1MU043NVM2SzdiVk51ams5N0JZZFg4Nk1TRXhaQlVYRHFERUJDakNubnJibEdUNzkwY0RsVXhUUHo0Zw?oc=5",
-      "category": "actor",
-      "source": "싱글리스트",
-      "published": "2026-12-23T23:22:13+00:00"
-    },
-    {
-      "title": "[단독]\"칭찬 보단 스스로에 채찍질\"…'2관왕' 박지훈, 청룡과 사는 남자(청룡 수상인터뷰)",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2tfVk1WQmpubV8yTlFpMTc3eXJ1bnB6emx2ZDV3MVN3Y2ZfcWg2cTY4cm1lRmJvXzlKNG5IWUVxcVhUT3hmeHUzdGJrTkJ4b2cyVl9YUEhBUXRwLUNfcUhXdFlXRFoxdm51czdvTVUtWk5kV1pRTWJRNU1pdVNYdUtRd1k?oc=5",
-      "category": "actor",
-      "source": "스포츠조선",
-      "published": "2026-12-23T23:21:37+00:00"
-    },
-    {
-      "title": "김우석, ‘2027년 주목할 배우’ 선정… “첫 단추 끼웠다 생각”",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xcG9LYksyVEtUQXBoUVo5d0NkMjBvQjF0dEdlLUtvYzVBMzkzako4NnlrTGtvN283cm9jV1VPb1I3QmdBbUswSk4wVXFQOF92Y0pVYU55YjFpNTU2a3lXTmhGYw?oc=5",
-      "category": "actor",
-      "source": "MHN스포츠",
-      "published": "2026-12-23T23:20:37+00:00"
-    },
-    {
-      "title": "이지혜, 복면 가수 무대에 끝내 눈물…현장 숙연 (‘복면가왕:황금마스크’)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4wNlVXT01IWTRjSHRMSGd3QjhTOFNuNjdRR29RV28yUHZXTnBGLVk0dnV3Z0lJYlV6Nl85T0xkQm4tZGlURHNwaHFMYzRzU2J4YjA3WFR3VXlZQ01naHhfdGFRRQ?oc=5",
-      "category": "variety",
-      "source": "MHN스포츠",
-      "published": "2026-12-23T23:20:37+00:00"
-    },
-    {
-      "title": "아홉, 2027년에도 바쁘다..2월 첫 日 단독 팬미팅 개최",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBETTRZeFktbE1GTWp5WmJsOU5FRy1id05rT3BCN3BpakVKNS1BcnVrbEF3Z2FSczRFbUM4bUZlNmpHb05idml1YnJoOTZUelEwa3lRNWZ4Q0UyTlJnZm5ldDRsYTBRUdIBakFVX3lxTFBfRDFUaHl1ak1WY1g2LXBLRnA1cFVMUlZhdW5TZW5Xa1pVWktjTmgtaW4tVXgzaDRjeUpaU1NBbzloMEdXTTNWRk5adEIzRW1iUDJ6eWRUWFVucFc3VVVhcnBDLUpJX0Q1TkE?oc=5",
-      "category": "idol",
-      "source": "아이즈(ize)",
-      "published": "2026-12-23T23:11:57+00:00"
-    },
-    {
-      "title": "‘엄마가 이제 이 세계에 없다 해도’, 내년 2월 국내 개봉...엔도 노도카 베스트셀러 원작",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1ZmRZQTY0b085bnU0UUpzdER4cmdzODJlc0ozZE4xSE1tdUZGQ2dndkhKZzNScURzcmhBLUtSRFIyVEd5dXJ4ejgzQm83eExxamY4QnMtUmszdnczdEFzYVk2Z3M1QQ?oc=5",
-      "category": "drama",
-      "source": "싱글리스트",
-      "published": "2026-12-23T23:11:45+00:00"
-    },
-    {
-      "title": "디즈니·픽사 ‘가토’, 내년 3월 10일 개봉…크리스마스 스페셜 포스터 공개",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMFdjZUtHSjM5WnJMdDRDdU43bkprRTd3a1hyYXE2YWV5VFlqb1dudUlyeE1WbUZ4T3pGc0JOTUZqS09DTC1MTlRPMWRIYTlOaTJrYWpiS3pUMlkyU05XSkZJVTIxZw?oc=5",
-      "category": "drama",
-      "source": "싱글리스트",
-      "published": "2026-12-23T23:02:32+00:00"
-    },
-    {
-      "title": "n Moi, 젤리피쉬 새 걸그룹 1월 데뷔",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wX2V3d3hHR0NockhBLXNaSlhIS21pUmR6RDlUY0NPRDlYUzd2OGJZNFVndFlMTUU3Q2wxQ29qTmlLZ1BwWV9IcGJ3YzVEVGFvaV9lUjhXUjFDRW56bUNDRXRUSkxkSkN5d0h4YjBQMExBQQ?oc=5",
-      "category": "idol",
-      "source": "톱스타뉴스",
-      "published": "2026-12-23T22:52:12+00:00"
-    },
-    {
-      "title": "[조이NOW] '핑계고 시상식' 사흘만 2천만뷰⋯지상파 시상식에 던지는 질문",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5XSXRrNGVwWGRIQzNlN0hCZEVINld1NEdrb3lmdWd0OERrZTl3bWhLd05nZ1Q3Z0VZcUh2RGtsa3JhNHMwekljREYtSUF5S2c?oc=5",
-      "category": "issue",
-      "source": "조이뉴스24",
-      "published": "2026-12-23T22:52:00+00:00"
-    },
-    {
-      "title": "'유 퀴즈 온 더 블럭' 수지·임경수 출연…시청률 4.0% 예능 1위",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00MUhqUHlSU3IxSWFuSmtLdVVBaUZxUnMyNEZ5UmFmMW1DZ042NVhhQkRLM1RFYzVsOGZiNTRHMEFzS3ZNRWlRTWZXUGp1ejVGTlJtdG9rcVJMbTYxaWdoZnpVWjRsTXlaMkZvNUdWa0JVQQ?oc=5",
-      "category": "variety",
-      "source": "톱스타뉴스",
-      "published": "2026-12-23T22:47:51+00:00"
-    },
-    {
-      "title": "‘옵세션’ 감독 신작 ‘애니씽 벗 고스트’, 내년 5월 19일 개봉",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHT2lUUWtFZnZTSFdkZHBNYUV1Yl8wZDRLMkUxdnV2MUJYMnJtU3pYZTBsX181aFY2LTF4TDJmM25xeEt4ZnZVUGlmeDhZdllQR2lkeDBBaDY3ZzVuZ2J0RzhnVGVpQQ?oc=5",
-      "category": "drama",
-      "source": "싱글리스트",
-      "published": "2026-12-23T22:46:50+00:00"
-    },
-    {
-      "title": "이선빈, 미스터바코드 주연 캐스팅",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yVzJmbWxjeFRRRjVIWEswT21mM1B5S3lpdmlLcW1jZnhrcmpBbjdLSU9CVTc3ZVluRnZwakxweVFwNGwwTGlLLUJ5MTB0bFRvaWp5aGZJNzZtNGdEbmlPaVVkT2g?oc=5",
-      "category": "drama",
-      "source": "bnt뉴스",
-      "published": "2026-12-23T22:41:25+00:00"
-    },
-    {
-      "title": "'인간극장' 경성 씨네 꿈꾸는 농원, 할아버지 그리움에 눈물…시청률 7.0%",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nSHZ1TkswcDZjU1NkbXk2eUVtaXFFd0wtWHBWY1U3aXVwTUdqVnNrMzJVa2xXaWJWWkJ2Zm5mLVhab0lEdW5YeUgxVDliVFdyekJ3Q2tVSW5NUG80U3FkcVV0bDZEajZXTDRvVDhEMTF2dw?oc=5",
-      "category": "drama",
-      "source": "톱스타뉴스",
-      "published": "2026-12-23T22:34:55+00:00"
-    },
-    {
-      "title": "'축구는 NO'…왜 야구 드라마는 흥행 보증수표가 됐을까[파고들기]",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tZzdiTTlETnppVWlXVE81Z2d5aTN2Rkd4alRzMVRKSmpWOXVKOS1kM2cxdFhkZGtoMzZ3SHdpTHdoM2ZCdXBLV0xwcHFVb2NKR2c?oc=5",
-      "category": "drama",
-      "source": "노컷뉴스",
-      "published": "2026-12-23T22:30:00+00:00"
-    },
-    {
-      "title": "채령, 코스모폴리탄 화보 촬영 현장서 애장품 소개",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nVUpxTmR3RTJ2OGxiMFJTY1d2RmhlRlI1a3pWTmpCMHVmeXVJNXBYdmNJelpOLU8zYm96Z1h2QjM2eVBZQmJFYVE3c2ZRQkl2YndDWG1RdEs2c1BlWWhpWkVDMERZMXVTS1Nzb2xB?oc=5",
-      "category": "idol",
-      "source": "팸타임스 FAM Times",
-      "published": "2026-12-23T22:30:00+00:00"
-    },
-    {
-      "title": "창민 \"차 안에서 노래 들려주며 방문판매\"…코로나19로 절박했던 충격 근황 [라스]",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GS01NR0kzeFh3c2Z0aHRVNWowR1BHSW52LVlSUnFGRVY0NkVJUFc2am9nWmNyZE5na3lNSkRMMS1QSUt3TUZ0RVEtMXNzWlN6RzRhZUhUYVVWM1llRkUtSQ?oc=5",
-      "category": "variety",
-      "source": "마이데일리",
-      "published": "2026-12-23T22:12:00+00:00"
-    },
-    {
-      "title": "‘평창 금’ 자기토바, 7년 만에 현역 은퇴 공식 선언…“문은 닫지 않는다”",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tRnhBOXdtMHJ5MXFlUjViUF81d291SE5DNFdaTEtBYUR5Q0tFRTBjMW15X3d6YVpGcUFzTF9ZR2o1aTF0RzR2alhJaFJjd3ZmWUg0LXVRTDBtbV9OMjR5a1hOWUFkeTQ?oc=5",
-      "category": "actor",
-      "source": "제민일보",
-      "published": "2026-12-23T22:03:10+00:00"
-    },
-    {
-      "title": "\"옆집 '핑계고'는 잘하던데…\" 눈총받는 방송3사 시상식, 올해라고 다를까 [MD포커스]",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PRnBJX2IwVTZ4NGltSm83NlBWRXp2Q3lhN2pUc1Yzc1FuRFp2MWUtOWJUdDA5R0lCZm1JTXlZTkMtQmtmb3I0N0k4UjRoTmp2S1M0?oc=5",
-      "category": "issue",
-      "source": "네이트",
-      "published": "2026-12-23T22:01:00+00:00"
-    },
-    {
-      "title": "‘대리수능’ 박윤호, 이 배우를 더 오래 보고 싶다[SS인터뷰]",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52RGIzcnlNNzM0QXpwdTJ0ZWhZeTdIMWNqMVlYZnRNaEExamthMExhSkpkUDFUS09GM3JFVFFRRXdHc0NfYzVGb3BaYnVjRjVXTnVYb083ZDk?oc=5",
-      "category": "actor",
-      "source": "스포츠서울",
-      "published": "2026-12-23T22:00:00+00:00"
-    },
-    {
-      "title": "‘애니씽 벗 고스트’ 예고편 공개, 커리 바커가 ‘옵세션’ 흥행 전에 찍은 영화",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLXVfcGc3eng1UHAyWno1TVZtWWtXVE1WTXRpOU9wTUFhb1NncDZ4RWw2aTJkeG1yanhwZGtudzlyVWxKWDNval8ydlJiTFpfT2VRYUVEMkVRMlIwTzIzUDBxUV9RWWRKVDhjeGtPQ3ZEQTdXbkhVR1JSQkgyVFhDMUpuTEczQQ?oc=5",
-      "category": "drama",
-      "source": "Martin Cid Magazine",
-      "published": "2026-12-23T22:00:00+00:00"
-    },
-    {
-      "title": "'AI 수능 논란' 속 작품 공개…'대리수능' 배현성 \"진중한 소재, 배우들끼리 서로 잘 얘기\" [종합]",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41YXp3Y3lVQ0g1X3FTeDZHOTFoYTJ1c3VpRXYzaERWanRWU1RLb2o4RnBEcU5VaTJCcTJoX3lWNzUwSDZOS2xiVE5nbGJsRWNlc3Utbw?oc=5",
-      "category": "issue",
-      "source": "엑스포츠뉴스",
-      "published": "2026-12-23T21:35:02+00:00"
-    },
-    {
-      "title": "[공식] 배우 부부 또 탄생하나…이태성♥류효영→김요한♥오연희, '결혼할 결심' 출연 확정",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IQXJLbEZ4NEJwcmk5QW5YcWNYd2NvdS1qTi10VFYyMjN2dVEybnlVR0p5MDVidU16Yk16NjBLNU1xNWRpNS1URVZmeFlJdkhSNmtvSHFJZmdkRXM?oc=5",
-      "category": "actor",
-      "source": "텐아시아",
-      "published": "2026-12-23T21:24:00+00:00"
-    },
-    {
-      "title": "[격변 2026] BTS 완전체부터 AI 음악 1위까지…'전성기와 격변' 교차한 2026 가요계",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3eFdiREROdHdTWmY0bUJEQkxxU1dNOWExd2FFVkFjbUNENl9ESjV4YlBJZWlVS0xiZVl5VWcyUTFLWUY0SDRuT0lrV3QycVBtNDc0?oc=5",
-      "category": "issue",
-      "source": "데일리안",
-      "published": "2026-12-23T21:11:00+00:00"
-    },
-    {
-      "title": "안방은 이제 개막…스토브리그에 ‘흥행 안타’ 노리는 야구 드라마 [쿡찍어봄]",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0xNmQ0cW1IODRyQ1lrTlJCN2VjdHpJd3U0eTk1N0JwbVV1N3pVQVN2NHZwUmY4MGNDWVd6TG1BaG9yTjBrX1lVMF9JNElwVWppVzVEcl9YR2JGaXJ1Tnk3SVVOaGVHcWF3LUJSbkhveVRrWUNzQTlzYUxUa0o?oc=5",
-      "category": "drama",
-      "source": "쿠키뉴스",
-      "published": "2026-12-23T21:00:09+00:00"
-    },
-    {
-      "title": "팬들이 만든 'AI 커버곡', 원작자도 같이 돈 번다",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZi1VZXdXSkI5VEowTUZaOERlckRCUy1tQ0R2bXE2dW44dmlFdTFVYnI1YkdLQmp1M2htNE1QT1Z1VDdmX3JSWkpWaURiNkxPa1BBczhzWGRUamI0T2JvMHZoZTh5SzJWWGZ3VHZZUlVrS252cVBBZjdseV9QNThOaQ?oc=5",
-      "category": "idol",
-      "source": "이데일리",
-      "published": "2026-12-23T21:00:04+00:00"
-    },
-    {
-      "title": "“연예인 생각 없었다”는 수지, 성실성이 일군 오늘 (유퀴즈) [TV온에어]",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhY1Qzc0tFdkJ1UXlOWTNWTWI5VFFJUHhQSGhyVVRaQmZzQjZrV0ZzMXhLa3ZvSjl2aWJ5OWRUZUhJYloyQlRscG1FOTBjNEJqMGVvRGZBSmZMd2tuVlNmREZxcWVXdzdiUnpF?oc=5",
-      "category": "variety",
-      "source": "티브이데일리",
-      "published": "2026-12-23T20:59:41+00:00"
-    },
-    {
-      "title": "유아, 새해 글로벌 팬들과 특별한 만남! 첫 아시아 단독 팬미팅 투어 ‘FROM YOOA, TO YOOA’ 개최",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SOHRMSWkzOFUydDNibVNFdVpVLS04NEdfQXZ3eURXdl9YSG1CcTlSZmV5STREOTE1MXlFWUxJSWo3a0trOEhkVVBmYXlFdVp2WHZhbktSOEJMSFpZTHfSAWNBVV95cUxOYnNISTFQSnpLZktSTi02TVBLdUlYa3plcnpqNmVGOTVSbmZKZG92RnllamQ5LU44YjFJYWZLZFZfNk1hWTF0YWJveEdUS3MxMFZpaUtPNi04dml3MVVTQy1ma2M?oc=5",
-      "category": "idol",
-      "source": "스포츠경향",
-      "published": "2026-12-23T20:55:00+00:00"
-    },
-    {
-      "title": "김무열, 드라마‘미스터 바코드’ 주연 캐스팅",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zTFg3Ykh3SHotaGdGNFZwc0w0OGpQZEktem1CYXdOMFRITy04ekRDV2JNUGY3Q3BhNGJydVcwUjhBZ2FaeU5LejN3eTFuajZNRHpHeTI4a092cWYtTG4tWnNQd19DTmxUaUFFX9IBcEFVX3lxTE1vcVY2X0hTc1I4OUVFVmowVXR2SGw4QUFoeVluOW56cVpVNEJJR0lQQ1g4dGwycHR5b2Nxel8yeTNpaXJ1Q2dBeWQ0T0F4eHFXZFRyWlhGY3FPMkl3QlNyYTZXak81dnJMamtnemRxdXI?oc=5",
-      "category": "drama",
-      "source": "내외뉴스통신",
-      "published": "2026-12-23T20:52:42+00:00"
-    },
-    {
-      "title": "‘어벤져스: 둠스데이’ 개봉 7일 만에 300만 돌파",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40QmJTdllMOTdSUURxMEdSUGF4QnlfZ1BaTlBiUUlZZ3lnMi1RZzhNbTBWZEJaQUxyZ1ppQ3RkZi1DZFlJZy1WVDlZMEFBR3ltTTZB?oc=5",
-      "category": "drama",
-      "source": "매일경제",
-      "published": "2026-12-23T20:41:52+00:00"
-    },
-    {
-      "title": "‘아는 형님’ 이문식 \"욕심내서 주연하면 다 망한다\" 명품 배우의 고충",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GMUp5eExuN0d4eXdLX1FDeHB6WjVobmd6TkxmbUtvaWJYclBKMXh1dmtIN1p5QUxWbGl0bDRObll0NnRpNVBTWndDS1JuNmZ6TWZMTw?oc=5",
-      "category": "variety",
-      "source": "JTBC",
-      "published": "2026-12-23T20:37:27+00:00"
-    },
-    {
-      "title": "김연아 새삼 위대하네!…평창 金 따고 17세에 빙판 떠났다→7년 뒤 현역 은퇴 공식 발표 \"배우로 활동하고 싶어\" [오피셜]",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNei0wSnd5ejRJZFMtalc2Z192d201UGEwU1IzNmVkMWM2T3dSdzNubHNXd1hrVWlrVFZ3czR0c3NaM3IxS3UyNVhWRUMzOVpvVE96cmNjRWtIUEkz?oc=5",
-      "category": "actor",
-      "source": "네이트",
-      "published": "2026-12-23T20:20:00+00:00"
-    },
-    {
-      "title": "“햇살 머금은 순백의 여신” 김지원, 독보적 청순미 담은 화보 비하인드 공개 - https://www.frame",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12a0dZa2dsMENsa19fSVpHR2FuOGpwWXJ3RUs1NVNVLTM5ZWtUdURKM3pzVWtsdTAwQ196bFZWUGxLbEl6RDhFb0pJaVU3bVJiZnVadnBvN1RCcHVVQTR3RldzOHpBT2EycjRTWVpB?oc=5",
-      "category": "actor",
-      "source": "https://www.frame-less.co.kr/",
-      "published": "2026-12-23T20:13:15+00:00"
-    },
-    {
-      "title": "조혜련이 꼽은 여자 연예인 싸움 순위…\"1위는 노사연\"",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZ3N4N01OaXRoWHFVNEFRWWxRUjlTcWVyYk9xTW1FYThSODRBXzU5VWtqNTBJWkE3YTZWQ1RqT3NvNzg2OUZ1cGgxQ0MzU0MzYWdjMDkzUDktY2V1SXJsQdIBeEFVX3lxTE81a3Y3YzJ2eDk3UF9DZ29kWTNkRzZETmctMjNJOFhqTl9oODhFT3VBTjFGOGloVlVMYmsxT1R4VFZXZGVLYXJSZjhZd0haalpWM01QQTdlTjM0cDJKOUN0bmdQMGhYVVpwVDV0TzJBZHVCT09OWk9lbw?oc=5",
-      "category": "variety",
-      "source": "뉴시스",
-      "published": "2026-12-23T20:00:00+00:00"
-    },
-    {
-      "title": "신예 한태하, '얼루어 코리아' 첫 패션지 화보 공개 \"오탄희로도 배우로도 성장하고파\" - https://www.frame",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wNmZaWFh1Q2FxcVhWcTdoaWZfWkNsUXZaMWtRQkpJcmNfT0QyTU9Qek5MS1ByaXpOcTR1S1ZaU015X0l4TjlJU1FNbDhGX0JKQlFjQzktdkNUd0g5aVZOQks1VkU1SkZMSld2NjhR?oc=5",
-      "category": "actor",
-      "source": "https://www.frame-less.co.kr/",
-      "published": "2026-12-23T19:40:39+00:00"
-    },
-    {
-      "title": "지드래곤의 최근 행보는 갤럭시를 떠난다는 소문을 '일축'시켰다.",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMjRZV2lOcGlVRU5ieXNORkdEeEhJZS1SSENjLTFsVENhME5BUGhqclVYLTF4cGlHalFFU2FyRVZhdFJkWU9VMG1mOUkyYUNzTkJ5bFJyZ215cnRpWTV1enBsZlVZemhiSFpkRFc2X04yV1JsU25OeklDVHNJSWdUbVhybEZoRWhhUTB4aA?oc=5",
-      "category": "issue",
-      "source": "Vietnam.vn",
-      "published": "2026-12-23T19:21:03+00:00"
     }
   ]
 }
