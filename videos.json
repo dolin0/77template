@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-25T18:57:44.818383+00:00",
+  "updated_at": "2026-12-26T01:41:29.451145+00:00",
   "videos": [
+    {
+      "id": "J2YDFRF3wGk",
+      "title": "[미공개] LUCY - 스물다섯, 스물하나 [2027 서울 세계청년대회 - The Way : 함께 걷는 길] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=J2YDFRF3wGk",
+      "published": "2026-12-25T20:46:57+00:00"
+    },
+    {
+      "id": "o1W80hUqkv0",
+      "title": "[4K 원테이크] A2O SOUL - Dancing in the Dark [2027 서울 세계청년대회 - The Way : 함께 걷는 길] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=o1W80hUqkv0",
+      "published": "2026-12-25T20:42:31+00:00"
+    },
+    {
+      "id": "KxTi3QrQ3vM",
+      "title": "[4K 원테이크] A2O LITE - NEON [2027 서울 세계청년대회 - The Way : 함께 걷는 길] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=KxTi3QrQ3vM",
+      "published": "2026-12-25T20:39:33+00:00"
+    },
     {
       "id": "xC18LySlZvk",
       "title": "[미방분] 신승훈 - Endless Love [더 시즌즈-성시경의 고막남친] | KBS 261225 방송",
@@ -1239,27 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=R_pI-jY974c",
       "published": "2026-12-18T13:04:07+00:00"
-    },
-    {
-      "id": "qa7MjRCzKUg",
-      "title": "Heavy Serenade (RudE Ver.) + 긴 소원 (Party Ver.) - NMIXX [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=qa7MjRCzKUg",
-      "published": "2026-12-18T13:02:20+00:00"
-    },
-    {
-      "id": "lK1VzGXu3vw",
-      "title": "Ma Boy (원곡 : 씨스타19) - 권은비 (KWON EUNBI) X YENA(최예나) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=lK1VzGXu3vw",
-      "published": "2026-12-18T12:54:43+00:00"
-    },
-    {
-      "id": "tuYEsEvdwng",
-      "title": "DEJAVU - 권은비 (KWON EUNBI) [2026 KBS 가요대축제 글로벌 페스티벌] | KBS 261218 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=tuYEsEvdwng",
-      "published": "2026-12-18T12:49:18+00:00"
     }
   ]
 }
