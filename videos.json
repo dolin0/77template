@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T10:33:40.007941+00:00",
+  "updated_at": "2026-12-26T17:49:43.999145+00:00",
   "videos": [
+    {
+      "id": "bpFcPxOWBgU",
+      "title": "oftheblue(오브더블루) “Don’t Forget Sweet” M/V",
+      "channel": "JYP Entertainment",
+      "url": "https://www.youtube.com/watch?v=bpFcPxOWBgU",
+      "published": "2026-12-26T13:00:02+00:00"
+    },
     {
       "id": "FcJNAg0cb2s",
       "title": "[하이라이트] 규현X로이킴 - 눈의 꽃 (규현 CAM) [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=cd308Xs3_jg",
       "published": "2026-12-18T15:23:06+00:00"
-    },
-    {
-      "id": "FJ7-TlZp3Kk",
-      "title": "[세로] 강승원X곽진언X소수빈 - 말하지 못한 내 사랑 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 261218 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=FJ7-TlZp3Kk",
-      "published": "2026-12-18T15:19:40+00:00"
     }
   ]
 }
