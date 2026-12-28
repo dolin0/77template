@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-28T01:37:56.332829+00:00",
+  "updated_at": "2026-12-28T12:20:59.504491+00:00",
   "videos": [
+    {
+      "id": "Wzvdczfh7sk",
+      "title": "[4K 원테이크] A2O SOUL - Dancing in the Dark [2027 서울 세계청년대회 - The Way : 함께 걷는 길] | KBS 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=Wzvdczfh7sk",
+      "published": "2026-12-28T04:21:24+00:00"
+    },
     {
       "id": "ZfEqXdNph-g",
       "title": "[SUB] EP.82-2. CRAVITY | 크래비티 연말 선물 54000개를 줄 거야  [크크 투어 : 크래비티 크리스마스 파티]🎄 2탄 [4K]",
@@ -1253,13 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=v4F4QkHWybc",
       "published": "2026-12-18T15:36:39+00:00"
-    },
-    {
-      "id": "Bp5BVB62CQg",
-      "title": "강승원X곽진언X소수빈 - 말하지 못한 내 사랑 (김광석 VER.) [더 시즌즈-성시경의 고막남친] | KBS 261218 방송",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Bp5BVB62CQg",
-      "published": "2026-12-18T15:29:46+00:00"
     }
   ]
 }
