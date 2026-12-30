@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-29T23:54:29.883193+00:00",
+  "updated_at": "2026-12-30T17:15:41.916887+00:00",
   "videos": [
+    {
+      "id": "6hRVaLexe8M",
+      "title": "Stray Kids(스트레이 키즈) - RUN IT [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=6hRVaLexe8M",
+      "published": "2026-12-30T13:17:24+00:00"
+    },
+    {
+      "id": "37DzsSmtaGk",
+      "title": "Stray Kids(스트레이 키즈) - 위인전 [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=37DzsSmtaGk",
+      "published": "2026-12-30T13:13:17+00:00"
+    },
+    {
+      "id": "UIS08gdrs_4",
+      "title": "Stray Kids(스트레이 키즈) - This & That [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=UIS08gdrs_4",
+      "published": "2026-12-30T13:10:33+00:00"
+    },
+    {
+      "id": "UcZ0u99HVB0",
+      "title": "IVE - Looks Can Kill [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=UcZ0u99HVB0",
+      "published": "2026-12-30T13:06:55+00:00"
+    },
+    {
+      "id": "KoBaNVrbw8A",
+      "title": "IVE - 악성코드 (Stuck In Your Head) [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=KoBaNVrbw8A",
+      "published": "2026-12-30T13:04:18+00:00"
+    },
+    {
+      "id": "EOBv5LL-xiU",
+      "title": "IVE - BANG BANG [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=EOBv5LL-xiU",
+      "published": "2026-12-30T12:59:28+00:00"
+    },
+    {
+      "id": "svoI4uzeqHo",
+      "title": "&TEAM - 뱅뱅뱅 (원곡 : BIGBANG) [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=svoI4uzeqHo",
+      "published": "2026-12-30T12:55:24+00:00"
+    },
+    {
+      "id": "6uamj3k4xO4",
+      "title": "CORTIS - 상남자 (원곡 : 방탄소년단) [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=6uamj3k4xO4",
+      "published": "2026-12-30T12:52:02+00:00"
+    },
+    {
+      "id": "rv90y3ZSt5M",
+      "title": "ITZY(있지) - THAT'S A NONO [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=rv90y3ZSt5M",
+      "published": "2026-12-30T12:47:42+00:00"
+    },
+    {
+      "id": "CrAgw6oL0Ds",
+      "title": "ITZY(있지) - Motto [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=CrAgw6oL0Ds",
+      "published": "2026-12-30T12:45:26+00:00"
+    },
+    {
+      "id": "yxBgV7tds0Q",
+      "title": "LE SSERAFIM - Irony [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=yxBgV7tds0Q",
+      "published": "2026-12-30T12:41:15+00:00"
+    },
+    {
+      "id": "FZepQ6sSMEU",
+      "title": "LE SSERAFIM - INTRO + BOOMPALA [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=FZepQ6sSMEU",
+      "published": "2026-12-30T12:39:21+00:00"
+    },
+    {
+      "id": "JPwMAnMEWG8",
+      "title": "BOYNEXTDOOR - ANIMAL [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=JPwMAnMEWG8",
+      "published": "2026-12-30T12:34:01+00:00"
+    },
+    {
+      "id": "oge5DZhGA7s",
+      "title": "BOYNEXTDOOR - VIRAL [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=oge5DZhGA7s",
+      "published": "2026-12-30T12:31:49+00:00"
+    },
+    {
+      "id": "XPshvSXV-mA",
+      "title": "리즈 X 성한빈 - 메리-크리 (원곡: 보아) [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+      "channel": "KBS Kpop",
+      "url": "https://www.youtube.com/watch?v=XPshvSXV-mA",
+      "published": "2026-12-30T12:26:21+00:00"
+    },
     {
       "id": "ME38sN6d3Sc",
       "title": "역시 발라드 황제는 다르다 관객 들었다 놨다 함 [더 시즌즈-성시경의 고막남친] | KBS 방송",
@@ -1155,111 +1260,6 @@
       "channel": "KBS Kpop",
       "url": "https://www.youtube.com/watch?v=dDpn-vu3HnE",
       "published": "2026-12-19T03:10:29+00:00"
-    },
-    {
-      "id": "gPXs5mGWJ2s",
-      "title": "[얼빡직캠 4K] 투모로우바이투게더 태현 '지금까지와는 다른 무언가가 필요해 + Angel Bite' (TXT TAEHYUN Facecam) @2026 가요대축제",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=gPXs5mGWJ2s",
-      "published": "2026-12-19T03:10:20+00:00"
-    },
-    {
-      "id": "VNJnB0ZQW3o",
-      "title": "[얼빡직캠 4K] 투모로우바이투게더 수빈 '지금까지와는 다른 무언가가 필요해 + Angel Bite' (TXT SOOBIN Facecam) @2026 가요대축제",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=VNJnB0ZQW3o",
-      "published": "2026-12-19T03:10:09+00:00"
-    },
-    {
-      "id": "xAHwJW6k4r8",
-      "title": "[얼빡직캠 4K] 투모로우바이투게더 범규 '지금까지와는 다른 무언가가 필요해 + Angel Bite' (TXT BEOMGYU Facecam) @2026 가요대축제",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=xAHwJW6k4r8",
-      "published": "2026-12-19T03:10:06+00:00"
-    },
-    {
-      "id": "vIVawTdY-Tw",
-      "title": "[얼빡직캠 4K] 연준 'Ice Cream' (YEONJUN Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=vIVawTdY-Tw",
-      "published": "2026-12-19T03:09:14+00:00"
-    },
-    {
-      "id": "wECHMLnJnfk",
-      "title": "[얼빡직캠 4K] 미야오 수인 'BAD (원곡 : ATEEZ)' (MEOVV SOOIN Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=wECHMLnJnfk",
-      "published": "2026-12-19T03:08:39+00:00"
-    },
-    {
-      "id": "QldXBDHVBKk",
-      "title": "[얼빡직캠 4K] 미야오 가원 'BAD (원곡 : ATEEZ)' (MEOVV GAWON Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=QldXBDHVBKk",
-      "published": "2026-12-19T03:08:32+00:00"
-    },
-    {
-      "id": "Aio-Jvx6L6Q",
-      "title": "[얼빡직캠 4K] 미야오 안나 'BAD (원곡 : ATEEZ)' (MEOVV ANNA Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=Aio-Jvx6L6Q",
-      "published": "2026-12-19T03:08:22+00:00"
-    },
-    {
-      "id": "-jraFkzTc1E",
-      "title": "[얼빡직캠 4K] 미야오 엘라 'BAD (원곡 : ATEEZ)' (MEOVV ELLA Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=-jraFkzTc1E",
-      "published": "2026-12-19T03:08:17+00:00"
-    },
-    {
-      "id": "_6rlWnGuQwk",
-      "title": "[얼빡직캠 4K] 미야오 나린 'BAD (원곡 : ATEEZ)' (MEOVV NARIN Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=_6rlWnGuQwk",
-      "published": "2026-12-19T03:08:16+00:00"
-    },
-    {
-      "id": "idFIKwwyuWg",
-      "title": "[얼빡직캠 4K] 이즈나 코코 'Bite Me (원곡 : ENHYPEN(엔하이픈))' (izna KOKO Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=idFIKwwyuWg",
-      "published": "2026-12-19T03:07:39+00:00"
-    },
-    {
-      "id": "g4VL42c5AmE",
-      "title": "[얼빡직캠 4K] 이즈나 최정은 'Bite Me (원곡 : ENHYPEN(엔하이픈))' (izna CHOI JUNG EUN Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=g4VL42c5AmE",
-      "published": "2026-12-19T03:07:35+00:00"
-    },
-    {
-      "id": "htC6TIzPvBI",
-      "title": "[얼빡직캠 4K] 이즈나 정세비 'Bite Me (원곡 : ENHYPEN(엔하이픈))' (izna JEONG SAE BI Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=htC6TIzPvBI",
-      "published": "2026-12-19T03:07:20+00:00"
-    },
-    {
-      "id": "2e5pvm3zxNc",
-      "title": "[얼빡직캠 4K] 이즈나 방지민 'Bite Me (원곡 : ENHYPEN(엔하이픈))' (izna BANG JEE MIN Facecam) @2026 가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=2e5pvm3zxNc",
-      "published": "2026-12-19T03:07:16+00:00"
-    },
-    {
-      "id": "jTaBA-bhz08",
-      "title": "[K-Choreo 8K] 마마무 직캠 '4 Flowers + 별이 빛나는 밤' (MAMAMOO Choreography) @가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=jTaBA-bhz08",
-      "published": "2026-12-19T01:15:22+00:00"
-    },
-    {
-      "id": "tIcSPLLA9eg",
-      "title": "[K-Choreo 8K] 투모로우바이투게더 직캠 '지금까지와는 다른 무언가가 필요해 + Angel Bite' (TXT Choreography) @가요대축제 261218",
-      "channel": "KBS Kpop",
-      "url": "https://www.youtube.com/watch?v=tIcSPLLA9eg",
-      "published": "2026-12-19T01:14:32+00:00"
     }
   ]
 }
